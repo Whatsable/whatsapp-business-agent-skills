@@ -30,6 +30,7 @@ Every menu entry and settings page, named as the English app names it. A person 
 | Integrations > Pipedrive | https://console.whatsable.app/integrations/pipedrive | Everyone | Pipedrive | Sidebar > Integrations |
 | Integrations > Monday.com | https://console.whatsable.app/integrations/monday | Everyone | Monday.com | Sidebar > Integrations |
 | Integrations > Salesforce | https://console.whatsable.app/integrations/salesforce | Everyone | integrations | Sidebar > Integrations |
+| Integrations > ClickFunnels | https://console.whatsable.app/integrations/clickfunnels | Everyone | integrations | Sidebar > Integrations |
 | The menu under your name, at the bottom of the sidebar > Account security | https://console.whatsable.app/account | Everyone |  | Sidebar |
 | The organization switcher, at the top of the sidebar > Create client organization |  | Everyone |  | Sidebar |
 | The bell at the bottom of the sidebar > Notifications |  | Everyone |  | Sidebar |

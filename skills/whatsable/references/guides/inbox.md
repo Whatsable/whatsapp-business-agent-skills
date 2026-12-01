@@ -67,14 +67,14 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** page through contacts with `find_contacts`
 - **Full steps:** https://docs.whatsable.app/features/contact-export.md, section "download-the-file". For the person: https://docs.whatsable.app/features/contact-export#download-the-file
 
-## Route chats without an assignee
+## Assign a chat to a teammate
 
-- **What it is:** There is no assignee: chats reach the right people through labels and each member's number and label access.
+- **What it is:** Assign a chat to one or more teammates with their person labels; a member without "Can assign people" sees the assignees but cannot change them.
 - **Plan:** Work, Growth, Pro, Agency and the 14-day trial.
-- **Who can do it:** Owners and admins set member access. Anyone labels a contact.
-- **Where:** Team > Edit access
-- **The agent can:** label the contact with `add_contact_label`, so the members limited to that label see the chat
-- **Full steps:** https://docs.whatsable.app/features/chat-assignment.md, section "step-1-give-each-member-the-right-access". For the person: https://docs.whatsable.app/features/chat-assignment#step-1-give-each-member-the-right-access
+- **Who can do it:** Owners, admins, and members with "Can assign people".
+- **Where:** Inbox > the contact panel > Assigned
+- **The agent can:** read the teammate's `person_label_id` with `list_members`, then add it with `add_contact_label`
+- **Full steps:** https://docs.whatsable.app/features/chat-assignment.md, section "assign-a-chat". For the person: https://docs.whatsable.app/features/chat-assignment#assign-a-chat
 
 ## Instagram and Messenger conversations
 

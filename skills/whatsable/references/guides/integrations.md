@@ -57,3 +57,12 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Where:** Integrations > Salesforce > Install in Salesforce
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/integration/salesforce.md. For the person: https://docs.whatsable.app/integration/salesforce
+
+## ClickFunnels
+
+- **What it is:** Connect a ClickFunnels workspace to Whatsable with a secure sign-in. Who can connect, which plans include it, what Whatsable stores, and how to disconnect.
+- **Plan:** Pro, Agency and the 14-day trial.
+- **Who can do it:** An owner or an admin connects it. Other members can see the page.
+- **Where:** Integrations > ClickFunnels > Connect ClickFunnels
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/integration/clickfunnels.md. For the person: https://docs.whatsable.app/integration/clickfunnels

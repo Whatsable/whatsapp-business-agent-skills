@@ -139,10 +139,10 @@ Each file: the tools, the access and plan they need, their parameters.
 - [Analytics in the app](references/guides/analytics.md): the per-message delivery log.
 - [Notifications](references/guides/notifications.md): the bell, notification settings, alerts on a device.
 - [Webhooks](references/guides/webhooks.md): outgoing webhooks and per-conversation automations.
-- [Integrations](references/guides/integrations.md): Make, Zapier, n8n, Pipedrive, monday.com and Salesforce.
+- [Integrations](references/guides/integrations.md): Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
 - [Developers](references/guides/developers.md): API v1, OpenAPI, webhook events, rate limits.
 - [The app, menu by menu](references/guides/app-map.md): every menu and settings page.
-- [Not in Whatsable](references/guides/not-available.md): assigning or closing a chat, Flows, calls; what to offer.
+- [Not in Whatsable](references/guides/not-available.md): closing a chat, Flows, calls; what to offer.
 
 ## 8. Concepts, plans, errors and help
 
