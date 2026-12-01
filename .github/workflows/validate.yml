@@ -38,5 +38,10 @@ jobs:
           echo "$out"
           printf '%s\n' "$out" | grep -q 'Found 1 skill'
           printf '%s\n' "$out" | grep -qx '[│ ]*whatsable'
-      # The Agent Skills reference validator (skills-ref) joins here once its pinned install is
-      # settled (plan unknown U6). The monorepo's tests check the same rules before every publish.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: The Agent Skills reference validator
+        run: |
+          python -m pip install skills-ref==0.1.1
+          agentskills validate skills/whatsable

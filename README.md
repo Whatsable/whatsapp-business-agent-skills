@@ -14,6 +14,7 @@ The plugin routes also connect the MCP server; the skill-only routes explain how
 | Codex (connects the MCP server too) | `codex plugin marketplace add Whatsable/whatsapp-business-agent-skills`, then `codex plugin add whatsable --marketplace whatsable` and `codex mcp login whatsable` |
 | Any agent, Cursor included | `npx skills add Whatsable/whatsapp-business-agent-skills` (add `-g` for every project) |
 | By hand | Copy the whole `skills/whatsable/` folder into your agent's skills folder |
+| Base44, Lovable, or any tool that takes a .zip | Upload [`whatsable.zip`](https://github.com/Whatsable/whatsapp-business-agent-skills/releases/latest/download/whatsable.zip): the skill folder, with `SKILL.md` at its root |
 
 The Claude Code and Codex plugins also connect the MCP server. With the other routes, connect it in your agent:
 the skill's `references/connect.md` says how. `plugin.json` and `mcp.json` describe the same plugin in
@@ -60,6 +61,7 @@ skills/whatsable/references/workflows/ (24 files)
 - `npx skills update` for the `skills` CLI.
 - Claude Code updates the plugin on its own, or with `/plugin update whatsable`.
 - Codex: `codex plugin marketplace upgrade whatsable`.
+- `whatsable.zip` is rebuilt with each Whatsable release: download it again and upload it in place of the old skill.
 
 The reference files follow the product: a new MCP tool, workflow or docs page reaches this repository on
 the next Whatsable release, with no new version. The version in `CHANGELOG.md` covers the hand-written
