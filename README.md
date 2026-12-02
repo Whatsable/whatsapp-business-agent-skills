@@ -25,7 +25,7 @@ in that account on your behalf.
 - An owner or an admin of the organization, to approve the connection. Signing in opens Whatsable in the
   browser, where they choose the organization, the access (Full access, Send and read, or Read only) and
   the numbers the agent may use.
-- A plan that includes the MCP server: every plan except Bulk Message, the 7-day trial and the Free plan
+- A plan that includes the MCP server: every plan except Bulk Message, the free trial and the Free plan
   included. https://docs.whatsable.app/mcp/plans
 - An AI agent that reads Agent Skills, or an app that takes a skill as an upload.
 
@@ -153,7 +153,7 @@ skills/whatsable/references/workflows/ (24 files)
 - **The MCP server** (https://api.whatsable.app/mcp) gives the agent tools. Every tool calls the Whatsable API v1, with the same
   access, number limits and rate limits as an API key.
 - **The Whatsable API v1** is for code that your own app runs by itself. Such code uses an API key, on Pro,
-  Agency and the 7-day trial, kept in the app's secrets and called from server-side code. It does not use
+  Agency and the free trial, kept in the app's secrets and called from server-side code. It does not use
   the skill or the server. https://docs.whatsable.app/api-reference/v1
 
 ## Updates

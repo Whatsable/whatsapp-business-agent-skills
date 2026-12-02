@@ -15,7 +15,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## Zapier
 
-- **What it is:** WhatsAble triggers and actions in Zapier: run Zaps on WhatsApp messages, send templates and media, schedule follow-ups, update contacts and check delivery status. Coexistence is supported; you keep the WhatsApp Business app on your phone.
+- **What it is:** WhatsAble triggers and actions in Zapier: run Zaps on WhatsApp messages, send templates and media, schedule follow-ups, update contacts and check delivery status. Build a Zap in the Zap editor or from an AI tool such as Claude, ChatGPT or Cursor. Coexistence is supported; you keep the WhatsApp Business app on your phone.
 - **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > Zapier
