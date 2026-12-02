@@ -16,7 +16,7 @@ Count messages, template sends, conversations, AI bots' work and broadcasts over
 
 Message counts for up to 90 days: sent, delivered, read, failed, received, by day or week, by sender, and the top failure codes. list_messages lists the messages.
 
-Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-da
 
 Each template's sends over up to 90 days, with delivery and read counts, most sent first.
 
-Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -42,7 +42,7 @@ Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-da
 
 Conversations and new contacts over up to 90 days, and how fast a first answer arrived, and from whom.
 
-Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -55,7 +55,7 @@ Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-da
 
 What the AI bots did over up to 90 days: turns, handoffs, reply times, held-back replies, labels and follow-ups.
 
-Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -68,7 +68,7 @@ Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-da
 
 Broadcasts started in up to 90 days, newest first, at most 200, with their counts.
 
-Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs analytics in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

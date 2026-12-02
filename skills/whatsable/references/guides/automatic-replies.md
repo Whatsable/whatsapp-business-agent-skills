@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Send a follow-up only if there is no reply
 
 - **What it is:** A scheduled message that sends only if the person has not replied, or only if labels still match.
-- **Plan:** Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 - **Who can do it:** The docs name no role: anyone who schedules a message in the inbox sets it.
 - **Where:** Inbox > the clock in the composer > Send only if
 - **The agent can:** schedule it with `schedule_message` and its `send_if`

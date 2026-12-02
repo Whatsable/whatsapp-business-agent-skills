@@ -32,7 +32,7 @@ A patient who writes back is in the [inbox](https://docs.whatsable.app/features/
 
 Turn on the [away message](https://docs.whatsable.app/features/automatic-replies) so a message at night gets one reply and the label Needs Review.
 
-Scheduled messages with conditions are on Work, Growth, Pro and Agency, on the Free plan, and during the 14-day trial. The Bulk Message plan does not include them. An AI agent that answers patients is on Growth, Pro and Agency.
+Scheduled messages with conditions are on Work, Growth, Pro and Agency, on the Free plan, and during the 7-day trial. The Bulk Message plan does not include them. An AI agent that answers patients is on Growth, Pro and Agency.
 
 ## FAQ
 
@@ -42,7 +42,7 @@ Not if you set the condition. Whatsable checks it when the message is due. A rep
 
 **Can the team see only their own patients?**
 
-On a plan with team roles, limit a Member to a label or a number. There is no assignee field. See [Route conversations to the right teammate](https://docs.whatsable.app/features/chat-assignment).
+On a plan with team roles, limit a Member to a label or a number. Assign a chat to a teammate by adding their person label. See [Route conversations to the right teammate](https://docs.whatsable.app/features/chat-assignment).
 
 ## Related
 

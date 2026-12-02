@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Seats and removing an empty seat
 
 - **What it is:** The owner's seat is free and each teammate is a paid seat; removing a teammate leaves an empty seat until the owner removes it.
-- **Plan:** Work, Growth, Pro, Agency and the 14-day trial.
+- **Plan:** Work, Growth, Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins invite. Only the owner removes an empty seat.
 - **Where:** Settings > Billing > Seats > Remove empty seat
 - **The agent can:** nothing here; the person does it in the app.

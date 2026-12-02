@@ -15,7 +15,7 @@ Schedule a text or a template, see what is scheduled, and cancel what has not be
 
 Schedule a text or template to send later, at `send_at`. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both. send_if makes it conditional: no_reply sends only if they have not answered; labels sends only if they carry (include) or lack (exclude) a label. A text reaches the person only if the 24-hour window is still open when it fires; a template is not limited by the window.
 
-Acts once per call. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -32,7 +32,7 @@ Acts once per call. It needs scheduled messages in the plan: Work, Growth, Pro, 
 
 Scheduled messages on this connection's numbers, newest first. Filter by `status`, `conversation_id` or `number_id`.
 
-Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, 
 
 One scheduled message: `pending`, then `sent`, `suppressed`, `failed`, `cancelled` or `missed`.
 
-Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -56,7 +56,7 @@ Reads only. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, 
 
 Cancel a `pending` scheduled message so it never sends. One that already fired, or is firing, cannot be cancelled.
 
-Changes or deletes data: it cannot be undone. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs scheduled messages in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

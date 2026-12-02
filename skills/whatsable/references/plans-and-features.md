@@ -4,7 +4,7 @@
 
 What each plan includes, from the plan rules the app and the API enforce. Prices are not listed here: they change, and the plans page has them. Read the account's own plan with `get_account` or `get_setup_status`; a tool call outside the plan answers `feature_not_in_plan`.
 
-| Feature | What it does | Bulk Message | Work | Growth | Pro | Agency | 14-day trial | Free plan |
+| Feature | What it does | Bulk Message | Work | Growth | Pro | Agency | 7-day trial | Free plan |
 |---|---|---|---|---|---|---|---|---|
 | the inbox | Read and answer every WhatsApp chat in one place, with your team. |  | yes | yes | yes | yes | yes |  |
 | templates | Create WhatsApp message templates and send them to Meta for approval. | yes | yes | yes | yes | yes | yes | yes |

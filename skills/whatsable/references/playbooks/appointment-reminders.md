@@ -28,7 +28,7 @@ A reply or the Cancelled label at that moment means nothing is sent. Scheduling 
 
 Someone who confirms or asks to move the time writes back to the [inbox](https://docs.whatsable.app/features/team-inbox), on a plan that includes it.
 
-Scheduled messages are on Work, Growth, Pro and Agency, on the Free plan, and during the 14-day trial. An older account on the legacy free tier has them too. Bulk Message does not.
+Scheduled messages are on Work, Growth, Pro and Agency, on the Free plan, and during the 7-day trial. An older account on the legacy free tier has them too. Bulk Message does not.
 
 ## FAQ
 

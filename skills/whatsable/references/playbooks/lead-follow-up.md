@@ -28,7 +28,7 @@ Whatsable does not decide at schedule time. When the message is due, a reply or 
 
 A handoff notifies the teammates who can see that conversation. See [Notifications](https://docs.whatsable.app/features/notifications).
 
-This schedule is on Work, Growth, Pro and Agency, on the Free plan, and during the 14-day trial. Bulk Message does not include it. Outside the 24-hour window the follow-up has to be a template.
+This schedule is on Work, Growth, Pro and Agency, on the Free plan, and during the 7-day trial. Bulk Message does not include it. Outside the 24-hour window the follow-up has to be a template.
 
 ## FAQ
 

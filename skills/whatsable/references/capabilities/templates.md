@@ -15,7 +15,7 @@ Find the approved templates a send can use, read their variables, submit new one
 
 Templates of this connection's WhatsApp Business Accounts, newest first. Only an `approved` one sends. A `yellow` or `red` quality score warns that Meta may pause it.
 
-Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Age
 
 One template: body, buttons, review `status`, Meta's `quality_score`, `variables`, the keys a send fills, and Meta's template id.
 
-Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Reads only. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Age
 
 Creates a template and submits it to Meta. The result is `pending`; get_template shows Meta's decision. Body variables are {{1}}, {{2}}, ... without gaps, each with one `body_examples` entry.
 
-Acts once per call. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -60,7 +60,7 @@ Acts once per call. It needs templates in the plan: Bulk Message, Work, Growth, 
 
 Delete a template at Meta and in Whatsable, for every number of its WhatsApp Business Account. It cannot be undone.
 
-Changes or deletes data: it cannot be undone. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs templates in the plan: Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

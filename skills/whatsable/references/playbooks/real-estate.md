@@ -22,7 +22,7 @@ Schedule a template for the next day, only if they have not replied, and only if
 
 **Route it to the right person**
 
-Limit a Member to the labels they work. There is no assignee field. See [Route conversations to the right teammate](https://docs.whatsable.app/features/chat-assignment).
+Limit a Member to the labels they work. Assign a chat to a teammate by adding their person label. See [Route conversations to the right teammate](https://docs.whatsable.app/features/chat-assignment).
 
 **Notify the people who can see it**
 

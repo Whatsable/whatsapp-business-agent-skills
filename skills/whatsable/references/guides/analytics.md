@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## The per-message delivery log
 
 - **What it is:** Every message with its delivery status, details and a CSV export.
-- **Plan:** Work, Growth, Pro, Agency, the 14-day trial and the Free plan. The Free plan does not include the message log.
+- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. The Free plan does not include the message log.
 - **Who can do it:** The owner, admins, and members with every number and label.
 - **Where:** Analytics > Messages > Message Logs
 - **The agent can:** read messages and their delivery status with `list_messages` and `get_message`

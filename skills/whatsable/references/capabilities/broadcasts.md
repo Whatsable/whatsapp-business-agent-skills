@@ -17,7 +17,7 @@ Send an approved template to many phones, now or later; follow each send.
 
 Broadcasts on this connection's numbers, newest first, with status and counts. Filter by `number_id` or `status`.
 
-Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Ag
 
 One broadcast's progress: status, recipients, and how many were sent, read, failed or pending. list_broadcast_recipients shows each send.
 
-Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Ag
 
 A broadcast's recipients, and how each send ended: `pending`, `sent`, `failed` or `skipped`.
 
-Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Reads only. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Ag
 
 Send an approved template to E.164 phones from one number, launched now, or at `scheduled_at`. find_contacts (`label_id`) gives a label's phones; a contact known only by a WhatsApp user id cannot be a recipient. get_broadcast and list_broadcast_recipients follow it.
 
-Acts once per call. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Acts once per call. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Acts once per call. It needs broadcasts in the plan: Bulk Message, Work, Growth,
 
 Cancel a scheduled, running or paused broadcast: every recipient whose message has not gone out is never sent and reads as `skipped`. set_broadcast_status pauses one for now.
 
-Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: B
 
 Pause a running broadcast or resume a paused one. A paused broadcast keeps its place; cancel_broadcast ends it.
 
-Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Bulk Message, Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

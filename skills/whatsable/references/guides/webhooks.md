@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Send events to your own URL
 
 - **What it is:** Send incoming and outgoing messages to a URL you run.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Webhooks
 - **The agent can:** nothing here; the person does it in the app.
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Per-conversation automations
 
 - **What it is:** Per chat: always send it to your automations, never, or pause while the team replies.
-- **Plan:** Pro, Agency and the 14-day trial. It shows only when an incoming-message webhook exists.
+- **Plan:** Pro, Agency and the 7-day trial. It shows only when an incoming-message webhook exists.
 - **Who can do it:** The docs name no role: it is in the contact panel of a conversation.
 - **Where:** Inbox > the contact panel > Automations
 - **The agent can:** nothing here; the person does it in the app.
@@ -25,7 +25,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Receive webhook events in your own code
 
 - **What it is:** Every field Whatsable posts from Settings, Webhooks, which shape includes it, and when the value is empty or missing.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Webhooks
 - **The agent can:** nothing here; the person does it in the app.

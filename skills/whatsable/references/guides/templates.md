@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Change a submitted template (duplicate it)
 
 - **What it is:** A submitted template cannot be edited: duplicate it to a draft, change it and submit the copy.
-- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 - **Who can do it:** Owners, admins and members.
 - **Where:** Templates > the template's menu > Duplicate to draft
 - **The agent can:** create the corrected template with `create_template` (Full access)
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Preview a template
 
 - **What it is:** The editor shows the message as the customer will see it.
-- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 - **Who can do it:** Owners, admins and members.
 - **Where:** Templates > New template
 - **The agent can:** read a template's text and variables with `get_template`
@@ -25,7 +25,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## One-time passcode (authentication) templates
 
 - **What it is:** One-time passcode templates, whose text Meta writes.
-- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 14-day trial and the Free plan.
+- **Plan:** Bulk Message, Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 - **Who can do it:** Owners, admins and members.
 - **Where:** Templates > New template > Authentication
 - **The agent can:** create one with `create_template`, category `authentication` (Full access)

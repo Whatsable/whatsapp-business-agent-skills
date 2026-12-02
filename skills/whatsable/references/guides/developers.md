@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Public API v1
 
 - **What it is:** The public REST API of Whatsable. Send WhatsApp messages and manage templates, contacts, broadcasts and AI bots from your own code.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the key it needs.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## API quickstart and authentication
 
 - **What it is:** Send one WhatsApp template with API v1, then read the status on the 201 response.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the key it needs.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.
@@ -25,7 +25,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## The OpenAPI file
 
 - **What it is:** Generate a TypeScript or Python client from the Whatsable API v1 OpenAPI file.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Anyone can read it.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.
@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## API errors
 
 - **What it is:** Every error code of the Whatsable API v1, what it means, and how to fix it.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Anyone can read it.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.
@@ -43,7 +43,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Rate limits
 
 - **What it is:** Whatsable API v1 rate limits (RateLimit headers, 429 rate_limited, Retry-After), legacy API and app request limits (600 a minute per organization, 429 ERROR_CODE_TOO_MANY_REQUESTS), Meta WhatsApp throughput (80 MPS default, 20 on Coexistence), messaging limits outside the 24h window, and error 130429.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Anyone can read it.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.
@@ -52,7 +52,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Embed the WhatsApp connection in your own product
 
 - **What it is:** Connect your WhatsApp Business Account to Whatsable with Meta's Embedded Signup. Meta WhatsApp Coexistence is supported, so you can keep the WhatsApp Business app on your phone.
-- **Plan:** Pro, Agency and the 14-day trial.
+- **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins.
 - **Where:** API keys
 - **The agent can:** nothing here; the person does it in the app.

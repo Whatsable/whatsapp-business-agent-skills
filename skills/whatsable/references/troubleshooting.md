@@ -60,6 +60,10 @@ A send that succeeds means WhatsApp accepted the message, not that it was delive
 - **The person who approved it** is no longer an owner or an admin, or left the organization. Their connections stop at once. Someone else who is an owner or an admin connects the app again.
 - **You did not use the app for 30 days.** The sign-in expired. Sign in again.
 
+### The agent skill is not working
+
+The skill is not the connection: the agent also needs the server connected, and an owner or an admin has to approve it. If the agent answers about Whatsable without calling a Whatsable tool, the server is not connected: connect it first. If the agent does not seem to know the skill, start a new chat, check that the folder `whatsable` is in its skills folder with `SKILL.md` at its top, and check that you did not install it twice, with a plugin and with `npx skills add`. [The agent skill](https://docs.whatsable.app/mcp/agent-skill#troubleshooting-and-questions) has the full list.
+
 ### Something else
 
 Message us on WhatsApp from the help link in Whatsable, and tell us which AI app you use and what the assistant answered.
