@@ -2,7 +2,7 @@
 
 # Conversations and AI
 
-See each conversation and whether its 24-hour window is open, read what happened and why the AI acted, mark one read or unread, add or delete an internal note only the team sees, switch the AI off or on in one conversation or choose which AI agent answers it, cancel a reply the AI is about to retry, mark an AI message's unverified figures as checked, and stop or allow follow-ups to one contact.
+See each conversation and its 24-hour window, read what happened and why the AI acted, mark one read or unread, add or delete a team-only note, switch the AI off or on in one conversation or choose which AI agent answers it, cancel an AI retry, mark an AI message's unverified figures as checked, stop follow-ups to a contact, cancel the AI's scheduled wake-up, and edit what the AI remembers about a contact.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -16,6 +16,11 @@ See each conversation and whether its 24-hour window is open, read what happened
 | `set_contact_follow_ups` | Turn AI Follow-ups On or Off for Contact | ai:write |  | yes | yes |
 | `cancel_ai_retry` | Cancel AI Retry | ai:write |  | yes | yes |
 | `mark_figures_checked` | Mark Figures Checked | messages:send |  | yes | yes |
+| `get_conversation_wake_up` | Get Conversation Wake-up | ai:read | yes | yes | yes |
+| `cancel_conversation_wake_up` | Cancel Conversation Wake-up | ai:write |  | yes | yes |
+| `list_contact_memory` | List Contact Memory | ai:read | yes | yes | yes |
+| `add_contact_memory` | Add Contact Memory | ai:write |  | yes | yes |
+| `delete_contact_memory` | Delete Contact Memory | ai:write |  | yes | yes |
 
 ## `list_conversations`
 
@@ -135,5 +140,57 @@ Changes or deletes data: it cannot be undone.
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `id` | string | yes | The message id. |
+
+## `get_conversation_wake_up`
+
+When and why the AI agent will act on a conversation again, if it scheduled that.
+
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `conversation_id` | string | yes |  |
+
+## `cancel_conversation_wake_up`
+
+Cancel the date the AI agent scheduled to act on a conversation again.
+
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `conversation_id` | string | yes |  |
+
+## `list_contact_memory`
+
+The facts every AI agent remembers about a contact, with their ids.
+
+Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `contact_id` | string | yes |  |
+
+## `add_contact_memory`
+
+Add a fact every AI agent reads about a contact. Full at 30: delete one first.
+
+Acts once per call. It needs AI agents in the plan: Growth, Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `contact_id` | string | yes |  |
+| `text` | string | yes |  |
+
+## `delete_contact_memory`
+
+Delete a memory fact (id from list_contact_memory). It cannot be undone.
+
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Growth, Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `contact_id` | string | yes |  |
+| `fact_id` | string | yes |  |
 
 Docs: https://docs.whatsable.app/mcp#conversations-and-ai

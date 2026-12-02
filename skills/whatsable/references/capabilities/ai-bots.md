@@ -2,7 +2,7 @@
 
 # AI bots
 
-Read and change the AI bots, create or copy one, and choose which answers on each number.
+Read and change the AI bots, create or copy one, choose which answers on each number, and manage their actions.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -16,6 +16,15 @@ Read and change the AI bots, create or copy one, and choose which answers on eac
 | `delete_ai_bot` | Delete AI Bot | ai:configure |  |  | yes |
 | `assign_ai_bot_to_number` | Assign AI Bot to Number | ai:write |  | yes | yes |
 | `read_ai_bot_text` | Read AI Bot Text | ai:read | yes | yes | yes |
+| `list_ai_bot_actions` | List AI Bot Actions | ai:read | yes | yes | yes |
+| `list_app_connections` | List App Connections | ai:read | yes | yes | yes |
+| `add_ai_bot_app_action` | Add AI Bot App Action | ai:configure |  |  | yes |
+| `update_ai_bot_app_action` | Update AI Bot App Action | ai:configure |  |  | yes |
+| `remove_ai_bot_app_action` | Remove AI Bot App Action | ai:configure |  |  | yes |
+| `list_app_capabilities` | List App Capabilities | ai:read | yes | yes | yes |
+| `list_ai_bot_app_setups` | List AI Bot App Setups | ai:read | yes | yes | yes |
+| `set_ai_bot_app_setup` | Set AI Bot App Setup | ai:configure |  |  | yes |
+| `remove_ai_bot_app_setup` | Remove AI Bot App Setup | ai:configure |  |  | yes |
 
 ## `list_ai_bots`
 
@@ -162,5 +171,113 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 14-day t
 | `offset` | integer |  |  |
 | `limit` | integer |  | Characters. |
 | `version` | string |  | The first page's `updated_at`; a later page is refused if the bot changed. |
+
+## `list_ai_bot_actions`
+
+The actions an AI bot may run in other systems (HTTP requests and app actions), and the inputs it fills in.
+
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+
+## `list_app_connections`
+
+The app accounts (Google Calendar, HubSpot, Slack...) the organization connected for its AI agents.
+
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+No parameters.
+
+## `add_ai_bot_app_action`
+
+Give an AI agent an action of a connected app. Each required input goes in fixed or agent_inputs.
+
+Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+| `name` | string | yes |  |
+| `description` | string | yes | When the agent runs it. |
+| `read_only` | boolean |  | A lookup: it only reads. |
+| `app` | string | yes |  |
+| `account_id` | string | yes | From list_app_connections. |
+| `component_key` | string | yes | e.g. google_calendar-create-event. |
+| `fixed` | object |  | Inputs you choose: {"name": {"value": ...}}. |
+| `agent_inputs` | array of string |  | Inputs the agent fills. |
+
+## `update_ai_bot_app_action`
+
+Change an app action of an AI agent. fixed and agent_inputs change together.
+
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+| `action_id` | string | yes |  |
+| `name` | string |  |  |
+| `description` | string |  |  |
+| `read_only` | boolean |  |  |
+| `account_id` | string |  |  |
+| `fixed` | object |  |  |
+| `agent_inputs` | array of string |  |  |
+
+## `remove_ai_bot_app_action`
+
+Remove an app action from an AI agent. An action no other agent holds is deleted.
+
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+| `action_id` | string | yes |  |
+
+## `list_app_capabilities`
+
+What an AI agent can do in each app (Google Calendar, Slack, HubSpot), and the question each app asks.
+
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+No parameters.
+
+## `list_ai_bot_app_setups`
+
+The app capabilities an AI agent has switched on, one setup per connected account.
+
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+
+## `set_ai_bot_app_setup`
+
+Set an AI agent's capabilities for a connected account. Replaces its setup: one left out is off.
+
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+| `account_id` | string | yes | From list_app_connections. |
+| `answers` | object |  | The app's question, by key. |
+| `instructions` | string |  |  |
+| `capabilities` | array of "google_calendar.check_availability" or "google_calendar.book" or "google_calendar.manage" or "slack.alert_team" or "hubspot.save_lead" or "hubspot.add_note" | yes | Ids from list_app_capabilities. |
+| `settings` | value |  | Calendar only: hours (end exclusive), ISO weekdays, minutes. Omitted: 9-18, Mon-Fri, 30. |
+
+## `remove_ai_bot_app_setup`
+
+Switch off every capability of a connected account for an AI agent. The account stays connected.
+
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `bot_id` | string | yes |  |
+| `account_id` | string | yes |  |
 
 Docs: https://docs.whatsable.app/mcp#ai-bots

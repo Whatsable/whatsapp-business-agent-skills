@@ -24,6 +24,7 @@ Every menu entry and settings page, named as the English app names it. A person 
 | Settings > Automatic replies > Saved replies | https://console.whatsable.app/settings/saved-replies | Everyone |  | Settings > Automatic replies |
 | Settings > Automatic replies > Away message | https://console.whatsable.app/settings/away-message | Everyone |  | Settings > Automatic replies |
 | Settings > Automatic replies > Keep window open | https://console.whatsable.app/settings/keep-window-open | Everyone |  | Settings > Automatic replies |
+| Integrations > Apps | https://console.whatsable.app/integrations/apps | Everyone | AI agent actions | Sidebar > Integrations |
 | Integrations > n8n | https://console.whatsable.app/integrations/n8n | Everyone | integrations | Sidebar > Integrations |
 | Integrations > Make | https://console.whatsable.app/integrations/make | Everyone | integrations | Sidebar > Integrations |
 | Integrations > Zapier | https://console.whatsable.app/integrations/zapier | Everyone | integrations | Sidebar > Integrations |

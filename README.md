@@ -25,9 +25,9 @@ Pick one route per agent: the plugin and `npx skills` together install the skill
 ## What is inside
 
 - 24 workflows and 12 concept notes from the MCP server's own guide.
-- 63 tools in 10 capability files, with their access and parameters.
+- 77 tools in 10 capability files, with their access and parameters.
 - 76 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 190 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 201 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
