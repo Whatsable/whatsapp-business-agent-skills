@@ -12,3 +12,12 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Where:** The organization switcher, at the top of the sidebar > Create client organization > Create organization
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/features/client-organizations.md, section "create-a-client-organization". For the person: https://docs.whatsable.app/features/client-organizations#create-a-client-organization
+
+## Show your brand to client organizations
+
+- **What it is:** On Agency from 6,000 contacts, client organizations show the agency's product name, logo, icon, color and support contacts instead of Whatsable.
+- **Plan:** Agency. Agency from 6,000 contacts. The agency organization itself keeps the Whatsable look.
+- **Who can do it:** The owner of the agency organization.
+- **Where:** Settings > White-label > Show my brand to client organizations > Save
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/white-label.md, section "set-up-your-brand". For the person: https://docs.whatsable.app/features/white-label#set-up-your-brand

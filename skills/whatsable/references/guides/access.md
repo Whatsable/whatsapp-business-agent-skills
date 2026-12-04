@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Create, reveal, roll or revoke an API key
 
 - **What it is:** Keys for developers, automation tools and AI apps that cannot sign in: create, reveal, roll and revoke them.
-- **Plan:** Pro, Agency and the 7-day trial. A key needs a connected number first.
+- **Plan:** Pro, Agency and the 7-day trial. A key made before any number is connected works with every channel connected later.
 - **Who can do it:** Owners and admins. A member cannot open API keys.
 - **Where:** API keys > Create API key
 - **The agent can:** nothing here; the person does it in the app.
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## See or revoke a connected AI app
 
 - **What it is:** Every AI app connected to the organization, with its access, numbers, who connected it and when it was last used.
-- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. Removing Whatsable from the AI app does not revoke the connection. A connection cannot be edited: revoke it and connect again.
+- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. Removing Whatsable from the AI app does not revoke the connection. The owner changes a connection's access with Change access on Connect your AI; to change its numbers, revoke it and connect again.
 - **Who can do it:** Owners and admins.
 - **Where:** API keys > Connected AI apps > Revoke
 - **The agent can:** nothing here; the person does it in the app.

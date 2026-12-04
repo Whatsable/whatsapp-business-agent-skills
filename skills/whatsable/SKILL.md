@@ -92,7 +92,7 @@ example, a broadcast needs no CSV: find the contacts (`find_contacts` with a lab
 | When the person asks | Read |
 |---|---|
 | "Help me set up Whatsable." | [Get started](references/workflows/get-started.md) |
-| "Run a business check-up of my chats." | [Business check-up](references/workflows/business-check-up.md) |
+| "What do customers keep asking?" | [Business check-up](references/workflows/business-check-up.md) |
 | "Did we miss any messages this week?" | [Find missed messages](references/workflows/find-missed-messages.md) |
 | "Find sales opportunities in my chats." | [Find sales opportunities](references/workflows/find-sales-opportunities.md) |
 | "Prepare the templates my business needs." | [Prepare starter templates](references/workflows/prepare-starter-templates.md) |

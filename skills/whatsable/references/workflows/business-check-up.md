@@ -4,7 +4,7 @@
 
 **Goal:** Read the recent chats, name the type of business, and report what it misses and what to do next.
 
-**People ask:** "Run a business check-up of my chats." · "What do my WhatsApp chats say about my business?"
+**People ask:** "What do customers keep asking?" · "What are customers asking for that we are not answering?"
 
 **Access needed:** Read only.
 

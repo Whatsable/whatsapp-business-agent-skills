@@ -4,7 +4,7 @@
 
 **Goal:** List the chats still waiting for an answer, and reply to them.
 
-**People ask:** "Who is waiting for an answer?" · "Which customers have we not answered yet today?"
+**People ask:** "Who is waiting for an answer?" · "Which customers have we not answered yet today?" · "Who's waiting for a reply? Draft an answer for each."
 
 **Access needed:** Send and read. Read only can run steps 1 to 2.
 

@@ -15,17 +15,18 @@ From the Whatsable docs. When the connection itself fails, start here; when a me
 
 ### The sign-in page refuses
 
-- **"Only owners and admins of an organization can connect an AI app to it."** or **"Only owners and admins can connect an AI app."**: ask an owner of the organization to connect the app, or to make you an admin.
+- **"Only owners and admins of an organization can connect an AI app to it."** or **"Only owners and admins can connect an AI app."**: ask an owner of the organization to connect the app, or to make you an admin. The list shows only organizations you own or administer.
 - **An organization is greyed out, "Plan not active":** renew the plan in **Billing**, or choose another organization.
-- **"Plan does not include the API":** the organization's plan does not include the API. Change the plan in **Billing**.
-- **"This organization has no connected WhatsApp number":** connect a number in **Channels**, then connect the app again.
+- **An organization is greyed out, "Plan does not include the API":** its plan, Bulk Message, does not include the MCP server. Change the plan in **Billing**, or choose another organization.
 - **"This link has expired":** you took more than ten minutes. Go back to the AI app and start connecting again.
+
+You do not need a WhatsApp number to connect: the app can use every number you connect later.
 
 ### A tool is missing
 
-The assistant sees only the tools that its access allows. With **Send and read**, for example, it cannot create templates or broadcasts, and with **Read only** it cannot send. To give it more, revoke the connection and connect again with more access. See [Change what an app can do](https://docs.whatsable.app/mcp/manage-access#change-what-an-app-can-do).
+The assistant sees only the tools that its access allows. With **Send and read**, for example, it cannot create templates or broadcasts, and with **Read only** it cannot send. To give it more, the owner uses **Change access** on the app's row in **Connect your AI**. It applies at the next request. See [Change what an app can do](https://docs.whatsable.app/mcp/manage-access#change-what-an-app-can-do).
 
-A tool the assistant can use sometimes points to one it cannot. The assistant then reads the missing permission next to that tool's name, for example `send_template_message [needs messages:send]`. That is the permission to add when you connect again. A tool outside the connection's access cannot be called at all: Whatsable refuses it and nothing is sent or changed.
+A tool the assistant can use sometimes points to one it cannot. The assistant then reads the missing permission next to that tool's name, for example `send_template_message [needs messages:send]`. That is the permission the access level must include. A tool outside the connection's access cannot be called at all: Whatsable refuses it and nothing is sent or changed.
 
 If the access is right, your AI app may hold an old list of tools. Start a new chat, or refresh the app in its settings (ChatGPT needs **Refresh**).
 
@@ -49,7 +50,10 @@ A send that succeeds means WhatsApp accepted the message, not that it was delive
 
 | The error starts with | What it means |
 | --- | --- |
-| **No active plan** or **Feature not in your plan** | Your Whatsable plan changed. Renew or change it in **Billing**. The connection works again once the plan includes the MCP server: any plan except Bulk Message, including the Free plan. |
+| **No active plan** | The organization's plan is not active. Renew it in **Billing**. |
+| **Feature not in your plan** | The plan does not include what this tool uses, and the error names the feature, such as broadcasts on the Free plan. Change the plan in **Billing**. |
+| **Free plan contact limit reached** | The send would reach a new person beyond the Free plan's limit. A reply to someone already messaged still sends. |
+| **Number over the plan** | This number is above the plan's number count. It still receives messages and sends nothing. Remove a number, or change the plan. |
 | **Number not allowed for this key** | The connection does not include that number. Revoke it in **Connected AI apps**, then connect again and choose the number. |
 | **Input validation error** | The assistant sent a field the tool does not have, often a misspelled filter. Nothing ran. Ask it to try again; the error names the field. |
 | **Too many requests** | The connection hit a rate limit. The error says how many seconds to wait. Each connection has the same limits as an API key. |
@@ -122,7 +126,7 @@ Source: https://docs.whatsable.app/mcp/connect-number
 
 ## Access and connections
 
-When you connect an AI app, Whatsable asks you to sign in and approve what the app may do. The approval creates a **connection**. A connection works like an API key that only that AI app holds: it has the access and the numbers you chose, and you can revoke it.
+When you connect an AI app, Whatsable asks you to sign in and approve what the app may do. The approval creates a **connection**. A connection works like an API key that only that AI app holds: it has the access and the numbers you chose. The owner can change its access later, and an owner or admin can revoke it.
 
 ### What you approve
 
@@ -136,7 +140,7 @@ The AI app sends you to Whatsable in your browser. There are three steps.
 
 **Choose the organization**
 
-    Pick the organization the app will work with. An organization is greyed out when you cannot connect it, and the page says why: its plan is not active, or its plan does not include the API. Only owners and admins can connect an AI app.
+    Pick the organization the app will work with. The list shows only organizations you own or administer: only they can connect an AI app. One is greyed out only for a plan problem, and the page says which: "Plan not active", or "Plan does not include the API", which means the plan (Bulk Message) does not include the MCP server.
 
 *Choose an organization*
 
@@ -148,7 +152,7 @@ The AI app sends you to Whatsable in your browser. There are three steps.
     - **Default number**: the number the app sends from unless it is told otherwise.
     - **Numbers it can use**: only the default number, all numbers, or specific numbers.
 
-    If your account has no connected number yet, the page approves all numbers with no default. The first number you connect afterwards becomes the app's default number, and the app keeps all numbers.
+    You do not need a number to connect. If your account has no connected number yet, the page approves all numbers with no default. The first number you connect afterwards becomes the app's default number, and the app keeps all numbers.
 
     Under the title, the page shows where you go back to after you answer. Check that it is the AI app you started from. Then choose **Approve**, or **Deny** to cancel.
 
@@ -158,11 +162,11 @@ The AI app sends you to Whatsable in your browser. There are three steps.
 
 | Access | What the assistant can do |
 | --- | --- |
-| **Full access** | Everything the API can do, including anything added later: send, create and delete templates, create labels, create, pause and resume broadcasts, turn the AI on or off in a conversation, and change AI agents. |
-| **Send and read** | Send messages, react to a message with an emoji, read everything, add, update and label contacts, mark chats read or unread, add and delete internal notes, mark an AI message's figures as checked, turn the AI off or on in a conversation or choose its agent, cancel a reply the AI is about to retry, read saved replies, turn a contact's AI follow-ups off or on, and choose which AI agent answers on a number. It cannot create, rename or delete labels, create templates or broadcasts, or edit an AI agent. |
+| **Full access** | Everything the API can do, including anything added later. Beyond **Send and read**: create and delete templates, create, rename and delete labels, create, pause and resume broadcasts, create and change AI agents with their knowledge, files, actions and app setups, and create a [number connect link](https://docs.whatsable.app/mcp/connect-number). |
+| **Send and read** | Send messages and upload media, schedule messages, react to a message with an emoji, read everything, add, update and label contacts, mark chats read or unread, add and delete internal notes, mark an AI message's figures as checked, turn the AI off or on in a conversation or choose its agent, cancel a reply the AI is about to retry, cancel a scheduled wake-up, add and delete contact memory, read saved replies, turn a contact's AI follow-ups off or on, and choose which AI agent answers on a number. It cannot create, rename or delete labels, create templates or broadcasts, edit an AI agent, or create a number connect link. |
 | **Read only** | Read numbers, templates, messages, contacts, broadcasts, AI agents, team members and saved replies. It cannot send or change anything. |
 
-A connection or API key made with **Send and read** before it could turn the AI off and on shows as **Custom** and lacks that. The same goes for a **Send and read** or **Read only** connection made before it could read the team: it shows as **Custom** and cannot list team members. To get either, revoke it and connect again.
+A connection or API key made with **Send and read** before it could turn the AI off and on shows as **Custom** and lacks that. The same goes for a **Send and read** or **Read only** connection made before it could read the team: it shows as **Custom** and cannot list team members. To give a connection the current level, the owner uses **Change access** (below). An API key keeps its scopes: create a new key.
 
 No access level can change the team. Inviting someone, changing a role and removing someone stay in **Settings > Team**, for a person signed in to Whatsable.
 
@@ -170,7 +174,9 @@ The assistant sees only the tools its access allows. Choose **Read only** to let
 
 ### See your connected AI apps
 
-Open **API keys** in the sidebar. The **Connected AI apps** list shows every app connected to the organization: its access, its numbers, who connected it, when, and when it was last used.
+Open **API keys** in the sidebar. The **Connected AI apps** list shows every app connected to the organization: its access, its numbers, who connected it, when, and when it was last used. **Connect your AI** in the sidebar lists the same apps with their access, and is where the owner changes it.
+
+When you connect the same AI app to the same organization again, the new connection replaces your earlier one.
 
 *API keys in the sidebar, then Connected AI apps*
 
@@ -188,7 +194,9 @@ A connection is also revoked by itself when the person who approved it stops bei
 
 ### Change what an app can do
 
-You cannot edit a connection. To change its access or its numbers, revoke it in Whatsable, then connect the app again. The approval page opens again, and you choose anew.
+The owner can change a connection's access level: open **Connect your AI** in the sidebar, choose **Change access** on the app's row, pick a level and **Save**. It applies at the app's next request. Admins cannot change access.
+
+The numbers cannot be changed this way. To change them, revoke the connection, then connect the app again and choose anew.
 
 ### Connect with an API key instead
 

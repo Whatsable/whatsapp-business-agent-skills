@@ -6,7 +6,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## Make
 
-- **What it is:** Whatsable modules in Make: triggers for incoming WhatsApp messages, actions that send templates, schedule follow-ups and update contacts, and a delivery status search. Coexistence is supported.
+- **What it is:** The Whatsable app in Make: which modules to use, how to connect your API key, how the pause, combined messages, conditional follow-ups and voice-note transcripts work in Make, recipes and troubleshooting.
 - **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > Make
@@ -15,7 +15,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## Zapier
 
-- **What it is:** WhatsAble triggers and actions in Zapier: run Zaps on WhatsApp messages, send templates and media, schedule follow-ups, update contacts and check delivery status. Build a Zap in the Zap editor or from an AI tool such as Claude, ChatGPT or Cursor. Coexistence is supported; you keep the WhatsApp Business app on your phone.
+- **What it is:** The Whatsable app in Zapier: start Zaps on incoming and outgoing WhatsApp messages, send templates and media, schedule follow-ups that check reply and label conditions when due, update contacts and check delivery. Covers the team-reply pause, combined quick messages and audio transcripts. Build in the Zap editor or from Claude, ChatGPT or Cursor.
 - **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > Zapier
@@ -24,7 +24,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## n8n
 
-- **What it is:** Connect Whatsable with n8n. Run workflows on WhatsApp messages, send templates and media, schedule messages and update contacts with the verified Whatsable node. Coexistence is supported; you keep the WhatsApp Business app on your phone.
+- **What it is:** Connect Whatsable with n8n through the verified n8n package n8n-nodes-whatsable. Start workflows on incoming and outgoing WhatsApp messages, send and schedule templates and media, and update contacts. Covers the pause when your team replies, combined quick messages, scheduled conditions and voice-note transcripts.
 - **Plan:** Pro, Agency and the 7-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > n8n

@@ -4,7 +4,7 @@
 
 **Goal:** Catch the person up on recent chats without sending anything.
 
-**People ask:** "Catch me up on today's chats." · "Which customers are still waiting for a reply?"
+**People ask:** "Catch me up on today's chats." · "Which customers are still waiting for a reply?" · "Summarize today's WhatsApp chats and tell me what needs my attention."
 
 **Access needed:** Read only.
 
