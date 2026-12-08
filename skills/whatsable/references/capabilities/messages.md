@@ -17,7 +17,7 @@ Read the messages on this connection's numbers, send texts, templates and media,
 
 ## `list_messages`
 
-Messages on this connection's numbers, newest first. `query` searches one conversation's or contact's messages. A media `url` lasts 15 minutes.
+Messages on this connection's numbers and accounts, newest first. `query` searches one conversation's or contact's messages. A media `url` lasts 15 minutes.
 
 Reads only.
 
@@ -25,6 +25,7 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
 | `conversation_id` | string |  |  |
 | `contact_id` | string |  |  |
 | `number_id` | string |  |  |
@@ -46,48 +47,50 @@ Reads only.
 
 ## `send_text_message`
 
-Send a text, optionally with up to three reply buttons. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
+Send a text, optionally with up to three reply buttons (not on Instagram). Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
 
 Acts once per call.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `to` | string |  | A new phone or user id creates a contact. |
-| `conversation_id` | string |  | Replies from its number. |
+| `conversation_id` | string |  | Replies from its number or account. |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "web" |  | Absent: WhatsApp. Name `instagram`, `messenger` or `web` (website chat) to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
-| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). |
+| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). WhatsApp only. |
 | `body` | string | yes | Up to 4,096 characters, 1,024 with `buttons`. |
 | `preview_url` | boolean |  | Show a preview of the first link. Off by default. |
 | `buttons` | array of object |  | Up to three reply buttons, ids and titles unique. |
 
 ## `send_template_message`
 
-Send an approved template: the only message outside the 24-hour window, or to someone who never wrote. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
+Send an approved template: the only message outside the 24-hour window, or to someone who never wrote. WhatsApp only. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
 
 Acts once per call.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `to` | string |  | A new phone or user id creates a contact. |
-| `conversation_id` | string |  | Replies from its number. |
+| `conversation_id` | string |  | Replies from its number or account. |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
 | `template` | object | yes |  |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
 
 ## `send_media_message`
 
-Send an image, video, audio, document or sticker by public HTTPS link or upload. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
+Send an image, video, audio, document or sticker by public HTTPS link or upload. Instagram and Messenger take no caption or sticker. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
 
 Acts once per call.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `to` | string |  | A new phone or user id creates a contact. |
-| `conversation_id` | string |  | Replies from its number. |
+| `conversation_id` | string |  | Replies from its number or account. |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
+| `channel` | "whatsapp" or "instagram" or "messenger" |  | Absent: WhatsApp. Name `instagram` or `messenger` to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
-| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). |
+| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). WhatsApp only. |
 | `kind` | "image" or "video" or "audio" or "document" or "sticker" | yes | A `sticker` is a WebP image. |
 | `url` | string |  | A public HTTPS link, no sign-in. |
 | `media_id` | string |  | An id from upload_media. |

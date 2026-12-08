@@ -57,5 +57,10 @@ Acts once per call.
 |---|---|---|---|
 | `email` | string |  | A teammate's address. |
 | `name` | string |  | For the greeting. |
+| `expires_in_hours` | integer |  | Hours, 1-720. Default 24. |
+| `revoke_previous` | boolean |  | Earlier open links stop working. |
+| `success_redirect_url` | string |  | https page after connecting. |
+| `failure_redirect_url` | string |  | https page offered on failure. |
+| `language` | "en" or "es" or "pt" or "fr" or "de" or "it" or "ar" or "he" |  | Page language. |
 
 Docs: https://docs.whatsable.app/mcp#account-and-numbers

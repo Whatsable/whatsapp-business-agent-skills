@@ -40,6 +40,15 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/features/website-chat.md, section "add-a-widget-to-your-website". For the person: https://docs.whatsable.app/features/website-chat#add-a-widget-to-your-website
 
+## Ask website visitors to rate a conversation
+
+- **What it is:** The website chat asks a visitor to rate the conversation from 1 to 5 stars once it goes quiet; the ratings show in the inbox.
+- **Plan:** Every plan.
+- **Who can do it:** Owners and admins change the widget settings. Anyone who can open the conversation sees its ratings.
+- **Where:** Settings > Channels > the widget > Setup > Conversation rating
+- **The agent can:** read a conversation's ratings with `list_conversation_ratings`; turning ratings on is in the app only
+- **Full steps:** https://docs.whatsable.app/features/conversation-ratings.md, section "turn-on-ratings". For the person: https://docs.whatsable.app/features/conversation-ratings#turn-on-ratings
+
 ## Pause or resume a number
 
 - **What it is:** Pause stops sending from a number and makes its chats read-only until Resume.

@@ -8,4 +8,6 @@ Outside the window, or to someone who has not written before, only an approved t
 
 A scheduled text reaches the person only if the window is still open when it is sent. A template is not limited by the window.
 
+Instagram and Messenger have a window of their own and no templates: see "Instagram and Messenger".
+
 Docs: https://docs.whatsable.app/mcp/concepts#24-hour-window

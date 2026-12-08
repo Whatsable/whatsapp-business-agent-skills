@@ -20,7 +20,7 @@ Acts once per call. It needs scheduled messages in the plan: Work, Growth, Pro, 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `to` | string |  | A new phone or user id creates a contact. |
-| `conversation_id` | string |  | Replies from its number. |
+| `conversation_id` | string |  | Replies from its number or account. |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
 | `text` | object |  | A text message. Or send `template`. |
 | `template` | object |  | Approved, by `id` or `name` and `language`, `variables` as get_template lists. Or `text`. |

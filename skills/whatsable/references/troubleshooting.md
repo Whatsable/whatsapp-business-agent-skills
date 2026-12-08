@@ -81,7 +81,7 @@ When your AI app is connected to Whatsable and your account has no WhatsApp numb
 ### What the link does
 
 - **It connects one WhatsApp Business number** to the account that created the link. The page shows the account's name, so the person knows where the number goes.
-- **It works for 24 hours.** After that, the page says that the link has expired.
+- **It works for 24 hours**, or 1 hour to 30 days when asked. After that, the page says when it stopped.
 - **Opening the page does not use the link up.** The link is used up only when a number connects through it. If Meta's signup is cancelled or fails, the same link still works.
 - **A used link shows that it was used.** To connect another number, ask your AI app for a new link.
 - **The number counts like any other number.** The [trial](https://docs.whatsable.app/mcp/plans) starts when the account connects its first number, and the plan's number limit applies.
@@ -120,7 +120,7 @@ The page says when the number is connected. If WhatsApp asks for the number's si
 
 ### From the API
 
-The same link comes from [`POST /v1/number-connect-links`](https://docs.whatsable.app/api-reference/v1/numbers/create-number-connect-link). Send an empty body to get the link, or `email` (and an optional `name`) to email it. The API key must have Full access; a key with a list of scopes answers `403 insufficient_scope`.
+The same link comes from [`POST /v1/number-connect-links`](https://docs.whatsable.app/api-reference/v1/numbers/create-number-connect-link). Send an empty body to get the link, or `email` (and an optional `name`) to email it. The API key must have Full access; a key with a list of scopes answers `403 insufficient_scope`. Optional fields set the expiry (`expires_in_hours`), revoke the open links (`revoke_previous`; a revoked link answers `410`), the page's `language`, and https pages to open after success or failure. With [white-label](https://docs.whatsable.app/features/white-label#the-connect-page), a client's page wears the agency's brand.
 
 Source: https://docs.whatsable.app/mcp/connect-number
 

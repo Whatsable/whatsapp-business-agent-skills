@@ -12,9 +12,10 @@
 
 ## Steps
 
-1. List them with list_conversations and awaiting_reply true, newest first: each chat's last message came from the customer, and each shows its 24-hour window.
+1. List them with list_conversations, channel all and awaiting_reply true, newest first: each chat's last message came from the customer, and each shows its channel and its 24-hour window.
 2. Summarize who waits, since when and what about, and read the chats the person picks with read_conversation.
 3. While the window is open, send_text_message sends the reply in that conversation; this pauses the AI agent there by default, and the result says so: tell the person.
 4. If the window has closed, only an approved template reaches them: pick one with list_templates, read its variables with get_template, and send it with send_template_message.
+5. On Instagram or Messenger, send_text_message takes that conversation's channel; once its window has closed nothing reaches the person there, not even a template.
 
 Docs: https://docs.whatsable.app/mcp/workflows#who-is-waiting

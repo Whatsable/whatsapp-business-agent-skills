@@ -2,7 +2,7 @@
 
 # Conversations and AI
 
-See each conversation and its 24-hour window, read what happened and why the AI acted, mark one read or unread, add or delete a team-only note, switch the AI off or on in one conversation or choose which AI agent answers it, cancel an AI retry, mark an AI message's unverified figures as checked, stop follow-ups to a contact, cancel the AI's scheduled wake-up, and edit what the AI remembers about a contact.
+See each conversation, on any channel, and its 24-hour window, read what happened and why the AI acted, mark one read or unread, add or delete a team-only note, switch the AI off or on in one conversation or choose which AI agent answers it, cancel an AI retry, mark an AI message's unverified figures as checked, read visitor ratings, stop follow-ups to a contact, cancel the AI's scheduled wake-up, and edit what the AI remembers about a contact.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -21,10 +21,11 @@ See each conversation and its 24-hour window, read what happened and why the AI 
 | `list_contact_memory` | List Contact Memory | ai:read | yes | yes | yes |
 | `add_contact_memory` | Add Contact Memory | ai:write |  | yes | yes |
 | `delete_contact_memory` | Delete Contact Memory | ai:write |  | yes | yes |
+| `list_conversation_ratings` | List Conversation Ratings | messages:read | yes | yes | yes |
 
 ## `list_conversations`
 
-Conversations on this connection's numbers, latest message first. `query` matches contact name or last message. Filter by `unread`, `awaiting_reply`, `window_open`, `label_id` and more.
+Conversations on this connection's numbers and accounts, latest message first. `query` matches contact name or last message. Filter by `unread`, `awaiting_reply`, `window_open`, `label_id` and more.
 
 Reads only.
 
@@ -32,6 +33,7 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
 | `number_id` | string |  |  |
 | `contact_id` | string |  |  |
 | `updated_after` | string |  |  |
@@ -44,7 +46,7 @@ Reads only.
 
 ## `get_conversation`
 
-One conversation: contact, last message preview, `awaiting_reply` (they wrote last), unread count, `window_open` (the 24-hour window), and `ai` (its bot; active, off, paused by a person or handed off).
+One conversation: contact, last message preview, `awaiting_reply` (they wrote last), unread count, `window_open` (the 24-hour window, on any channel), and `ai` (its bot; active, off, paused by a person or handed off).
 
 Reads only.
 
@@ -192,5 +194,17 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Gr
 |---|---|---|---|
 | `contact_id` | string | yes |  |
 | `fact_id` | string | yes |  |
+
+## `list_conversation_ratings`
+
+How website visitors rated a conversation, newest first: 1 to 5 stars and a comment, or why none.
+
+Reads only.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes | The conversation id. |
+| `limit` | integer |  |  |
+| `cursor` | string |  |  |
 
 Docs: https://docs.whatsable.app/mcp#conversations-and-ai

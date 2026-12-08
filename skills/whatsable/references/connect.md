@@ -89,6 +89,13 @@ https://docs.whatsable.app/mcp/connect/gemini
 
 https://docs.whatsable.app/mcp/connect/windsurf
 
+**n8n.** Credentials > Create credential > **MCP OAuth2 API**. Server URL `https://api.whatsable.app/mcp`, leave **Register
+Client Automatically** on and **Resource URL** empty, save, then **Connect** and approve. In the workflow,
+add an AI Agent with the **MCP Client Tool** node: Endpoint `https://api.whatsable.app/mcp`, Server Transport **HTTP
+Streamable**, Authentication **MCP OAuth2**, and that credential. Set **Tools to Include** to **Selected**
+and tick only the tools the workflow needs. With a key: Authentication **Bearer Auth**.
+https://docs.whatsable.app/mcp/connect/n8n
+
 **Any other app.** Add a remote MCP server with the URL above and Streamable HTTP. An app that only starts
 local commands can use the open-source bridge (it needs Node.js):
 

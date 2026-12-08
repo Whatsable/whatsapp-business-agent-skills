@@ -1,6 +1,6 @@
 ---
 name: whatsable
-description: "Work with a business's WhatsApp through Whatsable: read and answer customer chats, find who is waiting or was missed, send messages and approved templates, schedule follow-ups, run broadcasts, manage contacts and labels, take over from or change the AI agent, and report on messages and conversations. Also explains how to set up anything in the Whatsable app, such as channels, the team, automatic replies, webhooks, integrations and billing. Use whenever the person mentions Whatsable, their WhatsApp Business number or inbox, customers who wrote on WhatsApp, WhatsApp templates, broadcasts or the WhatsApp AI bot, even if they do not name Whatsable."
+description: "Work with a business's WhatsApp, Instagram and Messenger through Whatsable: read and answer customer chats, find who is waiting or was missed, send messages and approved templates, schedule follow-ups, run broadcasts, manage contacts and labels, take over from or change the AI agent, and report on messages and conversations. Also explains how to set up anything in the Whatsable app, such as channels, the team, automatic replies, webhooks, integrations and billing. Use whenever the person mentions Whatsable, their WhatsApp Business number or inbox, customers who wrote on WhatsApp, Instagram DMs or Messenger, WhatsApp templates, broadcasts or the WhatsApp AI bot, even if they do not name Whatsable."
 license: Proprietary. See LICENSE.
 compatibility: "Needs network access and the Whatsable MCP server at https://api.whatsable.app/mcp, connected by an owner or an admin of a Whatsable organization."
 metadata:
@@ -14,8 +14,8 @@ metadata:
 
 # Whatsable
 
-Whatsable runs a business's WhatsApp numbers: a team inbox, templates, broadcasts, labels and AI agents
-that answer customers. You act only through the Whatsable MCP server. Do not call the API directly, and
+Whatsable runs a business's WhatsApp numbers, and its Instagram and Messenger accounts: a team inbox,
+templates, broadcasts, labels and AI agents that answer customers. You act only through the Whatsable MCP server. Do not call the API directly, and
 do not use WhatsApp Web or any other route.
 
 ## 1. Check the connection
@@ -46,6 +46,10 @@ disagree, trust `get_guide`. If a reference file is missing, `get_guide` holds t
 - **The 24-hour window.** Free-form text, buttons and media reach a person only within 24 hours of their
   last message to that number. Otherwise only an approved template can be sent. A later follow-up is a
   template. See [the 24-hour window](references/concepts/24-hour-window.md).
+- **Instagram and Messenger.** Lists read WhatsApp unless `channel` is `instagram`, `messenger` or `all`;
+  for "who is waiting" or "my chats", pass `all`. A reply there names the conversation's `channel`, goes
+  within 24 hours of the person's last message, and is never a template: once that window closes,
+  nothing reaches them. See [Instagram and Messenger](references/concepts/instagram-and-messenger.md).
 - **"Not sent" means nothing went out.** Success means WhatsApp accepted it, not that it arrived:
   `get_message` shows delivered, read or failed. If a send is not confirmed, do not send again until you
   know it failed. See ["Not sent"](references/concepts/not-sent.md).
@@ -146,7 +150,7 @@ Each file: the tools, the access and plan they need, their parameters.
 
 ## 8. Concepts, plans, errors and help
 
-**Concepts:** [The 24-hour window](references/concepts/24-hour-window.md) · [How templates work](references/concepts/how-templates-work.md) · ["Not sent"](references/concepts/not-sent.md) · [Send only when it still makes sense](references/concepts/send-conditions.md) · [AI and follow-ups](references/concepts/ai-and-follow-ups.md) · [Several numbers](references/concepts/several-numbers.md) · [Access and scopes](references/concepts/scopes.md) · [Welcome tour](references/concepts/welcome-tour.md) · [What you can do on this plan](references/concepts/what-you-can-do.md) · [Connect more numbers](references/concepts/grow-the-account.md) · [More from Whatsable](references/concepts/more-from-whatsable.md) · [What the inbox has that you cannot do here](references/concepts/what-you-cannot-do-here.md)
+**Concepts:** [The 24-hour window](references/concepts/24-hour-window.md) · [Instagram and Messenger](references/concepts/instagram-and-messenger.md) · [How templates work](references/concepts/how-templates-work.md) · ["Not sent"](references/concepts/not-sent.md) · [Send only when it still makes sense](references/concepts/send-conditions.md) · [AI and follow-ups](references/concepts/ai-and-follow-ups.md) · [Several numbers](references/concepts/several-numbers.md) · [Access and scopes](references/concepts/scopes.md) · [Welcome tour](references/concepts/welcome-tour.md) · [What you can do on this plan](references/concepts/what-you-can-do.md) · [Connect more numbers](references/concepts/grow-the-account.md) · [More from Whatsable](references/concepts/more-from-whatsable.md) · [What the inbox has that you cannot do here](references/concepts/what-you-cannot-do-here.md)
 
 **Access and plans:** [access](references/access-and-scopes.md) · [plans](references/plans-and-features.md)
 

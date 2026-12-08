@@ -18,10 +18,12 @@ Every menu entry and settings page, named as the English app names it. A person 
 | Settings > Organization | https://console.whatsable.app/settings | Owners and admins |  | Settings |
 | Settings > Channels | https://console.whatsable.app/settings/channels | Owners and admins |  | Settings |
 | Settings > Labels | https://console.whatsable.app/settings/labels | Owners and admins |  | Settings |
+| Settings > Forms | https://console.whatsable.app/settings/forms | Owners and admins |  | Settings |
 | Settings > Billing | https://console.whatsable.app/settings/billing | Owners and admins |  | Settings |
 | Settings > Notification settings | https://console.whatsable.app/settings/notifications | Owners and admins |  | Settings |
 | Settings > Webhooks | https://console.whatsable.app/settings/outgoing-webhooks | Owners and admins | integrations | Settings |
 | Settings > White-label | https://console.whatsable.app/settings/white-label | Owners and admins |  | Settings |
+| Settings > Clients | https://console.whatsable.app/settings/clients | Owners and admins |  | Settings |
 | Settings > Automatic replies > Saved replies | https://console.whatsable.app/settings/saved-replies | Everyone |  | Settings > Automatic replies |
 | Settings > Automatic replies > Away message | https://console.whatsable.app/settings/away-message | Everyone |  | Settings > Automatic replies |
 | Settings > Automatic replies > Keep window open | https://console.whatsable.app/settings/keep-window-open | Everyone |  | Settings > Automatic replies |

@@ -19,7 +19,7 @@ Find, add and update contacts, and organize them with labels.
 
 ## `find_contacts`
 
-Contacts, newest first. A name uses `query`: several matches come back together, with name and phone, and none still matches the first letters. A contact's `conversations` hold the ids to reply into.
+Contacts, newest first. A name uses `query`: several matches come back together, with name and phone, and none still matches the first letters. A contact lists its conversations, on every channel, with the ids to reply into.
 
 Reads only.
 
@@ -27,16 +27,17 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
 | `phone` | string |  | E.164; the `+`, spaces and dashes may be omitted. |
 | `wa_user_id` | string |  | A Business-Scoped User ID. |
-| `username` | string |  | With or without the leading `@`. |
+| `username` | string |  | With or without the leading `@`. Instagram usernames too with `channel` instagram or all. |
 | `label_id` | string |  |  |
 | `updated_after` | string |  |  |
 | `query` | string |  | Name: partial, ignoring case and accents. @username: partial, ignoring case. Phone: three or more digits. Every word must match. |
 
 ## `get_contact`
 
-One contact: name, phone or WhatsApp user id, notes, labels, and its conversations on this connection's numbers.
+One contact: name, phone or WhatsApp user id, notes, labels, and its conversations on this connection's numbers and accounts.
 
 Reads only.
 

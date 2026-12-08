@@ -79,7 +79,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Instagram and Messenger conversations
 
 - **What it is:** Instagram and Messenger chats sit in the same inbox as WhatsApp.
-- **Plan:** Work, Growth, Pro, Agency and the 7-day trial. The MCP tools reach WhatsApp only, so these chats are read and answered in the inbox.
+- **Plan:** Work, Growth, Pro, Agency and the 7-day trial. The MCP tools read and answer them too, inside their 24-hour window: name `channel` on the list and send tools.
 - **Who can do it:** Anyone who can open the conversation.
 - **Where:** Inbox
 - **The agent can:** nothing here; the person does it in the app.
