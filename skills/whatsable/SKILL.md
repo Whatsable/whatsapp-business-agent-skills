@@ -141,7 +141,7 @@ Each file: the tools, the access and plan they need, their parameters.
 - [Broadcasts in the app](references/guides/broadcasts.md): uploading a CSV of recipients.
 - [AI agents in the app](references/guides/ai-agents.md): setup, website knowledge, files, reply settings, testing, ratings.
 - [Analytics in the app](references/guides/analytics.md): the per-message delivery log.
-- [Notifications](references/guides/notifications.md): the bell, notification settings, alerts on a device.
+- [Notifications](references/guides/notifications.md): the bell, notification settings, alerts on a device, the emails Whatsable sends.
 - [Webhooks](references/guides/webhooks.md): outgoing webhooks and per-conversation automations.
 - [Integrations](references/guides/integrations.md): Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
 - [Developers](references/guides/developers.md): API v1, OpenAPI, webhook events, rate limits.

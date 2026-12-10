@@ -49,7 +49,7 @@ No parameters.
 
 ## `create_number_connect_link`
 
-A no-login link that connects a WhatsApp number to this account. With `email`, it is also emailed, the user in CC.
+A no-login link to connect a WhatsApp number to this account. `email` sends it, and a separate copy to the user.
 
 Acts once per call.
 

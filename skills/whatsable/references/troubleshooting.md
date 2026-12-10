@@ -98,7 +98,7 @@ Ask in your own words, for example:
 Your AI app uses one tool, `create_number_connect_link`:
 
 - **Without an email address**, it creates the link and gives it to you in the chat.
-- **With an email address**, it also emails the link to that address, with you in CC. The email names your account and says that you asked.
+- **With an email address**, it also emails the link to that address and to you. The email names your account and says that you asked.
 
 The email only sends the link. Whatsable does not send it on WhatsApp yet.
 

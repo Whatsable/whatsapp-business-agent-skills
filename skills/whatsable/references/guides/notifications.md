@@ -30,3 +30,12 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Where:** The bell at the bottom of the sidebar > Notifications > On this device > Turn on
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/features/notifications.md, section "get-alerts-on-this-device". For the person: https://docs.whatsable.app/features/notifications#get-alerts-on-this-device
+
+## Change email preferences
+
+- **What it is:** Turn the optional emails (Getting started, Product tips, Offers, News) on or off for one email address; account, billing and service emails are always sent.
+- **Plan:** Every plan.
+- **Who can do it:** The person the email went to, from the Email preferences link at the bottom of a guide, tip, offer or news email. It needs no sign-in, and nobody else can change it.
+- **Where:** https://console.whatsable.app/email-preferences/[token] > Save preferences
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/emails.md, section "change-your-email-preferences". For the person: https://docs.whatsable.app/features/emails#change-your-email-preferences
