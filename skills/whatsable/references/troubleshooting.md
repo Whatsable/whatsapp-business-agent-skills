@@ -168,7 +168,7 @@ The AI app sends you to Whatsable in your browser. There are three steps.
 
 A connection or API key made with **Send and read** before it could turn the AI off and on shows as **Custom** and lacks that. The same goes for a **Send and read** or **Read only** connection made before it could read the team: it shows as **Custom** and cannot list team members. To give a connection the current level, the owner uses **Change access** (below). An API key keeps its scopes: create a new key.
 
-No access level can change the team. Inviting someone, changing a role and removing someone stay in **Settings > Team**, for a person signed in to Whatsable.
+No access level can change the team. Inviting someone, changing a role and removing someone stay on the **Team** page, for a person signed in to Whatsable.
 
 The assistant sees only the tools its access allows. Choose **Read only** to let it answer questions about your conversations with no risk of a send. Choose **Full access** only when you want it to set things up for you, such as templates, broadcasts or AI agents.
 
@@ -212,12 +212,7 @@ Source: https://docs.whatsable.app/mcp/manage-access
 
 ## More help
 
-- WhatsApp Cloud API error 130429: https://docs.whatsable.app/whatsapp-error-130429
-- WhatsApp Cloud API error 131026: https://docs.whatsable.app/whatsapp-error-131026
-- WhatsApp Cloud API error 131037: https://docs.whatsable.app/whatsapp-error-131037
-- WhatsApp Cloud API error 131047: https://docs.whatsable.app/whatsapp-error-131047
-- WhatsApp Cloud API error 131049: https://docs.whatsable.app/whatsapp-error-131049
-- WhatsApp Cloud API error 132001: https://docs.whatsable.app/whatsapp-error-132001
+- WhatsApp Cloud API error guides, for codes 10, 130429, 131026, 131037, 131047, 131049, 132001: https://docs.whatsable.app/whatsapp-error-<code>
 - What are Whatsable and Meta messaging rate limits?: https://docs.whatsable.app/features/rate-limits
 - Error Handling: https://docs.whatsable.app/features/error-handling
 - Changelog: https://docs.whatsable.app/changelog

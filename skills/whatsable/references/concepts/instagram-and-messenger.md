@@ -8,6 +8,8 @@ A reply there names the conversation's channel in send_text_message or send_medi
 
 The window is 24 hours from the person's last message, or 7 days when they came from an ad. After it, nothing reaches them until they write again: there are no templates, schedules or broadcasts on these channels. A person typing in the Whatsable inbox may still answer for 7 days; an AI app may not.
 
-What goes: text, and media without a caption. No sticker, no quoted reply, and no reply buttons on Instagram. Instagram takes images up to 8 MB and video, audio and PDF up to 25 MB; Messenger takes files up to 25 MB.
+What goes: text, and media without a caption. No sticker, no reply buttons on Instagram, and no quoted reply on Messenger. Instagram takes images up to 8 MB and video, audio and PDF up to 25 MB; Messenger takes files up to 25 MB.
+
+On Instagram, a reply the business typed in the Instagram app shows with sent_by instagram_app, and a post, reel, story mention or link someone shared is a message of type share, with what it points at in share.
 
 Docs: https://docs.whatsable.app/mcp/concepts#instagram-and-messenger

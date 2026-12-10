@@ -41,7 +41,7 @@ Reads only.
 
 ## `list_members`
 
-List the team: each member's name, email, role and numbers, and pending invitations. Read only: team changes are made signed in, under Settings > Team.
+List the team: each member's name, email, role and numbers, and pending invitations. Read only: team changes are made signed in, under Team.
 
 Reads only.
 

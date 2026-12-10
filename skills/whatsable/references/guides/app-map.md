@@ -2,7 +2,7 @@
 
 # The Whatsable app, menu by menu
 
-Every menu entry and settings page, named as the English app names it. A person whose app is in another language sees the same places under translated names. "Needs in the plan" is the plan feature that locks the entry.
+Every menu entry and settings page, named as the English app names it. A person whose app is in another language sees the same places under translated names. "Needs in the plan" is the plan feature that locks the entry; "A or B" means either one opens it.
 
 | Path | Address | Who sees it | Needs in the plan | Where |
 |---|---|---|---|---|
@@ -14,7 +14,7 @@ Every menu entry and settings page, named as the English app names it. A person 
 | Analytics | https://console.whatsable.app/analytics | Everyone | analytics | Sidebar |
 | Team | https://console.whatsable.app/settings/members | Owners and admins | team members | Sidebar |
 | AI agents | https://console.whatsable.app/ai-bots | Owners and admins | AI agents | Sidebar |
-| API keys | https://console.whatsable.app/settings/api-keys | Owners and admins | integrations | Sidebar |
+| API keys | https://console.whatsable.app/settings/api-keys | Owners and admins | integrations or the MCP server | Sidebar |
 | Settings > Organization | https://console.whatsable.app/settings | Owners and admins |  | Settings |
 | Settings > Channels | https://console.whatsable.app/settings/channels | Owners and admins |  | Settings |
 | Settings > Labels | https://console.whatsable.app/settings/labels | Owners and admins |  | Settings |

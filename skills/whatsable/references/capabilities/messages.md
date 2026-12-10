@@ -58,7 +58,7 @@ Acts once per call.
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
 | `channel` | "whatsapp" or "instagram" or "messenger" or "web" |  | Absent: WhatsApp. Name `instagram`, `messenger` or `web` (website chat) to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
-| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). WhatsApp only. |
+| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). Not on Messenger. |
 | `body` | string | yes | Up to 4,096 characters, 1,024 with `buttons`. |
 | `preview_url` | boolean |  | Show a preview of the first link. Off by default. |
 | `buttons` | array of object |  | Up to three reply buttons, ids and titles unique. |
@@ -90,7 +90,7 @@ Acts once per call.
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
 | `channel` | "whatsapp" or "instagram" or "messenger" |  | Absent: WhatsApp. Name `instagram` or `messenger` to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
-| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). WhatsApp only. |
+| `reply_to_message_id` | string |  | Quote this message (an id from list_messages). Not on Messenger. |
 | `kind` | "image" or "video" or "audio" or "document" or "sticker" | yes | A `sticker` is a WebP image. |
 | `url` | string |  | A public HTTPS link, no sign-in. |
 | `media_id` | string |  | An id from upload_media. |

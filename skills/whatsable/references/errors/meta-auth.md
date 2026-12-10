@@ -12,7 +12,7 @@ Codes 200 to 299 (Permission denied) are in this family.
 |---|---|---|---|---|---|
 | `0` | Unable to authenticate | WhatsApp refused the request because the access token or app permission is missing, expired, or insufficient. | Reconnect WhatsApp in Settings so Whatsable can refresh the token. Then retry. | Whatsable | no |
 | `3` | Capability or permissions issue | WhatsApp refused the request because the access token or app permission is missing, expired, or insufficient. | Reconnect WhatsApp in Settings so Whatsable can refresh the token. Then retry. | Whatsable | no |
-| `10` | Permission not granted | WhatsApp refused the request because the access token or app permission is missing, expired, or insufficient. | Reconnect WhatsApp in Settings so Whatsable can refresh the token. Then retry. | Whatsable | no |
+| `10` | Permission not granted | WhatsApp refused the request because the access token or app permission is missing, expired, or insufficient. | Reconnect WhatsApp in Settings so Whatsable can refresh the token. Then retry. Guide: https://docs.whatsable.app/whatsapp-error-10 | Whatsable | no |
 | `190` | WhatsApp connection expired | The access token Whatsable holds for this WhatsApp number is expired or invalid, so WhatsApp refused the send. | Reconnect WhatsApp in Settings, then retry this step. | Whatsable | no |
 | `200` | No access token provided | WhatsApp refused the request because the access token or app permission is missing, expired, or insufficient. | Reconnect WhatsApp in Settings so Whatsable can refresh the token. Then retry. | Whatsable | no |
 
