@@ -14,7 +14,7 @@ Create labels such as Viewing or Not interested. A keyword, an ad headline, or a
 
 **Let an agent answer the first questions**
 
-On Growth, Pro and Agency, an AI agent can answer from your listings and hand the chat to a person. See [AI agents](https://docs.whatsable.app/features/ai-chatbot).
+On Work, Growth, Pro and Agency, and on the Free plan, an AI agent can answer from your listings and hand the chat to a person. See [AI agents](https://docs.whatsable.app/features/ai-chatbot).
 
 **Schedule one follow-up**
 
@@ -28,7 +28,7 @@ Limit a Member to the labels they work. Assign a chat to a teammate by adding th
 
 A handoff notifies the teammates who can open that conversation. See [Notifications](https://docs.whatsable.app/features/notifications).
 
-The AI agent is on Growth, Pro and Agency. A lead that starts from a Click-to-WhatsApp ad can take the ad's headline as its label.
+The AI agent is on Work, Growth, Pro and Agency, and on the Free plan. A lead that starts from a Click-to-WhatsApp ad can take the ad's headline as its label.
 
 ## FAQ
 

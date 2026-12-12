@@ -34,7 +34,7 @@ Contacts are counted as one pool against the Agency tier. Conversations, templat
 
 **Can one API key send for every client?**
 
-No. Create one key in each client organization that needs the API. There is no call that creates an organization.
+No. Create one key in each client organization that needs the API. An agency key creates and manages the client organizations themselves, and can create those keys for you, but cannot send. See the [agency API](https://docs.whatsable.app/features/agency-api).
 
 **Can the client see the agency invoice?**
 

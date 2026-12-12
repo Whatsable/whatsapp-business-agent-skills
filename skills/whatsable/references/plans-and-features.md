@@ -11,16 +11,16 @@ What each plan includes, from the plan rules the app and the API enforce. Prices
 | broadcasts | Send one template to many contacts at once, now or at a set time. | yes | yes | yes | yes | yes | yes |  |
 | Pipedrive | See and answer WhatsApp chats inside Pipedrive, next to your deals and people. |  |  |  | yes | yes | yes |  |
 | Monday.com | See and answer WhatsApp chats inside your monday.com boards. |  |  |  | yes | yes | yes |  |
-| AI agents | Let an AI agent answer your customers on WhatsApp, day and night. |  |  | yes | yes | yes | yes |  |
+| AI agents | Let an AI agent answer your customers on WhatsApp, day and night. |  | yes | yes | yes | yes | yes | yes |
 | integrations | Connect WhatsApp to your other tools with API keys, webhooks, n8n, Make and Zapier. |  |  |  | yes | yes | yes |  |
 | analytics | See how many chats you get, how fast your team answers, and what your messages achieve. |  | yes | yes | yes | yes | yes | yes |
 | team members | Invite teammates to answer chats with you, each with their own access. |  | yes | yes | yes | yes | yes |  |
 | audio transcription | Read voice messages as text, written out for you automatically. |  |  |  | yes | yes | yes |  |
 | the MCP server | Let Claude, ChatGPT or another AI app read and answer your WhatsApp messages. |  | yes | yes | yes | yes | yes | yes |
 | scheduled messages | Schedule a message for later, and send it only if the customer has not replied. |  | yes | yes | yes | yes | yes | yes |
-| AI agent actions | Let your AI agent run actions in your other tools, and choose a date to write to a customer again. |  |  |  | yes | yes | yes |  |
+| AI agent actions | Let your AI agent run actions in your other tools, and choose a date to write to a customer again. |  | yes | yes | yes | yes | yes |  |
 
-The Free plan, after the trial: 1 number, 100 people a month, and 30 days of history in the reads and analytics.
+The Free plan, after the trial: 1 number, 50 people a month, and 30 days of history in the reads and analytics.
 
 ## What each tool needs in the plan
 
@@ -28,10 +28,10 @@ Every tool needs the MCP server. Besides it:
 
 - **templates**: `list_templates`, `get_template`, `create_template`, `delete_template`
 - **broadcasts**: `list_broadcasts`, `get_broadcast`, `list_broadcast_recipients`, `create_broadcast`, `cancel_broadcast`, `set_broadcast_status`
-- **AI agents**: `set_conversation_ai`, `list_ai_bots`, `get_ai_bot`, `list_knowledge_files`, `list_ai_bot_files`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `assign_ai_bot_to_number`, `set_contact_follow_ups`, `cancel_ai_retry`, `read_ai_bot_text`, `list_ai_bot_actions`, `get_conversation_wake_up`, `cancel_conversation_wake_up`, `list_contact_memory`, `add_contact_memory`, `delete_contact_memory`, `list_app_connections`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `list_app_capabilities`, `list_ai_bot_app_setups`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`
+- **AI agents**: `set_conversation_ai`, `list_ai_bots`, `get_ai_bot`, `list_knowledge_files`, `list_ai_bot_files`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `assign_ai_bot_to_number`, `set_contact_follow_ups`, `cancel_ai_retry`, `read_ai_bot_text`, `list_ai_bot_actions`, `get_conversation_wake_up`, `cancel_conversation_wake_up`, `list_contact_memory`, `add_contact_memory`, `delete_contact_memory`, `list_app_connections`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `list_app_capabilities`, `list_ai_bot_app_setups`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `list_chat_forms`, `get_chat_form`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form`, `remove_ai_bot_chat_form`
 - **analytics**: `get_message_analytics`, `get_template_analytics`, `get_conversation_analytics`, `get_ai_analytics`, `get_broadcast_analytics`
 - **scheduled messages**: `schedule_message`, `list_scheduled_messages`, `get_scheduled_message`, `cancel_scheduled_message`
-- **AI agent actions**: `list_ai_bot_actions`, `get_conversation_wake_up`, `cancel_conversation_wake_up`, `list_app_connections`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `list_app_capabilities`, `list_ai_bot_app_setups`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`
+- **AI agent actions**: `list_ai_bot_actions`, `get_conversation_wake_up`, `cancel_conversation_wake_up`, `list_app_connections`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `list_app_capabilities`, `list_ai_bot_app_setups`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`
 
 Plans: https://docs.whatsable.app/features/plans-bulk-message-pro-agency
 

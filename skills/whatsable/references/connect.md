@@ -110,8 +110,8 @@ https://docs.whatsable.app/mcp/connect/other-clients
 - **The organization is greyed out:** its plan is not active, or does not include the MCP server; the page
   says which. Only an owner or an admin can connect an AI app.
 - **Claude fails to connect:** remove the connector and add it again with **Register automatically**.
-- **The app connected but tools are missing:** the access chosen at approval is too small. Revoke the
-  connection in Whatsable (API keys > Connected AI apps) and connect again with wider access.
+- **A tool is refused for missing access:** the access chosen at approval is too small. The refusal
+  names the permission. The owner uses Change access on the app's row in Connect your AI; no reconnect.
 - **It asks to sign in again:** 30 days passed without use, or the connection was revoked.
 
 More: https://docs.whatsable.app/mcp/troubleshooting

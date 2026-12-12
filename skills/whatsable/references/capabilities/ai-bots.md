@@ -2,7 +2,7 @@
 
 # AI bots
 
-Read and change the AI bots, create or copy one, choose which answers on each number, and manage their actions.
+Read and change AI bots, create or copy one, pick which answers on each number, manage their actions and apps.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -25,12 +25,13 @@ Read and change the AI bots, create or copy one, choose which answers on each nu
 | `list_ai_bot_app_setups` | List AI Bot App Setups | ai:read | yes | yes | yes |
 | `set_ai_bot_app_setup` | Set AI Bot App Setup | ai:configure |  |  | yes |
 | `remove_ai_bot_app_setup` | Remove AI Bot App Setup | ai:configure |  |  | yes |
+| `create_app_connect_link` | Create App Connect Link | ai:configure |  |  | yes |
 
 ## `list_ai_bots`
 
 The AI bots, newest first: name, status (a `draft` answers no one) and the numbers each answers by default.
 
-Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -41,7 +42,7 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day tr
 
 Read one AI bot's configuration; a long text shows its start and points to read_ai_bot_text. Its `updated_at` is the `version` update_ai_bot needs.
 
-Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -51,7 +52,7 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day tr
 
 Documents an AI bot knows, each `processing`, `ready` or `failed`. The bot reads them; customers never get them.
 
-Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -63,7 +64,7 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day tr
 
 The files an AI bot may send to customers, each with the description it picks it by and whether it is `active`.
 
-Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -75,7 +76,7 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day tr
 
 Creates an AI bot. It is a `draft` that answers no one unless `status` says otherwise. It answers on a number after assign_ai_bot_to_number.
 
-Acts once per call. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -102,7 +103,7 @@ Acts once per call. It needs AI agents in the plan: Growth, Pro, Agency and the 
 
 Omitted fields stay, also inside `label_permissions` and `proactive`. A text or list sent replaces the stored one whole: read a long text in full with read_ai_bot_text before rewriting it. `knowledge_append` and `instructions_append` add to the end without reading it, after a blank line, and not with the field itself. Pass get_ai_bot's `updated_at` as `version`. An `active` bot's change reaches customers on its next reply. A version conflict if the bot changed since.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -133,7 +134,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Gr
 
 Copies an AI bot, its configuration and its files into a new `draft` on no number.
 
-Acts once per call. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -143,7 +144,7 @@ Acts once per call. It needs AI agents in the plan: Growth, Pro, Agency and the 
 
 Delete an AI bot and take it off every number and conversation. Only an `archived` bot can be deleted (update_ai_bot with `status: "archived"`). It cannot be undone.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -153,7 +154,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Gr
 
 Sets the AI bot for a number's conversations. `bot_id: null` leaves no default bot. A conversation with a bot of its own keeps it; an `archived` bot cannot be assigned. For one conversation: set_conversation_ai.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -164,7 +165,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Gr
 
 Read a long text of an AI bot in full, page by page: send each page's `next_offset` as `offset` and the first page's `updated_at` as `version`, which update_ai_bot also takes.
 
-Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -178,7 +179,7 @@ Reads only. It needs AI agents in the plan: Growth, Pro, Agency and the 7-day tr
 
 The actions an AI bot may run in other systems (HTTP requests and app actions), and the inputs it fills in.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -188,7 +189,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and
 
 The app accounts (Google Calendar, HubSpot, Slack...) the organization connected for its AI agents.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 No parameters.
 
@@ -196,7 +197,7 @@ No parameters.
 
 Give an AI agent an action of a connected app. Each required input goes in fixed or agent_inputs.
 
-Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Acts once per call. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -214,7 +215,7 @@ Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Ag
 
 Change an app action of an AI agent. fixed and agent_inputs change together.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -231,7 +232,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Remove an app action from an AI agent. An action no other agent holds is deleted.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -242,15 +243,15 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 What an AI agent can do in each app (Google Calendar, Slack, HubSpot), and the question each app asks.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 No parameters.
 
 ## `list_ai_bot_app_setups`
 
-The app capabilities an AI agent has switched on, one setup per connected account.
+The app capabilities an AI agent has switched on, one setup per connected account. Disabled: its app was removed at trial end; reconnect it with create_app_connect_link.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -260,7 +261,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and
 
 Set an AI agent's capabilities for a connected account. Replaces its setup: one left out is off.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -275,11 +276,21 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Switch off every capability of a connected account for an AI agent. The account stays connected.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `bot_id` | string | yes |  |
 | `account_id` | string | yes |  |
+
+## `create_app_connect_link`
+
+Link to connect an app account for AI agents. The user logs in to the app in a browser; then list_app_connections shows it and set_ai_bot_app_setup attaches it. An account above the plan's included count (get_setup_status) costs USD 4 a month, charged at connect.
+
+Acts once per call. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `app` | string | yes | App slug, e.g. google_calendar. |
 
 Docs: https://docs.whatsable.app/mcp#ai-bots

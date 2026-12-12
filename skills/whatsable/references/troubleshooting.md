@@ -24,11 +24,9 @@ You do not need a WhatsApp number to connect: the app can use every number you c
 
 ### A tool is missing
 
-The assistant sees only the tools that its access allows. With **Send and read**, for example, it cannot create templates or broadcasts, and with **Read only** it cannot send. To give it more, the owner uses **Change access** on the app's row in **Connect your AI**. It applies at the next request. See [Change what an app can do](https://docs.whatsable.app/mcp/manage-access#change-what-an-app-can-do).
+The assistant sees every tool. One outside its access says so, as in "Needs ai:configure, which this connection lacks", and a call to it is refused with nothing sent or changed. The refusal names the missing permission and links where the owner grants it. To give an AI app more, the owner uses **Change access** on its row in **Connect your AI**, with no reconnect. See [Change what an app can do](https://docs.whatsable.app/mcp/manage-access#change-what-an-app-can-do). An API key keeps its access: create a new key on **API keys**.
 
-A tool the assistant can use sometimes points to one it cannot. The assistant then reads the missing permission next to that tool's name, for example `send_template_message [needs messages:send]`. That is the permission the access level must include. A tool outside the connection's access cannot be called at all: Whatsable refuses it and nothing is sent or changed.
-
-If the access is right, your AI app may hold an old list of tools. Start a new chat, or refresh the app in its settings (ChatGPT needs **Refresh**).
+If a tool is not listed at all, your AI app may hold an old list. Start a new chat, or refresh the app in its settings (ChatGPT needs **Refresh**).
 
 ### A send is refused before it goes out
 
@@ -53,7 +51,8 @@ A send that succeeds means WhatsApp accepted the message, not that it was delive
 | **No active plan** | The organization's plan is not active. Renew it in **Billing**. |
 | **Feature not in your plan** | The plan does not include what this tool uses, and the error names the feature, such as broadcasts on the Free plan. Change the plan in **Billing**. |
 | **Free plan contact limit reached** | The send would reach a new person beyond the Free plan's limit. A reply to someone already messaged still sends. |
-| **Number over the plan** | This number is above the plan's number count. It still receives messages and sends nothing. Remove a number, or change the plan. |
+| **Number over the plan** | The plan does not include this channel. It receives messages and sends nothing. Change the plan in **Billing**, or disconnect another channel. |
+| **Extra channel not billed** | This extra channel's charge has not gone through. It receives messages and sends nothing until the owner fixes the card in **Billing**. |
 | **Number not allowed for this key** | The connection does not include that number. Revoke it in **Connected AI apps**, then connect again and choose the number. |
 | **Input validation error** | The assistant sent a field the tool does not have, often a misspelled filter. Nothing ran. Ask it to try again; the error names the field. |
 | **Too many requests** | The connection hit a rate limit. The error says how many seconds to wait. Each connection has the same limits as an API key. |
@@ -84,7 +83,7 @@ When your AI app is connected to Whatsable and your account has no WhatsApp numb
 - **It works for 24 hours**, or 1 hour to 30 days when asked. After that, the page says when it stopped.
 - **Opening the page does not use the link up.** The link is used up only when a number connects through it. If Meta's signup is cancelled or fails, the same link still works.
 - **A used link shows that it was used.** To connect another number, ask your AI app for a new link.
-- **The number counts like any other number.** The [trial](https://docs.whatsable.app/mcp/plans) starts when the account connects its first number, and the plan's number limit applies.
+- **The number counts like any other number.** The [trial](https://docs.whatsable.app/mcp/plans) starts when the account connects its first number. A number above the channels the plan includes is billed as an [extra channel](https://docs.whatsable.app/get-started/business-numbers#extra-channels) when it connects, and the owners and admins are notified.
 
 Only an AI app with **Full access** can create a link, because the link lets its holder add a number to your account. See [Access and connections](https://docs.whatsable.app/mcp/manage-access) for the access levels.
 
@@ -170,7 +169,7 @@ A connection or API key made with **Send and read** before it could turn the AI 
 
 No access level can change the team. Inviting someone, changing a role and removing someone stay on the **Team** page, for a person signed in to Whatsable.
 
-The assistant sees only the tools its access allows. Choose **Read only** to let it answer questions about your conversations with no risk of a send. Choose **Full access** only when you want it to set things up for you, such as templates, broadcasts or AI agents.
+The assistant sees every tool, and the access decides which ones it may run. A call outside it is refused, changes nothing, and names the missing permission with a link where the owner grants it. So an assistant on **Send and read** asked to set up an AI agent says it needs more access, not that it cannot be done. Choose **Read only** to answer questions with no risk of a send, and **Full access** to let it set up templates, broadcasts or AI agents.
 
 ### See your connected AI apps
 

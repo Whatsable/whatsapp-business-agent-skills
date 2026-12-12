@@ -14,7 +14,7 @@ Use labels such as New, Quoted and Won. The AI agent, a keyword, an ad or a team
 
 **Answer the first message**
 
-Reply in the [inbox](https://docs.whatsable.app/features/team-inbox). Or let an [AI agent](https://docs.whatsable.app/features/ai-chatbot) answer on Growth, Pro and Agency.
+Reply in the [inbox](https://docs.whatsable.app/features/team-inbox). Or let an [AI agent](https://docs.whatsable.app/features/ai-chatbot) answer on Work, Growth, Pro and Agency, and on the Free plan.
 
 **Schedule the follow-up**
 

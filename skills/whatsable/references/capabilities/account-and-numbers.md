@@ -49,7 +49,7 @@ No parameters.
 
 ## `create_number_connect_link`
 
-A no-login link to connect a WhatsApp number to this account. `email` sends it, and a separate copy to the user.
+A no-login link to connect a WhatsApp number to this account. `email` sends it, and a separate copy to the user. A number above the plan's channels is billed as an extra channel when it connects, when the plan sells extra channels; a trial charges nothing.
 
 Acts once per call.
 

@@ -40,14 +40,14 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/features/team-seats.md, section "remove-an-empty-seat". For the person: https://docs.whatsable.app/features/team-seats#remove-an-empty-seat
 
-## Pay for numbers over the plan
+## Extra channels, and channels that cannot send
 
-- **What it is:** A number above the plan's allowance shows Over plan: it receives but sends nothing until it is added to the plan.
-- **Plan:** Bulk Message, Work, Growth and Pro. A number over the plan receives messages but sends nothing until it is added. Agency sells no extra numbers.
-- **Who can do it:** The owner. Admins and members see that the owner can add it.
-- **Where:** Settings > Channels > Add to plan
+- **What it is:** A channel above the plan's count is billed as an extra channel, $13 a month, when it connects, and sends at once. One whose charge has not gone through shows Not billed yet; one the plan cannot bill shows Not in plan. Both receive and send nothing.
+- **Plan:** Bulk Message, Work, Growth and Pro. A new card retries the charge by itself; there is no button. Agency sells no extra channels. During a trial nothing is charged, up to 100 channels.
+- **Who can do it:** The owner updates the card or changes the plan in Billing. Admins and members see why the channel cannot send.
+- **Where:** Settings > Billing > Manage billing
 - **The agent can:** nothing here; the person does it in the app.
-- **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "numbers-over-your-plan". For the person: https://docs.whatsable.app/get-started/business-numbers#numbers-over-your-plan
+- **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "extra-channels". For the person: https://docs.whatsable.app/get-started/business-numbers#extra-channels
 
 ## The trial and the Free plan
 

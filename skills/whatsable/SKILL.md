@@ -124,14 +124,14 @@ example, a broadcast needs no CSV: find the contacts (`find_contacts` with a lab
 
 Each file: the tools, the access and plan they need, their parameters.
 
-[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md)
+[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md)
 
 ## 7. Guides for what the person does in the app
 
 - [Account](references/guides/account.md): sign-up, sign-in, passwords, two-step verification, organization name, Get started.
 - [Agency](references/guides/agency.md): client organizations.
 - [Billing and plans](references/guides/billing.md): plans, changing plan, seats, numbers over the plan, free plans.
-- [Access](references/guides/access.md): API keys and connected AI apps.
+- [Access](references/guides/access.md): API keys, connected AI apps and embedded inboxes.
 - [Team](references/guides/team.md): inviting, roles, removing, limiting a member.
 - [Channels](references/guides/channels.md): connecting WhatsApp, Instagram, Messenger, website chat; pausing; health.
 - [Inbox](references/guides/inbox.md): quoting, thread search, edits, ad cards, exports, routing.
@@ -154,7 +154,7 @@ Each file: the tools, the access and plan they need, their parameters.
 
 **Access and plans:** [access](references/access-and-scopes.md) · [plans](references/plans-and-features.md)
 
-**Errors.** WhatsApp, by family: [auth](references/errors/meta-auth.md) · [integrity](references/errors/meta-integrity.md) · [rate limit](references/errors/meta-rate_limit.md) · [template](references/errors/meta-template.md) · [undeliverable](references/errors/meta-undeliverable.md) · [media](references/errors/meta-media.md) · [parameter](references/errors/meta-parameter.md) · [unknown](references/errors/meta-unknown.md). Also [Instagram](references/errors/instagram.md) · [Messenger](references/errors/messenger.md). The Whatsable API: [refused (409, 422)](references/errors/api-refused.md) · [access, missing and limits](references/errors/api-access.md).
+**Errors.** WhatsApp, by family: [auth](references/errors/meta-auth.md) · [integrity](references/errors/meta-integrity.md) · [rate limit](references/errors/meta-rate_limit.md) · [template](references/errors/meta-template.md) · [undeliverable](references/errors/meta-undeliverable.md) · [media](references/errors/meta-media.md) · [parameter](references/errors/meta-parameter.md) · [unknown](references/errors/meta-unknown.md). Also [Instagram](references/errors/instagram.md) · [Messenger](references/errors/messenger.md). The Whatsable API: [refused (409, 422)](references/errors/api-refused.md) · [missing (404)](references/errors/api-missing.md) · [access and limits](references/errors/api-access.md).
 
 **Help:** [troubleshooting](references/troubleshooting.md): a failed connection, a missing tool, Not sent.
 
