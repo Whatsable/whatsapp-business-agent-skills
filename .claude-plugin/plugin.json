@@ -1,7 +1,7 @@
 {
   "name": "whatsable",
   "displayName": "Whatsable",
-  "description": "WhatsApp Business through Whatsable: the Whatsable MCP server and a skill that knows every workflow, tool, WhatsApp rule and app setting.",
+  "description": "WhatsApp Business through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, WhatsApp rule and app setting.",
   "author": {
     "name": "Whatsable",
     "url": "https://docs.whatsable.app"

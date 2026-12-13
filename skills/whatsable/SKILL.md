@@ -2,10 +2,10 @@
 name: whatsable
 description: "Work with a business's WhatsApp, Instagram and Messenger through Whatsable: read and answer customer chats, find who is waiting or was missed, send messages and approved templates, schedule follow-ups, run broadcasts, manage contacts and labels, take over from or change the AI agent, and report on messages and conversations. Also explains how to set up anything in the Whatsable app, such as channels, the team, automatic replies, webhooks, integrations and billing. Use whenever the person mentions Whatsable, their WhatsApp Business number or inbox, customers who wrote on WhatsApp, Instagram DMs or Messenger, WhatsApp templates, broadcasts or the WhatsApp AI bot, even if they do not name Whatsable."
 license: Proprietary. See LICENSE.
-compatibility: "Needs network access and the Whatsable MCP server at https://api.whatsable.app/mcp, connected by an owner or an admin of a Whatsable organization."
+compatibility: "Needs network access and either the Whatsable MCP server or an API key, set up by an owner or an admin of a Whatsable organization. The MCP server is at https://api.whatsable.app/mcp; the API is at https://api.whatsable.app/v1."
 metadata:
   author: whatsable
-  version: "2.0.0"
+  version: "2.1.0"
   homepage: https://docs.whatsable.app/mcp/agent-skill
   mcp-server: "https://api.whatsable.app/mcp"
 ---
@@ -14,19 +14,21 @@ metadata:
 
 # Whatsable
 
-Whatsable runs a business's WhatsApp numbers, and its Instagram and Messenger accounts: a team inbox,
-templates, broadcasts, labels and AI agents that answer customers. You act only through the Whatsable MCP server. Do not call the API directly, and
-do not use WhatsApp Web or any other route.
+Whatsable runs a business's WhatsApp, Instagram and Messenger: a team inbox, templates, broadcasts,
+labels and AI agents that answer customers. From chat, you use the Whatsable MCP server. To build an app, you call the API v1 with an API key.
+Never use WhatsApp Web or any other route.
 
-## 1. Check the connection
+## 1. What is the person doing?
 
-Look for the Whatsable tools, for example `get_guide` and `list_conversations`.
-
-- **The tools are there:** go to step 2.
-- **The tools are missing:** the MCP server is not connected. Read [connect](references/connect.md) and
-  help the person connect it.
-- **The person has no Whatsable account:** send them to https://console.whatsable.app/sign-up?product=connector. You cannot create the account or
-  sign in for them.
+- **Building an app, or a `WHATSABLE_API_KEY` secret exists:** call `https://api.whatsable.app/v1` with
+  `Authorization: Bearer $WHATSABLE_API_KEY`. Store the bare key: no `Bearer `, no quotes. Call
+  `GET /v1/me` first. On a failure, show `error.code` and `how_to_fix` word for word. Never ask for MCP.
+  Read [developers](references/guides/developers.md). Only step 2 is MCP-only; step 3 still applies.
+- **Acting on the inbox from chat:** look for the Whatsable tools, for example `get_guide`.
+  - **The tools are there:** go to step 2.
+  - **The tools are missing:** read [connect](references/connect.md) and help the person connect the MCP
+    server.
+- **No Whatsable account:** send the person to https://console.whatsable.app/sign-up?product=connector. You cannot create it or sign in for them.
 
 ## 2. Start with two reads
 
@@ -35,13 +37,13 @@ Look for the Whatsable tools, for example `get_guide` and `list_conversations`.
 2. `get_guide`: what this connection may do. It lists only the tools this connection holds.
 
 The files in `references/` describe the whole product; `get_guide` describes this connection. When they
-disagree, trust `get_guide`. If a reference file is missing, `get_guide` holds the same workflows and notes.
+disagree, trust `get_guide`.
 
 ## 3. Rules that prevent real damage
 
 - **Each call acts once, on real people.** A send tool sends one real WhatsApp message, and
   `create_broadcast` launches once. Calling again sends again. Before a send the person did not dictate
-  word for word, show the recipient, the number it goes from and the text, and wait for a yes. Before a
+  word for word, show the recipient, number and text, and wait for a yes. Before a
   broadcast, also show how many people it reaches.
 - **The 24-hour window.** Free-form text, buttons and media reach a person only within 24 hours of their
   last message to that number. Otherwise only an approved template can be sent. A later follow-up is a
@@ -53,7 +55,7 @@ disagree, trust `get_guide`. If a reference file is missing, `get_guide` holds t
 - **"Not sent" means nothing went out.** Success means WhatsApp accepted it, not that it arrived:
   `get_message` shows delivered, read or failed. If a send is not confirmed, do not send again until you
   know it failed. See ["Not sent"](references/concepts/not-sent.md).
-- **Templates need Meta's approval.** Only an approved template sends. Read it with `get_template` and fill
+- **Templates need Meta's approval.** Only an approved template sends. Read it with `get_template`, fill
   every variable. Before `create_template`, read the example for its category in `assets/examples/`.
 - **An AI agent may be answering.** When a person from the team replies, the agent pauses in that chat. To
   take over, switch the AI off in that one conversation and back on when done. Follow-ups are a separate
@@ -62,8 +64,8 @@ disagree, trust `get_guide`. If a reference file is missing, `get_guide` holds t
 - **Numbers.** A connection uses only the numbers it was given. With several numbers, name the number for a
   new send, or reply inside the conversation. If the person has not said which number, ask.
 - **A missing tool means missing access or plan.** Say which access the task needs (reconnect to change
-  it), or that the plan does not include it, with the plans page the result names. Do not suggest a higher
-  plan unless the person asks what more is possible. See [access](references/access-and-scopes.md) and
+  it), or that the plan does not include it, with the plans page the result names. Do not suggest a
+  higher plan unless asked. See [access](references/access-and-scopes.md) and
   [plans](references/plans-and-features.md).
 - **A later message can wait for a condition.** `schedule_message` can send only if the person has not
   replied, or only if a label matches. See [send conditions](references/concepts/send-conditions.md).
@@ -84,12 +86,11 @@ If none does, guide the person through the Whatsable app:
 3. For the full steps, fetch the docs page it links (the `.md` address). If you cannot fetch, give the
    person the link.
 4. Give the steps in order, what they will see, and what to check afterwards.
-5. Never say you changed something you cannot change. Never ask for a password, a one-time code, an API
-   key or card details in chat.
+5. Never claim a change you cannot make. Never ask for a password, a one-time code or card
+   details in chat. Never ask for the API key in a chat message; use the app's secret form.
 
-Some tasks are partly yours: say what you can do with the MCP and what the person does in the app. For
-example, a broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pass them to
-`create_broadcast` yourself.
+Some tasks are partly yours: say what you do with the MCP and what the person does in the app. A
+broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pass them to `create_broadcast`.
 
 ## 5. Find the right workflow
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "whatsable",
-  "version": "2.0.0",
-  "description": "WhatsApp Business through Whatsable: the Whatsable MCP server and a skill that knows every workflow, tool, WhatsApp rule and app setting.",
+  "version": "2.1.0",
+  "description": "WhatsApp Business through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, WhatsApp rule and app setting.",
   "author": {
     "name": "Whatsable",
     "url": "https://docs.whatsable.app"

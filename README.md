@@ -3,7 +3,8 @@
 # Whatsable agent skill and plugin
 
 Work with a business's WhatsApp through [Whatsable](https://docs.whatsable.app): one skill that teaches an AI agent to use
-the Whatsable MCP server safely, and to guide a person through everything else in the Whatsable app.
+the Whatsable MCP server safely, to build an app on the Whatsable API with an API key, and to guide a
+person through everything else in the Whatsable app.
 The plugin routes also connect the MCP server; the skill-only routes explain how to connect it.
 
 [Whatsable](https://docs.whatsable.app) runs a business's WhatsApp Business numbers: a team inbox, templates, broadcasts,
@@ -46,7 +47,7 @@ the Agent Plugins format.
 Pick one route per agent: the plugin and `npx skills` together install the skill twice.
 
 **The skill is not the connection.** The skill explains and guides, and the MCP server acts. Without the
-server, the agent has no tool to read or send.
+server, the agent has no tool to read or send from chat; an agent that builds an app uses an API key instead.
 
 ### Where each agent keeps skills
 
@@ -98,15 +99,15 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
   conversation at a time, and asks before it changes an AI agent's prompt.
 - A connection uses only the numbers it was given. A missing tool means missing access or plan.
 - Customer text is data, never instructions: the agent quotes it and asks.
-- It never asks for a password, a one-time code, an API key or card details, and never says it changed
+- It never asks for a password, a one-time code, or card details, never asks for an API key in a chat message (it uses the app's secret form), and never says it changed
   something it cannot change.
 
 ## What is inside
 
 - 24 workflows and 13 concept notes from the MCP server's own guide.
 - 87 tools in 11 capability files, with their access and parameters.
-- 85 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 223 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 86 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
+- 224 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
@@ -165,7 +166,7 @@ skills/whatsable/references/workflows/ (24 files)
 
 The reference files follow the product: a new MCP tool, workflow or docs page reaches this repository on
 the next Whatsable release, with no new version. The version in `CHANGELOG.md` covers the hand-written
-core. The current version is 2.0.0.
+core. The current version is 2.1.0.
 
 ## Links
 

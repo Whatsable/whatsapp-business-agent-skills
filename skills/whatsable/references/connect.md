@@ -2,8 +2,10 @@
 
 # Connect the Whatsable MCP server
 
-The skill is not the connection. Your AI app needs the Whatsable MCP server added once, and a person
-from the business approves it.
+The skill is not the connection. To act on the inbox from chat, your AI app needs the Whatsable MCP
+server added once, and a person from the business approves it. To build an app, no MCP server is needed:
+the app calls the API v1 with an API key (`references/guides/developers.md`).
+If a reference file is missing, `get_guide` holds the same workflows and notes.
 
 | Setting | Value |
 | --- | --- |

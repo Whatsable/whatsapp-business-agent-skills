@@ -13,6 +13,15 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/api-reference/v1.md. For the person: https://docs.whatsable.app/api-reference/v1
 
+## Build an app in Lovable with the Whatsable API
+
+- **What it is:** Add WhatsApp to an app built in Lovable or another app builder: copy an API key in the console, open the builder with a ready prompt, and paste the key into the builder's secret form when it asks.
+- **Plan:** Pro, Agency and the 7-day trial. The prompt never carries the key; the builder stores it as a server-side secret. Base44 and Bolt use Copy prompt.
+- **Who can do it:** Owners and admins copy the key it needs.
+- **Where:** API keys > Build with Lovable
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/build-with-lovable.md, section "build-with-lovable". For the person: https://docs.whatsable.app/features/build-with-lovable#build-with-lovable
+
 ## API quickstart and authentication
 
 - **What it is:** Send one WhatsApp template with API v1, then read the status on the 201 response.

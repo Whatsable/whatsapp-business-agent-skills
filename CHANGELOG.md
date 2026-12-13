@@ -6,6 +6,13 @@ The version covers the hand-written core of the skill: how it connects, its rule
 The reference files are regenerated from the Whatsable product sources on every release, with no new
 version.
 
+## 2.1.0
+
+- Building an app no longer needs MCP: with a `WHATSABLE_API_KEY` secret the skill calls the API v1,
+  starts with `GET /v1/me` and shows `error.code` and `how_to_fix` on a failure.
+- The compatibility line says the MCP server or an API key.
+- The rule about API keys now says: never ask for the key in a chat message; use the app's secret form.
+
 ## 2.0.0
 
 - One skill, `whatsable`, that does everything the Whatsable MCP server can do and guides the person

@@ -1,7 +1,7 @@
 {
   "name": "whatsapp-business-agent-skills",
   "tagline": "Work with WhatsApp Business through Whatsable and its MCP server",
-  "description": "One skill that connects an AI agent to the Whatsable MCP server and teaches it WhatsApp's rules: the 24-hour window, template approval, the AI agent and human handoff, and number-bound access. It does every task the server supports and guides the person through the rest of the Whatsable app.",
+  "description": "One skill that connects an AI agent to the Whatsable MCP server, or to the API with an API key, and teaches it WhatsApp's rules: the 24-hour window, template approval, the AI agent and human handoff, and number-bound access. It does every task the server supports and guides the person through the rest of the Whatsable app.",
   "category": "productivity",
   "tags": [
     "whatsapp",
@@ -14,7 +14,7 @@
     "ai-agent",
     "handoff"
   ],
-  "version": "2.0.0",
+  "version": "2.1.0",
   "author": "whatsable",
   "license": "Proprietary",
   "homepage": "https://docs.whatsable.app/mcp/agent-skill",
