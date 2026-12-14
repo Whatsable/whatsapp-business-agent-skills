@@ -29,7 +29,7 @@ Read and change AI bots, create or copy one, pick which answers on each number, 
 
 ## `list_ai_bots`
 
-The AI bots, newest first: name, status (a `draft` answers no one) and the numbers each answers by default.
+The AI bots, newest first: name, status (a `draft` answers no one) and the numbers each answers by default. get_ai_bot reads one bot's settings and the `updated_at` update_ai_bot needs.
 
 Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 
@@ -101,7 +101,7 @@ Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, t
 
 ## `update_ai_bot`
 
-Omitted fields stay, also inside `label_permissions` and `proactive`. A text or list sent replaces the stored one whole: read a long text in full with read_ai_bot_text before rewriting it. `knowledge_append` and `instructions_append` add to the end without reading it, after a blank line, and not with the field itself. Pass get_ai_bot's `updated_at` as `version`. An `active` bot's change reaches customers on its next reply. A version conflict if the bot changed since.
+Changes an existing AI bot: its name, mission, tone, instructions, knowledge, status (`active` answers customers, `draft` no one) or any other setting. Omitted fields stay, also inside `label_permissions` and `proactive`. A text or list sent replaces the stored one whole: read a long text in full with read_ai_bot_text before rewriting it. `knowledge_append` and `instructions_append` add to the end without reading it, after a blank line, and not with the field itself. Pass get_ai_bot's `updated_at` as `version`. An `active` bot's change reaches customers on its next reply. A version conflict if the bot changed since.
 
 Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
 

@@ -4,7 +4,7 @@
 
 **Goal:** Read and change a bot's prompt or settings, create one, or put a bot on a number.
 
-**People ask:** "Make the bot more formal and tell it we are closed on Sundays." · "Put the Sales bot on our second number."
+**People ask:** "Make the bot more formal and tell it we are closed on Sundays." · "Put the Sales bot on our second number." · "Switch the Sales bot off."
 
 **Access needed:** Full access. Read only can run step 1. Send and read can run step 1.
 
