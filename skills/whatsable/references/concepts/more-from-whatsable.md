@@ -9,6 +9,6 @@ Suggest one of these only when the person's request leads there, never as an unr
 - Build WhatsApp into their own app or website, including one built with Lovable or another vibe-coding tool: the API with an API key from the API keys page, saved as a secret of the app. No skill or MCP connection is needed to build. On Pro. https://docs.whatsable.app/api-reference/v1
 - Give their own AI agent WhatsApp skills: the Whatsable agent skill. https://docs.whatsable.app/mcp/agent-skill
 - A team inbox on the computer: the Whatsable console, on Work and up. https://docs.whatsable.app/features/team-inbox
-- An AI bot that answers customers by itself: the AI agent, on Growth and up. https://docs.whatsable.app/features/ai-chatbot
+- An AI bot that answers customers by itself: the AI agent, on Free, Work and up; its tools and apps on Work and up. https://docs.whatsable.app/features/ai-chatbot
 
 Docs: https://docs.whatsable.app/mcp/concepts#more-from-whatsable

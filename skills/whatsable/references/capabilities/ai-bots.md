@@ -81,10 +81,10 @@ Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, t
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `name` | string | yes | Unique in the organization, ignoring case and accents. |
-| `mission` | string | yes | What the bot is for. |
+| `mission` | string | yes | The business, what it sells, and what a conversation should achieve, in a sentence or two. Rules go in `instructions`; facts, prices and hours in `knowledge`. |
 | `tone` | string | yes | How the bot speaks. |
-| `instructions` | string | yes | The organization's instructions to the bot. |
-| `knowledge` | value |  | Plain-text facts it may state. |
+| `instructions` | string | yes | Rules for how the bot replies: what to do, what to avoid, how to handle a case. Facts go in `knowledge`, the purpose in `mission`. |
+| `knowledge` | value |  | Facts the bot may tell customers: products, prices, policies, opening hours, here or in an uploaded knowledge file. Rules go in `instructions`. |
 | `status` | "draft" or "active" or "archived" |  | `draft` answers no one. Only an `archived` bot can be deleted. |
 | `time_zone` | string |  | IANA name; quiet hours use it. |
 | `debounce_seconds` | integer |  | Wait for more messages before answering. |
@@ -110,10 +110,10 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Wo
 | `id` | string | yes |  |
 | `version` | string | yes | The bot's `updated_at`, exactly as get_ai_bot returned it. |
 | `name` | string |  | Unique in the organization, ignoring case and accents. |
-| `mission` | string |  | What the bot is for. |
+| `mission` | string |  | The business, what it sells, and what a conversation should achieve, in a sentence or two. Rules go in `instructions`; facts, prices and hours in `knowledge`. |
 | `tone` | string |  | How the bot speaks. |
-| `instructions` | string |  | The organization's instructions to the bot. |
-| `knowledge` | value |  | Plain-text facts it may state. |
+| `instructions` | string |  | Rules for how the bot replies: what to do, what to avoid, how to handle a case. Facts go in `knowledge`, the purpose in `mission`. |
+| `knowledge` | value |  | Facts the bot may tell customers: products, prices, policies, opening hours, here or in an uploaded knowledge file. Rules go in `instructions`. |
 | `status` | "draft" or "active" or "archived" |  | `draft` answers no one. Only an `archived` bot can be deleted. |
 | `time_zone` | string |  | IANA name; quiet hours use it. |
 | `debounce_seconds` | integer |  | Wait for more messages before answering. |

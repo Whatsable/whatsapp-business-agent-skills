@@ -79,7 +79,7 @@ Acts once per call.
 
 ## `send_media_message`
 
-Send an image, video, audio, document or sticker by public HTTPS link or upload. Instagram and Messenger take no caption or sticker. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
+Send an image, video, audio, document or sticker by public HTTPS link or upload. Instagram and Messenger take no caption or sticker; `web` no sticker, ≤25 MiB. Address it by `to` (E.164 phone, user id or @username) or `conversation_id`, not both.
 
 Acts once per call.
 
@@ -88,7 +88,7 @@ Acts once per call.
 | `to` | string |  | A new phone or user id creates a contact. |
 | `conversation_id` | string |  | Replies from its number or account. |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. Never another fallback. |
-| `channel` | "whatsapp" or "instagram" or "messenger" |  | Absent: WhatsApp. Name `instagram` or `messenger` to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "web" |  | Absent: WhatsApp. Name `instagram`, `messenger` or `web` (website chat) to reply in a chat there, by `conversation_id` (Instagram: or `to` @username). |
 | `pause_ai` | boolean |  | Default true: pauses the AI agent in this chat. False leaves it on. |
 | `reply_to_message_id` | string |  | Quote this message (an id from list_messages). Not on Messenger. |
 | `kind` | "image" or "video" or "audio" or "document" or "sticker" | yes | A `sticker` is a WebP image. |
