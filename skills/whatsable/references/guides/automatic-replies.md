@@ -31,6 +31,15 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** read them with `list_saved_replies`
 - **Full steps:** https://docs.whatsable.app/features/automatic-replies.md, section "saved-replies". For the person: https://docs.whatsable.app/features/automatic-replies#saved-replies
 
+## Answer Facebook Page comments automatically
+
+- **What it is:** Answer comments on Facebook Page posts with a public reply, a like and one private Messenger message; the person's answer opens a Messenger conversation in the inbox.
+- **Plan:** Work, Growth, Pro and Agency. It needs a Facebook Page connected for Messenger; Bulk Message connects WhatsApp only, and the trial and the Free plan allow every channel. Facebook allows one private message per comment, within 7 days of it. Not available through the API or MCP yet.
+- **Who can do it:** Owners and admins.
+- **Where:** Settings > Automatic replies > Comment replies > New rule
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/comment-replies.md, section "create-a-rule". For the person: https://docs.whatsable.app/features/comment-replies#create-a-rule
+
 ## Send a follow-up only if there is no reply
 
 - **What it is:** A scheduled message that sends only if the person has not replied, or only if labels still match.
