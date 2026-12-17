@@ -10,7 +10,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Every plan. It applies to every number, goes once per closed period, and can also answer leads from ads.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Automatic replies > Away message > Enable away message
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** read and change the hours, the message, its exceptions and its files with the office hours tools (Full access)
 - **Full steps:** https://docs.whatsable.app/features/automatic-replies.md, section "away-message". For the person: https://docs.whatsable.app/features/automatic-replies#away-message
 
 ## Keep the 24-hour window open
@@ -19,7 +19,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Every plan. It sends whether or not the customer replied.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Automatic replies > Keep window open > Enable keep window open
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** read and set it with `get_office_hours` and `update_office_hours`'s `keep_alive_after_minutes` and `keep_alive_message` (Full access)
 - **Full steps:** https://docs.whatsable.app/features/automatic-replies.md, section "keep-window-open". For the person: https://docs.whatsable.app/features/automatic-replies#keep-window-open
 
 ## Create or edit saved replies

@@ -105,9 +105,9 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
 ## What is inside
 
 - 24 workflows and 13 concept notes from the MCP server's own guide.
-- 87 tools in 11 capability files, with their access and parameters.
+- 91 tools in 12 capability files, with their access and parameters.
 - 87 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 226 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 230 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
@@ -128,7 +128,7 @@ skills/whatsable/LICENSE
 skills/whatsable/SKILL.md
 skills/whatsable/assets/examples/ (9 files)
 skills/whatsable/references/ (4 files)
-skills/whatsable/references/capabilities/ (11 files)
+skills/whatsable/references/capabilities/ (12 files)
 skills/whatsable/references/concepts/ (13 files)
 skills/whatsable/references/errors/ (13 files)
 skills/whatsable/references/guides/ (19 files)

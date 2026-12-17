@@ -36,8 +36,7 @@ Never use WhatsApp Web or any other route.
    finished, follow [Get started](references/workflows/get-started.md).
 2. `get_guide`: what this connection may do. It lists only the tools this connection holds.
 
-The files in `references/` describe the whole product; `get_guide` describes this connection. When they
-disagree, trust `get_guide`.
+`references/` covers the whole product, `get_guide` this connection; if they disagree, trust `get_guide`.
 
 ## 3. Rules that prevent real damage
 
@@ -123,9 +122,9 @@ broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pas
 
 ## 6. Tools by area
 
-Each file: the tools, the access and plan they need, their parameters.
+Per file: tools, access, plan.
 
-[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md)
+[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Away message](references/capabilities/away-message.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md)
 
 ## 7. Guides for what the person does in the app
 

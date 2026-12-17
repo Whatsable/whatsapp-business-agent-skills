@@ -23,18 +23,20 @@ Every connection sees `get_account`, `get_setup_status` and `get_guide`.
 | `ai:configure` | `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form` and `remove_ai_bot_chat_form` |  |  | yes |
 | `webhooks:manage` | no tool yet |  |  | yes |
 | `members:read` | `list_members` | yes | yes | yes |
+| `office_hours:read` | `get_office_hours` | yes | yes | yes |
+| `office_hours:write` | `update_office_hours`, `add_away_message_file` and `remove_away_message_file` |  |  | yes |
 | Full access only (`*`) | `create_number_connect_link` |  |  | yes |
 
 ## Read only
 
-May run 41 of 87 tools. Refused: `send_text_message`, `send_template_message`, `send_media_message`, `create_template`, `create_contact`, `update_contact`, `add_contact_label`, `remove_contact_label`, `create_label`, `update_label`, `delete_label`, `set_conversation_ai`, `schedule_message`, `cancel_scheduled_message`, `create_broadcast`, `cancel_broadcast`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `assign_ai_bot_to_number`, `set_contact_follow_ups`, `delete_template`, `set_broadcast_status`, `set_conversation_unread`, `add_conversation_note`, `delete_conversation_note`, `cancel_ai_retry`, `mark_figures_checked`, `upload_media`, `create_number_connect_link`, `react_to_message`, `cancel_conversation_wake_up`, `add_contact_memory`, `delete_contact_memory`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form`, `remove_ai_bot_chat_form`.
+May run 42 of 91 tools. Refused: `send_text_message`, `send_template_message`, `send_media_message`, `create_template`, `create_contact`, `update_contact`, `add_contact_label`, `remove_contact_label`, `create_label`, `update_label`, `delete_label`, `set_conversation_ai`, `schedule_message`, `cancel_scheduled_message`, `create_broadcast`, `cancel_broadcast`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `assign_ai_bot_to_number`, `set_contact_follow_ups`, `delete_template`, `set_broadcast_status`, `set_conversation_unread`, `add_conversation_note`, `delete_conversation_note`, `cancel_ai_retry`, `mark_figures_checked`, `upload_media`, `create_number_connect_link`, `react_to_message`, `cancel_conversation_wake_up`, `add_contact_memory`, `delete_contact_memory`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form`, `remove_ai_bot_chat_form`, `update_office_hours`, `add_away_message_file`, `remove_away_message_file`.
 
 ## Send and read
 
-May run 63 of 87 tools. Refused: `create_template`, `create_label`, `update_label`, `delete_label`, `create_broadcast`, `cancel_broadcast`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `delete_template`, `set_broadcast_status`, `create_number_connect_link`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form`, `remove_ai_bot_chat_form`.
+May run 64 of 91 tools. Refused: `create_template`, `create_label`, `update_label`, `delete_label`, `create_broadcast`, `cancel_broadcast`, `create_ai_bot`, `update_ai_bot`, `duplicate_ai_bot`, `delete_ai_bot`, `delete_template`, `set_broadcast_status`, `create_number_connect_link`, `add_ai_bot_app_action`, `update_ai_bot_app_action`, `remove_ai_bot_app_action`, `set_ai_bot_app_setup`, `remove_ai_bot_app_setup`, `create_app_connect_link`, `create_chat_form`, `update_chat_form`, `delete_chat_form`, `add_ai_bot_chat_form`, `remove_ai_bot_chat_form`, `update_office_hours`, `add_away_message_file`, `remove_away_message_file`.
 
 ## Full access
 
-May run 87 of 87 tools. May run every tool.
+May run 91 of 91 tools. May run every tool.
 
 Docs: https://docs.whatsable.app/mcp/manage-access

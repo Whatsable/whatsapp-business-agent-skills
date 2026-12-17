@@ -32,5 +32,8 @@ A tool that fails answers one of these codes, with its meaning and how to fix it
 | `agency_webhook_not_found` | 404 | No agency webhook of this agency has this id. | Check the id with GET /v1/agency/webhooks. | The request or the account must change | no |
 | `chat_form_not_found` | 404 | No website chat form with this id exists in the organization. | List the organization's forms with GET /v1/chat-forms and use one of their ids. | The request or the account must change | no |
 | `ai_bot_chat_form_not_found` | 404 | This AI bot is not granted the website chat form with this id. | Read the forms the bot is granted with GET /v1/ai-bots/{id}/chat-forms and use one of their ids. | The request or the account must change | no |
+| `office_hours_not_found` | 404 | The organization has not saved its office hours yet, so there is no away message to read or to add a file to. | Save the office hours once with PUT /v1/office-hours (without If-Match, or with If-Match: *), then retry. | The request or the account must change | no |
+| `office_hours_exception_not_found` | 404 | The saved office hours hold no date exception with this id. | Read the exceptions with GET /v1/office-hours and use one of their ids. A new exception must be saved with PUT /v1/office-hours before it can take files. | The request or the account must change | no |
+| `office_hours_file_not_found` | 404 | No saved away message file has this id. | Read the files with GET /v1/office-hours and use one of their ids. | The request or the account must change | no |
 
 Docs: https://docs.whatsable.app/api/errors
