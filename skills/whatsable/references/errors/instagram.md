@@ -7,6 +7,7 @@ Instagram codes share numbers with WhatsApp codes but not their meaning: read a 
 | Code | Title | Meaning | How to fix | Who fixes it | Retry helps |
 |---|---|---|---|---|---|
 | `4` | Instagram rate limit | Instagram rate-limited this app or account. | Wait a moment and retry. Do not send the same message repeatedly. | Meta | no |
+| `10` | No permission for this message | Meta refused the message with its permission error (code 10) and no subcode the catalog knows. With Standard Access, before App Review grants Advanced Access, Meta lets an app message only people who have a role on the app. | Check that the recipient has a role on the app, or wait for App Review to grant Advanced Access. Do not retry. | Meta | no |
 | `190` | Instagram connection lost | Instagram no longer accepts this account's access: the token expired or the owner turned off access to messages. | Reconnect the Instagram account in Settings, Channels, then retry. | Meta | no |
 | `551` | Instagram user unavailable | The customer cannot receive messages from this account right now. | Do not keep retrying. The customer may have blocked the account or restricted messages. | Meta | no |
 | `613` | Instagram rate limit | Instagram rate-limited this app or account. | Wait a moment and retry. Do not send the same message repeatedly. | Meta | no |
