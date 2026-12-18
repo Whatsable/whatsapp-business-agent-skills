@@ -28,7 +28,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 ## `add_ai_bot_file`
 
-Add a file an AI bot may send to customers (image, video, audio or document): content_base64 up to 1 MB, or a public https `url`. At most 10 per bot; one file per call.
+Add a file an AI bot may send to customers (image, video, audio or document): content_base64 up to 1 MB, or a public https `url`. At most 100 per bot; one file per call.
 
 Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
