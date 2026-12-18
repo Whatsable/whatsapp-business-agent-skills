@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Make
 
 - **What it is:** The Whatsable app in Make: which modules to use, how to connect your API key, how the pause, combined messages, conditional follow-ups and voice-note transcripts work in Make, recipes and troubleshooting.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > Make
 - **The agent can:** nothing here; the person does it in the app.
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Zapier
 
 - **What it is:** The Whatsable app in Zapier: start Zaps on incoming and outgoing WhatsApp messages, send templates and media, schedule follow-ups that check reply and label conditions when due, update contacts and check delivery. Covers the team-reply pause, combined quick messages and audio transcripts. Build in the Zap editor or from Claude, ChatGPT or Cursor.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > Zapier
 - **The agent can:** nothing here; the person does it in the app.
@@ -25,7 +25,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## n8n
 
 - **What it is:** Connect Whatsable with n8n through the verified n8n package n8n-nodes-whatsable. Start workflows on incoming and outgoing WhatsApp messages, send and schedule templates and media, and update contacts. Covers the pause when your team replies, combined quick messages, scheduled conditions and voice-note transcripts.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** Owners and admins create the API key it needs.
 - **Where:** Integrations > n8n
 - **The agent can:** nothing here; the person does it in the app.
@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Pipedrive
 
 - **What it is:** Install WhatsApp Automation Pipedrive & AI by Whatsable from the Pipedrive Marketplace, log WhatsApp conversations as activities, create persons, deals and leads, and send WhatsApp messages from deals and persons.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** An owner or an admin connects it; each Pipedrive user authorizes once.
 - **Where:** Integrations > Pipedrive > Connect Pipedrive organization
 - **The agent can:** nothing here; the person does it in the app.
@@ -43,7 +43,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## monday.com
 
 - **What it is:** Connect a Monday.com account so WhatsApp conversations land on board items, and Monday.com workflows can send WhatsApp templates.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** An owner or an admin in Whatsable, with a monday.com admin or member.
 - **Where:** Integrations > Monday.com > Connect Monday.com
 - **The agent can:** nothing here; the person does it in the app.
@@ -52,7 +52,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Salesforce
 
 - **What it is:** Install the WhatsAble Chat package in Salesforce, paste a Whatsable API key, and show the WhatsApp chat for one phone number on a Lead, Contact, or Opportunity.
-- **Plan:** Pro, Agency and the 7-day trial. It is a paid add-on on Pro and Agency, for each organization that connects it; it can be set up and tested during the trial. Work, Growth, Bulk Message and the Free plan cannot add it.
+- **Plan:** Pro, Agency and the 14-day trial. It is a paid add-on on Pro and Agency, for each organization that connects it; it can be set up and tested during the trial. Plus, Work, Growth, Bulk Message and the Free plan cannot add it.
 - **Who can do it:** An owner or an admin creates the key; a Salesforce admin installs the package.
 - **Where:** Integrations > Salesforce > Install in Salesforce
 - **The agent can:** nothing here; the person does it in the app.
@@ -61,7 +61,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## ClickFunnels
 
 - **What it is:** Connect a ClickFunnels workspace to Whatsable with a secure sign-in. Who can connect, which plans include it, what Whatsable stores, and how to disconnect.
-- **Plan:** Pro, Agency and the 7-day trial.
+- **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** An owner or an admin connects it. Other members can see the page.
 - **Where:** Integrations > ClickFunnels > Connect ClickFunnels
 - **The agent can:** nothing here; the person does it in the app.

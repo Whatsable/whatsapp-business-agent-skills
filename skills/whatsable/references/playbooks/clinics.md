@@ -32,7 +32,7 @@ A patient who writes back is in the [inbox](https://docs.whatsable.app/features/
 
 Turn on the [away message](https://docs.whatsable.app/features/automatic-replies) so a message at night gets one reply and the label Needs Review.
 
-Scheduled messages with conditions are on Work, Growth, Pro and Agency, on the Free plan, and during the 7-day trial. The Bulk Message plan does not include them. An AI agent that answers patients is on Work, Growth, Pro and Agency, on the Free plan, and during the trial.
+Scheduled messages with conditions are on Plus, Pro and Agency, on the Free plan, and during the 14-day trial. The Bulk Message plan does not include them. An AI agent that answers patients is on Plus, Pro and Agency, on the Free plan, and during the trial.
 
 ## FAQ
 

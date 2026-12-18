@@ -26,9 +26,9 @@ Schedule a second template with a condition: no reply since your last message, a
 
 **Answer in the inbox**
 
-Replies land in the [inbox](https://docs.whatsable.app/features/team-inbox) on Work, Growth, Pro and Agency. Bulk Message sends the broadcast and has no inbox.
+Replies land in the [inbox](https://docs.whatsable.app/features/team-inbox) on Plus, Pro and Agency. Bulk Message sends the broadcast and has no inbox.
 
-Broadcasts are on Bulk Message, Work, Growth, Pro and Agency, and during the 7-day trial. A broadcast has no send condition of its own. The later message is a scheduled message, which Bulk Message does not include.
+Broadcasts are on Plus, Pro and Agency, and during the 14-day trial. A broadcast has no send condition of its own. The later message is a scheduled message, which Bulk Message does not include.
 
 ## FAQ
 

@@ -6,6 +6,13 @@ The version covers the hand-written core of the skill: how it connects, its rule
 The reference files are regenerated from the Whatsable product sources on every release, with no new
 version.
 
+## 2.2.0
+
+- A connection holds channels, not only numbers: an AI app can be given Instagram accounts, Messenger
+  Pages and website chats when the person approves it.
+- The page on approving an AI app and the channels it reaches is in the access reference, beside the
+  scopes.
+
 ## 2.1.0
 
 - Building an app no longer needs MCP: with a `WHATSABLE_API_KEY` secret the skill calls the API v1,

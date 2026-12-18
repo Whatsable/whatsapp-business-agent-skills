@@ -14,7 +14,7 @@ Use labels such as New, Quoted and Won. The AI agent, a keyword, an ad or a team
 
 **Answer the first message**
 
-Reply in the [inbox](https://docs.whatsable.app/features/team-inbox). Or let an [AI agent](https://docs.whatsable.app/features/ai-chatbot) answer on Work, Growth, Pro and Agency, and on the Free plan.
+Reply in the [inbox](https://docs.whatsable.app/features/team-inbox). Or let an [AI agent](https://docs.whatsable.app/features/ai-chatbot) answer on Plus, Pro and Agency, and on the Free plan.
 
 **Schedule the follow-up**
 
@@ -28,7 +28,7 @@ Whatsable does not decide at schedule time. When the message is due, a reply or 
 
 A handoff notifies the teammates who can see that conversation. See [Notifications](https://docs.whatsable.app/features/notifications).
 
-This schedule is on Work, Growth, Pro and Agency, on the Free plan, and during the 7-day trial. Bulk Message does not include it. Outside the 24-hour window the follow-up has to be a template.
+This schedule is on Plus, Pro and Agency, on the Free plan, and during the 14-day trial. Bulk Message does not include it. Outside the 24-hour window the follow-up has to be a template.
 
 ## FAQ
 

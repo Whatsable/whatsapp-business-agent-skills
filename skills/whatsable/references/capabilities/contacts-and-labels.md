@@ -27,7 +27,7 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
-| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, `web` or `all`. |
 | `phone` | string |  | E.164; the `+`, spaces and dashes may be omitted. |
 | `wa_user_id` | string |  | A Business-Scoped User ID. |
 | `username` | string |  | With or without the leading `@`. Instagram usernames too with `channel` instagram or all. |

@@ -7,7 +7,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Create an account
 
 - **What it is:** Create a Whatsable account with a name, a work email and a password; the WhatsApp number asked there is only for setup help, not the number you connect.
-- **Plan:** Every plan. Right after sign-up the person chooses the 7-day Pro trial with a card, or continues free.
+- **Plan:** Every plan. Right after sign-up the person chooses the 14-day Pro trial with a card, or continues free.
 - **Who can do it:** Anyone. The person signs up themselves.
 - **Where:** https://console.whatsable.app/sign-up > Create account
 - **The agent can:** nothing here; the person does it in the app.
@@ -16,7 +16,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Sign up to connect an AI app
 
 - **What it is:** A sign-up for connecting an AI app to Whatsable: no setup questions, and it opens Connect your AI.
-- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. It starts on the 7-day trial with no card, then the Free plan. It skips the setup questions and opens Connect your AI.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. It starts on the 14-day trial with no card, then the Free plan. It skips the setup questions and opens Connect your AI.
 - **Who can do it:** Anyone signs up. Only an owner or an admin connects an AI app.
 - **Where:** Connect your AI
 - **The agent can:** nothing here; the person does it in the app.
@@ -76,6 +76,15 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started.md, section "rename-your-organization". For the person: https://docs.whatsable.app/get-started#rename-your-organization
 
+## Delete a chat, a number's chats or the account
+
+- **What it is:** Delete one chat, every chat of a WhatsApp number, or the whole account, for good. Deleting the account also releases the numbers, disconnects the channels and cancels the subscription the same day.
+- **Plan:** Every plan. Not available through the API or MCP, on purpose: a person confirms each deletion in the app, the account with their password. Reconnecting a number with the WhatsApp Business app brings up to 6 months of its chats back.
+- **Who can do it:** Owners and admins delete chats; only the owner deletes the account.
+- **Where:** Settings > Danger zone > Delete chats > Delete account
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/delete-data.md. For the person: https://docs.whatsable.app/features/delete-data
+
 ## The Get started checklist
 
 - **What it is:** The setup checklist: connect WhatsApp, connect tools, create the AI agent, go live.
@@ -88,7 +97,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## The Connect your AI page
 
 - **What it is:** The page that adds Whatsable to an AI app and connects WhatsApp, for an organization that signed up to connect an AI app.
-- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. It shows for an organization that signed up to connect an AI app, and stays available on the Free plan.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. It shows for an organization that signed up to connect an AI app, and stays available on the Free plan.
 - **Who can do it:** Owners and admins. A member cannot connect an AI app.
 - **Where:** Connect your AI
 - **The agent can:** nothing here; the person does it in the app.

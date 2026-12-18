@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Answer Facebook Page comments automatically
 
 - **What it is:** Answer comments on Facebook Page posts with a public reply, a like and one private Messenger message; the person's answer opens a Messenger conversation in the inbox.
-- **Plan:** Work, Growth, Pro and Agency. It needs a Facebook Page connected for Messenger; Bulk Message connects WhatsApp only, and the trial and the Free plan allow every channel. Facebook allows one private message per comment, within 7 days of it. Not available through the API or MCP yet.
+- **Plan:** Plus, Pro and Agency. It needs a Facebook Page connected for Messenger; Bulk Message connects WhatsApp only, and the trial and the Free plan allow every channel. Facebook allows one private message per comment, within 7 days of it. Not available through the API or MCP yet.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Automatic replies > Comment replies > New rule
 - **The agent can:** nothing here; the person does it in the app.
@@ -43,7 +43,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Send a follow-up only if there is no reply
 
 - **What it is:** A scheduled message that sends only if the person has not replied, or only if labels still match.
-- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan.
 - **Who can do it:** The docs name no role: anyone who schedules a message in the inbox sets it.
 - **Where:** Inbox > the clock in the composer > Send only if
 - **The agent can:** schedule it with `schedule_message` and its `send_if`

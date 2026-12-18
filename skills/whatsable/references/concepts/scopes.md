@@ -8,7 +8,7 @@ Full access holds every scope, including those added later. Send and read holds 
 
 To change an AI app's access, the account owner changes it on the Connect page of the Whatsable console (Change access), with no reconnect; the next call uses the new access. A connection made with an API key holds that key's scopes, which never change: the owner creates a key with the access needed, on the API keys page.
 
-Only an AI app connection approved for All numbers reaches Instagram accounts and Facebook Pages. One approved for Only this number or Specific numbers sees WhatsApp only; to add Instagram or Messenger, revoke it and connect again with All numbers. A connection made with an API key reaches the accounts that key may use, set on the API keys page.
+An AI app connection approved for All channels (or All numbers, before the page listed other channels) reaches every Instagram account, Facebook Page and website chat. One approved for Only these channels reaches the ones the person ticked; one limited to numbers sees WhatsApp only. To add a channel, revoke it and connect again, ticking it. A connection made with an API key reaches the accounts that key may use, set on the API keys page.
 
 No connection can change the team. list_members reads it, but inviting someone, changing a role and removing someone need the person signed in to Whatsable, under Team, because a seat is billed and a role grants privileges.
 

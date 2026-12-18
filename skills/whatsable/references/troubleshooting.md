@@ -49,11 +49,11 @@ A send that succeeds means WhatsApp accepted the message, not that it was delive
 | The error starts with | What it means |
 | --- | --- |
 | **No active plan** | The organization's plan is not active. Renew it in **Billing**. |
-| **Feature not in your plan** | The plan does not include what this tool uses, and the error names the feature, such as broadcasts on the Free plan. Change the plan in **Billing**. |
+| **Feature not in your plan** | The plan does not include what this tool uses, and the error names the feature, such as the team inbox on the Free plan. Change the plan in **Billing**. |
 | **Free plan contact limit reached** | The send would reach a new person beyond the Free plan's limit. A reply to someone already messaged still sends. |
 | **Number over the plan** | The plan does not include this channel. It receives messages and sends nothing. Change the plan in **Billing**, or disconnect another channel. |
 | **Extra channel not billed** | This extra channel's charge has not gone through. It receives messages and sends nothing until the owner fixes the card in **Billing**. |
-| **Number not allowed for this key** | The connection does not include that number. Revoke it in **Connected AI apps**, then connect again and choose the number. |
+| **Number not allowed for this key** | The connection does not include that number or channel. Revoke it in **Connected AI apps**, then connect again and choose it. |
 | **Input validation error** | The assistant sent a field the tool does not have, often a misspelled filter. Nothing ran. Ask it to try again; the error names the field. |
 | **Too many requests** | The connection hit a rate limit. The error says how many seconds to wait. Each connection has the same limits as an API key. |
 
@@ -122,92 +122,6 @@ The page says when the number is connected. If WhatsApp asks for the number's si
 The same link comes from [`POST /v1/number-connect-links`](https://docs.whatsable.app/api-reference/v1/numbers/create-number-connect-link). Send an empty body to get the link, or `email` (and an optional `name`) to email it. The API key must have Full access; a key with a list of scopes answers `403 insufficient_scope`. Optional fields set the expiry (`expires_in_hours`), revoke the open links (`revoke_previous`; a revoked link answers `410`), the page's `language`, and https pages to open after success or failure. With [white-label](https://docs.whatsable.app/features/white-label#the-connect-page), a client's page wears the agency's brand.
 
 Source: https://docs.whatsable.app/mcp/connect-number
-
-## Access and connections
-
-When you connect an AI app, Whatsable asks you to sign in and approve what the app may do. The approval creates a **connection**. A connection works like an API key that only that AI app holds: it has the access and the numbers you chose. The owner can change its access later, and an owner or admin can revoke it.
-
-### What you approve
-
-The AI app sends you to Whatsable in your browser. There are three steps.
-
-**Sign in**
-
-    Sign in with your Whatsable account. If you are already signed in, choose **Continue as** your name.
-
-*The sign-in page an AI app opens*
-
-**Choose the organization**
-
-    Pick the organization the app will work with. The list shows only organizations you own or administer: only they can connect an AI app. One is greyed out only for a plan problem, and the page says which: "Plan not active", or "Plan does not include the API", which means the plan (Bulk Message) does not include the MCP server.
-
-*Choose an organization*
-
-**Approve the access**
-
-    The page names the AI app and the organization. Choose:
-
-    - **What it can do**: one of the three access levels below.
-    - **Default number**: the number the app sends from unless it is told otherwise.
-    - **Numbers it can use**: only the default number, all numbers, or specific numbers.
-
-    You do not need a number to connect. If your account has no connected number yet, the page approves all numbers with no default. The first number you connect afterwards becomes the app's default number, and the app keeps all numbers.
-
-    Under the title, the page shows where you go back to after you answer. Check that it is the AI app you started from. Then choose **Approve**, or **Deny** to cancel.
-
-*The approval page*
-
-### The access levels
-
-| Access | What the assistant can do |
-| --- | --- |
-| **Full access** | Everything the API can do, including anything added later. Beyond **Send and read**: create and delete templates, create, rename and delete labels, create, pause and resume broadcasts, create and change AI agents with their knowledge, files, actions and app setups, and create a [number connect link](https://docs.whatsable.app/mcp/connect-number). |
-| **Send and read** | Send messages and upload media, schedule messages, react to a message with an emoji, read everything, add, update and label contacts, mark chats read or unread, add and delete internal notes, mark an AI message's figures as checked, turn the AI off or on in a conversation or choose its agent, cancel a reply the AI is about to retry, cancel a scheduled wake-up, add and delete contact memory, read saved replies, turn a contact's AI follow-ups off or on, and choose which AI agent answers on a number. It cannot create, rename or delete labels, create templates or broadcasts, edit an AI agent, or create a number connect link. |
-| **Read only** | Read numbers, templates, messages, contacts, broadcasts, AI agents, team members and saved replies. It cannot send or change anything. |
-
-A connection or API key made with **Send and read** before it could turn the AI off and on shows as **Custom** and lacks that. The same goes for a **Send and read** or **Read only** connection made before it could read the team: it shows as **Custom** and cannot list team members. To give a connection the current level, the owner uses **Change access** (below). An API key keeps its scopes: create a new key.
-
-No access level can change the team. Inviting someone, changing a role and removing someone stay on the **Team** page, for a person signed in to Whatsable.
-
-The assistant sees every tool, and the access decides which ones it may run. A call outside it is refused, changes nothing, and names the missing permission with a link where the owner grants it. So an assistant on **Send and read** asked to set up an AI agent says it needs more access, not that it cannot be done. Choose **Read only** to answer questions with no risk of a send, and **Full access** to let it set up templates, broadcasts or AI agents.
-
-### See your connected AI apps
-
-Open **API keys** in the sidebar. The **Connected AI apps** list shows every app connected to the organization: its access, its numbers, who connected it, when, and when it was last used. **Connect your AI** in the sidebar lists the same apps with their access, and is where the owner changes it.
-
-When you connect the same AI app to the same organization again, the new connection replaces your earlier one.
-
-*API keys in the sidebar, then Connected AI apps*
-
-### Revoke a connection
-
-In **Connected AI apps**, choose **Revoke** on the app's row, then **Revoke now**. The app stops working with this organization at its next request.
-
-*Revoking a connection*
-
-> [!WARNING]
->
-> **Removing Whatsable from your AI app does not revoke the connection.** Claude, ChatGPT and the others delete their copy of the connection, but Whatsable still lists it until you revoke it here. Revoke it in Whatsable whenever you stop using an app.
-
-A connection is also revoked by itself when the person who approved it stops being an owner or an admin of the organization, or leaves it.
-
-### Change what an app can do
-
-The owner can change a connection's access level: open **Connect your AI** in the sidebar, choose **Change access** on the app's row, pick a level and **Save**. It applies at the app's next request. Admins cannot change access.
-
-The numbers cannot be changed this way. To change them, revoke the connection, then connect the app again and choose anew.
-
-### Connect with an API key instead
-
-Apps that you configure with a file, such as Claude Code, Cursor, VS Code and the Gemini CLI, can also send an API key instead of signing in. Create one in **API keys** in the sidebar, then send it in the `Authorization` header:
-
-```text
-Authorization: Bearer nfy_live_...
-```
-
-The key's own access and numbers then apply. Each connection guide shows where the header goes. Prefer signing in when your app supports it: the key is a secret that sits in a file, and anyone who reads the file can use it.
-
-Source: https://docs.whatsable.app/mcp/manage-access
 
 ## More help
 

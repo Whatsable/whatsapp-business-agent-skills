@@ -18,7 +18,7 @@ Create, change and delete the forms an AI bot shows in the website chat, and cho
 
 The website chat forms, newest first: each one's fields and the AI agents (`ai_bot_ids`) that may show it.
 
-Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day
 
 Read one website chat form. Its `updated_at` is the `version` update_chat_form needs.
 
-Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -39,7 +39,7 @@ Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day
 
 Creates a form an AI agent can show a website chat visitor. It shows nowhere until add_ai_bot_chat_form grants it.
 
-Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, t
 
 Omitted fields stay; `fields` and `rules` each replace the stored list whole, so send `rules` too when `fields` drops a key a rule names. Pass get_chat_form's `updated_at` as `version`. A version conflict if the form changed since.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Wo
 
 Delete a website chat form for good: every AI agent loses it. A conversation that showed it keeps its copy and answers.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -81,7 +81,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Wo
 
 Let an AI agent show a form in the website chat when its `when_to_use` fits. At most 50 per agent.
 
-Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -92,7 +92,7 @@ Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, t
 
 Stop an AI agent showing a form. The form stays, and so do other agents' grants.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

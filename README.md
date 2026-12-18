@@ -105,9 +105,9 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
 ## What is inside
 
 - 24 workflows and 13 concept notes from the MCP server's own guide.
-- 91 tools in 12 capability files, with their access and parameters.
-- 87 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 230 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 117 tools in 15 capability files, with their access and parameters.
+- 88 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
+- 242 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
@@ -128,9 +128,9 @@ skills/whatsable/LICENSE
 skills/whatsable/SKILL.md
 skills/whatsable/assets/examples/ (9 files)
 skills/whatsable/references/ (4 files)
-skills/whatsable/references/capabilities/ (12 files)
+skills/whatsable/references/capabilities/ (15 files)
 skills/whatsable/references/concepts/ (13 files)
-skills/whatsable/references/errors/ (13 files)
+skills/whatsable/references/errors/ (14 files)
 skills/whatsable/references/guides/ (19 files)
 skills/whatsable/references/playbooks/ (6 files)
 skills/whatsable/references/workflows/ (24 files)
@@ -166,7 +166,7 @@ skills/whatsable/references/workflows/ (24 files)
 
 The reference files follow the product: a new MCP tool, workflow or docs page reaches this repository on
 the next Whatsable release, with no new version. The version in `CHANGELOG.md` covers the hand-written
-core. The current version is 2.1.0.
+core. The current version is 2.2.0.
 
 ## Links
 

@@ -25,7 +25,7 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
-| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, `web` or `all`. |
 | `conversation_id` | string |  |  |
 | `contact_id` | string |  |  |
 | `number_id` | string |  |  |

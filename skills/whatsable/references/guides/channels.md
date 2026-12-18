@@ -25,7 +25,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Connect Messenger (Facebook Pages)
 
 - **What it is:** Connect Facebook Pages for Messenger through a Facebook login; each Page is one channel, and its chats land in the same inbox.
-- **Plan:** Work, Growth, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The person needs a business portfolio that owns the Page and full control of it. Replies: anything under 24 hours, only a reply a person types from 24 hours to 7 days, nothing after.
+- **Plan:** Plus, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The person needs a business portfolio that owns the Page and full control of it. Replies: anything under 24 hours, only a reply a person types from 24 hours to 7 days, nothing after.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Channels > Add channel > Messenger
 - **The agent can:** nothing here; the person does it in the app.
@@ -34,10 +34,10 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Connect Instagram
 
 - **What it is:** Connect an Instagram professional account (Business or Creator) through a Meta login; each account is one channel, and its DMs land in the same inbox.
-- **Plan:** Work, Growth, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The account must be in a business portfolio the person can pick, and Connected Tools must be on in the Instagram app or no messages arrive. No Facebook Page is needed. Replies: anything under 24 hours (7 days after an ad), only a reply a person types from 24 hours to 7 days, nothing after.
+- **Plan:** Plus, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The account must be in a business portfolio the person can pick, and Connected Tools must be on in the Instagram app or no messages arrive. No Facebook Page is needed. Replies: anything under 24 hours (7 days after an ad), only a reply a person types from 24 hours to 7 days, nothing after.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Channels > Add channel > Instagram
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** create a link that connects Instagram accounts with no login, with `create_channel_connect_link` (Full access), then check them with `list_channel_accounts`, which lists them only if the connection reaches every channel
 - **Full steps:** https://docs.whatsable.app/get-started/connect-instagram.md, section "connect-your-accounts". For the person: https://docs.whatsable.app/get-started/connect-instagram#connect-your-accounts
 
 ## Add a chat widget to a website
@@ -61,7 +61,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Show a form in the website chat
 
 - **What it is:** A form the AI agent shows a website visitor in the chat, such as booking details or a quote request; the answers land in the inbox and can update the contact.
-- **Plan:** Work, Growth, Pro, Agency, the 7-day trial and the Free plan. A form shows nowhere until it is turned on in the AI agent's Forms section, and only in the website chat.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. A form shows nowhere until it is turned on in the AI agent's Forms section, and only in the website chat.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Forms > Create form
 - **The agent can:** create the form with `create_chat_form` and let an agent show it with `add_ai_bot_chat_form`; read, change and delete forms with `list_chat_forms`, `get_chat_form`, `update_chat_form` and `delete_chat_form`

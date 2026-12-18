@@ -34,7 +34,7 @@ Reads only.
 |---|---|---|---|
 | `limit` | integer |  |  |
 | `cursor` | string |  |  |
-| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, or `all` for every channel. |
+| `channel` | "whatsapp" or "instagram" or "messenger" or "tiktok" or "web" or "all" |  | Absent: WhatsApp only. `instagram`, `messenger`, `web` or `all`. |
 | `number_id` | string |  |  |
 | `contact_id` | string |  |  |
 | `updated_after` | string |  |  |
@@ -105,7 +105,7 @@ Changes or deletes data: it cannot be undone.
 
 Turns the AI off or on in one conversation, or sets its bot (`bot_id`). `off` stops its replies and follow-ups there only. `active` resumes it after a person took over or the bot handed off.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -117,7 +117,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Wo
 
 Switches one contact's AI follow-ups off or on. `off` stops them on every number; the bot still answers when the person writes. `on` allows them. One chat uses set_conversation_ai.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -128,7 +128,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Wo
 
 Stop a reply the AI agent is about to retry after an error.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Changes or deletes data: it cannot be undone.
 
 When and why the AI agent will act on a conversation again, if it scheduled that.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -158,7 +158,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Work, Growth, P
 
 Cancel the date the AI agent scheduled to act on a conversation again.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Work, Growth, Pro, Agency and the 7-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -168,7 +168,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 The facts every AI agent remembers about a contact, with their ids.
 
-Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -178,7 +178,7 @@ Reads only. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day
 
 Add a fact every AI agent reads about a contact. Full at 30: delete one first.
 
-Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -189,7 +189,7 @@ Acts once per call. It needs AI agents in the plan: Work, Growth, Pro, Agency, t
 
 Delete a memory fact (id from list_contact_memory). It cannot be undone.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Work, Growth, Pro, Agency, the 7-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

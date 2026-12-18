@@ -6,7 +6,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## What each plan includes
 
-- **What it is:** The five plans (Bulk Message, Work, Growth, Pro, Agency), priced by contacts, not by messages.
+- **What it is:** The plans on sale (Free, Plus, Pro, Agency), priced by people, not by messages. Bulk Message, Work and Growth renew for their subscribers and are no longer sold.
 - **Plan:** Every plan.
 - **Who can do it:** The owner chooses and changes the plan.
 - **Where:** Settings > Billing
@@ -34,7 +34,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Seats and removing an empty seat
 
 - **What it is:** The owner's seat is free and each teammate is a paid seat; removing a teammate leaves an empty seat until the owner removes it.
-- **Plan:** Work, Growth, Pro, Agency and the 7-day trial.
+- **Plan:** Plus, Pro, Agency and the 14-day trial.
 - **Who can do it:** Owners and admins invite. Only the owner removes an empty seat.
 - **Where:** Settings > Billing > Seats > Remove empty seat
 - **The agent can:** nothing here; the person does it in the app.
@@ -43,7 +43,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Extra channels, and channels that cannot send
 
 - **What it is:** A channel above the plan's count is billed as an extra channel, $13 a month, when it connects, and sends at once. One whose charge has not gone through shows Not billed yet; one the plan cannot bill shows Not in plan. Both receive and send nothing.
-- **Plan:** Bulk Message, Work, Growth and Pro. A new card retries the charge by itself; there is no button. Agency sells no extra channels. During a trial nothing is charged, up to 100 channels.
+- **Plan:** Plus and Pro. A new card retries the charge by itself; there is no button. Agency sells no extra channels. During a trial nothing is charged, up to 100 channels.
 - **Who can do it:** The owner updates the card or changes the plan in Billing. Admins and members see why the channel cannot send.
 - **Where:** Settings > Billing > Manage billing
 - **The agent can:** nothing here; the person does it in the app.
