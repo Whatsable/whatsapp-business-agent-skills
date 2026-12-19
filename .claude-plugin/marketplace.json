@@ -9,10 +9,12 @@
     {
       "name": "whatsable",
       "source": "./",
-      "description": "WhatsApp Business through Whatsable: the MCP server and its skill.",
+      "description": "WhatsApp, Instagram and Messenger through Whatsable: the MCP server and its skill.",
       "category": "productivity",
       "tags": [
         "whatsapp",
+        "instagram",
+        "messenger",
         "mcp",
         "messaging"
       ]

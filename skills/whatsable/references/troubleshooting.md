@@ -101,7 +101,7 @@ Your AI app uses one tool, `create_number_connect_link`:
 
 The email only sends the link. Whatsable does not send it on WhatsApp yet.
 
-When your account has no number, the AI app offers the link before anything else: that is the first step of the [Get started workflow](https://docs.whatsable.app/mcp/workflows#get-started). During the trial, it also asks once whether the business has other numbers, and offers a link for each.
+When your account has no number, the AI app offers the link as the first step of the [Get started workflow](https://docs.whatsable.app/mcp/workflows#get-started). During the trial, it also asks once whether the business has other numbers, and offers a link for each.
 
 ### Connect the number
 

@@ -1,7 +1,7 @@
 {
   "name": "whatsable",
   "version": "2.2.0",
-  "description": "WhatsApp Business through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, WhatsApp rule and app setting.",
+  "description": "WhatsApp, Instagram and Messenger through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, channel rule and app setting.",
   "author": {
     "name": "Whatsable",
     "url": "https://docs.whatsable.app"
@@ -11,6 +11,8 @@
   "keywords": [
     "whatsapp",
     "whatsapp-business",
+    "instagram",
+    "messenger",
     "mcp",
     "messaging",
     "templates",
@@ -20,8 +22,8 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
-    "displayName": "Whatsable",
-    "shortDescription": "WhatsApp Business through Whatsable",
+    "displayName": "WhatsApp & Instagram by Whatsable",
+    "shortDescription": "WhatsApp, Instagram and Messenger through Whatsable",
     "developerName": "Whatsable",
     "category": "Productivity",
     "websiteURL": "https://docs.whatsable.app/mcp/agent-skill",

@@ -2,18 +2,18 @@
 
 # Whatsable agent skill and plugin
 
-Work with a business's WhatsApp through [Whatsable](https://docs.whatsable.app): one skill that teaches an AI agent to use
+Work with a business's WhatsApp, Instagram and Messenger through [Whatsable](https://docs.whatsable.app): one skill that teaches an AI agent to use
 the Whatsable MCP server safely, to build an app on the Whatsable API with an API key, and to guide a
 person through everything else in the Whatsable app.
 The plugin routes also connect the MCP server; the skill-only routes explain how to connect it.
 
-[Whatsable](https://docs.whatsable.app) runs a business's WhatsApp Business numbers: a team inbox, templates, broadcasts,
+[Whatsable](https://docs.whatsable.app) runs a business's WhatsApp Business numbers and its Instagram and Messenger accounts: a team inbox, templates, broadcasts,
 labels and AI agents that answer customers. This repository holds the skill that lets an AI agent work
 in that account on your behalf.
 
 ## Who it is for
 
-- **Anyone who runs a WhatsApp number on Whatsable** and wants to ask an AI agent, in plain words, to
+- **Anyone who runs a WhatsApp number, or an Instagram or Messenger account, on Whatsable** and wants to ask an AI agent, in plain words, to
   read the chats, find who is waiting, send an approved template, schedule a follow-up, run a broadcast,
   or report on the week.
 - **Builders** who use Claude Code, Codex, Cursor, GitHub Copilot, Base44, Lovable or another agent, and
@@ -78,8 +78,8 @@ Start a new chat and ask: "Use the whatsable skill to check my Whatsable setup."
 When the person mentions Whatsable, their WhatsApp number or their inbox, the agent:
 
 1. Checks that the Whatsable tools are there, and helps connect the server when they are not.
-2. Reads `get_setup_status` (where the account is, what the plan includes) and `get_guide` (what this
-   connection may do).
+2. Uses `get_setup_status` (where the account is, what the plan includes) when the person asks about setup or
+   the plan, and `get_guide` (what this connection may do) when it is unsure what the connection allows.
 3. Applies the rules below before it sends or changes anything.
 4. Does the task with a tool, or, when no tool does it, opens the matching guide and gives the person the
    steps in the Whatsable app, with the plan, the role and the path.
@@ -105,9 +105,9 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
 ## What is inside
 
 - 24 workflows and 13 concept notes from the MCP server's own guide.
-- 117 tools in 15 capability files, with their access and parameters.
+- 121 tools in 16 capability files, with their access and parameters.
 - 88 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 242 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 253 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
@@ -128,7 +128,7 @@ skills/whatsable/LICENSE
 skills/whatsable/SKILL.md
 skills/whatsable/assets/examples/ (9 files)
 skills/whatsable/references/ (4 files)
-skills/whatsable/references/capabilities/ (15 files)
+skills/whatsable/references/capabilities/ (16 files)
 skills/whatsable/references/concepts/ (13 files)
 skills/whatsable/references/errors/ (14 files)
 skills/whatsable/references/guides/ (19 files)

@@ -10,7 +10,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Agency.
 - **Who can do it:** The owner of the agency organization. Admins and members do not see the action.
 - **Where:** The organization switcher, at the top of the sidebar > Create client organization > Create organization
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** list and create clients with `list_clients` and `create_client`, create a client's number connect link with `create_client_connect_link`, and read each client's usage with `get_agency_usage`; these four are listed only for an AI app an owner connected to the agency, and each needs Full access
 - **Full steps:** https://docs.whatsable.app/features/client-organizations.md, section "create-a-client-organization". For the person: https://docs.whatsable.app/features/client-organizations#create-a-client-organization
 
 ## Show your brand to client organizations

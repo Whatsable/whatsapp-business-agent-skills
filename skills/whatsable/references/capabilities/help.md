@@ -10,7 +10,7 @@ This guide: what this connection can do, workflows, and notes on how WhatsApp wo
 
 ## `get_guide`
 
-What this connection can do: capabilities, workflows (setup, chat analysis, replies, reports) and notes on how WhatsApp works.
+This connection's capabilities, workflows (setup, analysis, replies, reports) and how WhatsApp, Instagram and Messenger work.
 
 Reads only.
 

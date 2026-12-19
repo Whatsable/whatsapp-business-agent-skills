@@ -29,11 +29,11 @@ Never use WhatsApp Web or any other route.
   - **The tools are missing:** read [connect](references/connect.md) and help the person connect.
 - **No Whatsable account:** send the person to https://console.whatsable.app/sign-up?product=connector. You cannot create it or sign in for them.
 
-## 2. Start with two reads
+## 2. Where to look on the server
 
-1. `get_setup_status`: where the account is in its setup and what its plan includes. If the setup is not
-   finished, follow [Get started](references/workflows/get-started.md).
-2. `get_guide`: what this connection may do. It lists only the tools this connection holds.
+- `get_setup_status`: the account's setup stage and plan, when asked about either. If setup is unfinished,
+  see [Get started](references/workflows/get-started.md).
+- `get_guide`: what this connection may do, when unsure a tool exists.
 
 `references/` covers the product, `get_guide` this connection; if they differ, `get_guide` wins.
 
@@ -79,7 +79,7 @@ If an MCP tool does the task (sections 5 and 6), do it under the rules above.
 If none does, guide the person through the Whatsable app:
 
 1. Open the matching file in section 7: the feature, its plan, who can do it, and its path in the app.
-2. Check the plan (`get_setup_status`) and say if the role or plan does not allow it.
+2. `get_setup_status` shows the plan; say if the role or plan does not allow it.
 3. For the full steps, fetch its docs page (the `.md` address), or give the person the link.
 4. Give the steps in order, what they will see, and what to check after.
 5. Never claim a change you cannot make. Never ask for a password, a one-time code or card
@@ -119,9 +119,7 @@ broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pas
 
 ## 6. Tools by area
 
-Per file: tools, access, plan.
-
-[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Away message](references/capabilities/away-message.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md)
+[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Away message](references/capabilities/away-message.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md) · [Agency clients](references/capabilities/agency-clients.md)
 
 ## 7. Guides for what the person does in the app
 
