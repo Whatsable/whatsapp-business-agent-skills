@@ -23,7 +23,7 @@ Reads only.
 
 ## `create_client`
 
-A new client organization the agency pays for and manages, with the agency's default access. `admin_email` invites the client's admin by email. Next: create_client_connect_link for its WhatsApp number.
+A new client organization the agency pays for and manages, with the agency's default access or a blueprint's setup (`blueprint_id`). `admin_email` invites the client's admin by email. Next: create_client_connect_link for its WhatsApp number.
 
 Acts once per call.
 
@@ -32,6 +32,7 @@ Acts once per call.
 | `name` | string | yes |  |
 | `external_id` | string |  | Your own id for it, such as a CRM record id. Unique among your clients. |
 | `admin_email` | string |  | Invited as the client's admin. |
+| `blueprint_id` | string |  | A client with `is_blueprint` true. Copies its agents as drafts, labels, saved replies, office hours and access; never contacts or numbers. |
 
 ## `create_client_connect_link`
 
