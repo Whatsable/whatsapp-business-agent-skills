@@ -2,7 +2,7 @@
 
 # Broadcasts
 
-Send an approved template to many phones, now or later; follow each send.
+Send an approved template to the contacts of one label, now or later; follow each send.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial
 
 ## `create_broadcast`
 
-Send an approved template to E.164 phones from one number, launched now, or at `scheduled_at`. find_contacts (`label_id`) gives a label's phones; a contact known only by a WhatsApp user id cannot be a recipient. get_broadcast and list_broadcast_recipients follow it.
+Send an approved template from one of the account's own numbers to every contact with a phone on one saved label (`audience`, up to 10,000 people at once), launched now, or at `scheduled_at`. It takes no phone numbers; a contact known only by a WhatsApp user id is left out. get_broadcast and list_broadcast_recipients follow it.
 
 Acts once per call. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 
@@ -59,14 +59,14 @@ Acts once per call. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-d
 | `name` | string |  |  |
 | `from` | string |  | The number to send from, by id or E.164 phone. Absent, the key's default number sends. It must be `active`. |
 | `template` | object | yes | Approved, of the sending number's account: by `id`, or `name` and `language`. Not authentication, nor with a coupon-code button. |
-| `variables` | object |  | Per recipient, keyed by `variables[].key`: a string, or `{ "url": "https://..." }` for a media header. |
-| `recipients` | array of object | yes | 1 to 10,000, at most 2 MB. A repeated phone gets one message, with its first values. |
+| `variables` | object |  | For every recipient, keyed by `variables[].key`: a string, or `{ "url": "https://..." }` for a media header. |
 | `scheduled_at` | string |  | RFC 3339 with offset. Absent or under 60 s past: now; older is refused. |
 | `time_zone` | string |  | For display only: `scheduled_at` is never read in it. |
 | `labels` | array of string |  | By id or exact name, added to each recipient once sent; each must be on the sending number. |
 | `mode` | "regular" or "smart" |  | `regular`: `batch_size` per minute. `smart`: `batch_size` while the read rate holds `target_read_rate`. |
 | `batch_size` | integer |  | `regular`: messages a minute, 1 to 60, default 3. `smart`: the batch, 1 to 20, default 5. Not for `risk`. |
 | `target_read_rate` | number |  | `smart` only: the share of sent messages that must be read before the next batch, 0.1 to 1, default 0.3. |
+| `audience` | object | yes |  |
 
 ## `cancel_broadcast`
 

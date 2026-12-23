@@ -105,7 +105,7 @@ Changes or deletes data: it cannot be undone.
 
 ## `create_label`
 
-Creates a label. Names are unique ignoring case and accents. `keywords` match inbound messages; `number_ids` limits which numbers.
+Creates a label. Names are unique ignoring case and accents. `keywords` match inbound messages.
 
 Acts once per call.
 
@@ -115,11 +115,11 @@ Acts once per call.
 | `color` | "label-1" or "label-2" or "label-3" or "label-4" or "label-5" or "label-6" | yes |  |
 | `description` | string |  |  |
 | `keywords` | array of string |  |  |
-| `number_ids` | array of string |  | Empty or absent: every number. |
+| `number_ids` | array of string |  | Only on these numbers. Absent: this connection's own numbers, or every channel if it has all. Empty: every channel. |
 
 ## `update_label`
 
-Change a label's name, color, description, keywords or numbers. Fields left out are kept; `keywords` and `number_ids` replace the whole list.
+Change a label's name, color, description, keywords or numbers. Fields left out are kept; `keywords` replaces the whole list, `number_ids` the numbers.
 
 Changes or deletes data: it cannot be undone.
 
@@ -130,7 +130,7 @@ Changes or deletes data: it cannot be undone.
 | `color` | "label-1" or "label-2" or "label-3" or "label-4" or "label-5" or "label-6" |  |  |
 | `description` | value |  |  |
 | `keywords` | array of string |  |  |
-| `number_ids` | array of string |  | Empty: every number. |
+| `number_ids` | array of string |  | Replaces the numbers in the limit; its other channels stay. With no limit yet: only these numbers. Empty: every channel. |
 
 ## `delete_label`
 

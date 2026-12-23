@@ -83,6 +83,9 @@ gemini mcp add --transport http whatsable https://api.whatsable.app/mcp
 In the CLI's `settings.json` the field is `httpUrl`, not `url`. Gemini Enterprise is not supported yet.
 https://docs.whatsable.app/mcp/connect/gemini
 
+**Grok Bot.** Open https://x.ai/bot/plugin/94811598 and choose **Add to Grok Bot**, then sign in to Whatsable.
+https://docs.whatsable.app/mcp/connect/grok-bot
+
 **Windsurf.** In the MCP config from the agent panel:
 
 ```json

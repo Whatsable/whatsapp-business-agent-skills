@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "whatsable",
   "version": "2.2.0",
-  "description": "WhatsApp, Instagram and Messenger through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, channel rule and app setting.",
+  "description": "WhatsApp, Instagram and Messenger through Whatsable: the Whatsable MCP server or an API key, and a skill that knows every workflow, tool, channel rule and app setting. Through the server an agent can send messages, launch broadcasts and delete templates, labels, notes and AI bots, within the access the account owner grants.",
   "author": {
     "name": "Whatsable",
     "url": "https://docs.whatsable.app"

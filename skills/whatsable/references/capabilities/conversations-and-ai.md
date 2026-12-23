@@ -2,7 +2,7 @@
 
 # Conversations and AI
 
-See each conversation, on any channel, and its 24-hour window, read what happened and why the AI acted, mark one read or unread, add or delete a team-only note, switch the AI off or on in one conversation or choose which AI agent answers it, cancel an AI retry, mark an AI message's unverified figures as checked, read website visitors and their ratings, stop follow-ups to a contact, cancel the AI's scheduled wake-up, and edit what the AI remembers about a contact.
+See each conversation, on any channel, and its 24-hour window, read what happened and why the AI acted, mark one read or unread, add or delete a team-only note, switch the AI off or on in one conversation or choose which AI agent answers it, cancel an AI retry, mark an AI message's unverified figures as checked, read website visitors and their ratings, stop follow-ups to a contact, cancel the AI's scheduled wake-up, edit what the AI remembers about a contact, and read, link, create or unlink the Pipedrive person, deal and lead of a conversation.
 
 | Tool | What it does | Scope | Read only | Send and read | Full access |
 |---|---|---|---|---|---|
@@ -23,6 +23,13 @@ See each conversation, on any channel, and its 24-hour window, read what happene
 | `delete_contact_memory` | Delete Contact Memory | ai:write |  | yes | yes |
 | `list_conversation_ratings` | List Conversation Ratings | messages:read | yes | yes | yes |
 | `get_web_visitor` | Get Web Visitor | contacts:read | yes | yes | yes |
+| `search_pipedrive` | Search Pipedrive | messages:read | yes | yes | yes |
+| `get_conversation_pipedrive` | Get Conversation Pipedrive Link | messages:read | yes | yes | yes |
+| `link_conversation_pipedrive` | Link Conversation to Pipedrive | messages:send |  | yes | yes |
+| `unlink_conversation_pipedrive` | Unlink Conversation Pipedrive Record | messages:send |  | yes | yes |
+| `create_conversation_pipedrive_person` | Create Conversation Pipedrive Person | messages:send |  | yes | yes |
+| `create_conversation_pipedrive_deal` | Create Conversation Pipedrive Deal | messages:send |  | yes | yes |
+| `create_conversation_pipedrive_lead` | Create Conversation Pipedrive Lead | messages:send |  | yes | yes |
 
 ## `list_conversations`
 
@@ -217,5 +224,82 @@ Reads only.
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
 | `conversation_id` | string | yes |  |
+
+## `search_pipedrive`
+
+Search the connected Pipedrive company for a person, deal or lead to link. Empty lists when Pipedrive is not connected.
+
+Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `q` | string | yes | Name or title. |
+
+## `get_conversation_pipedrive`
+
+The Pipedrive person, deal and lead of one conversation, as the inbox contact panel shows them.
+
+Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+
+## `link_conversation_pipedrive`
+
+Store a Pipedrive person, deal or lead on this conversation. At least one id. A slot that already holds a stored record refuses a different id.
+
+Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+| `person_id` | integer |  | From search_pipedrive. |
+| `deal_id` | integer |  | From search_pipedrive. |
+| `lead_id` | string |  | From search_pipedrive. |
+
+## `unlink_conversation_pipedrive`
+
+Clear one slot: person, deal or lead. The other slots stay. The Pipedrive record itself is not deleted.
+
+Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+| `kind` | "person" or "deal" or "lead" | yes | person, deal or lead. |
+
+## `create_conversation_pipedrive_person`
+
+Create a Pipedrive person from this contact and link it. Refused when a person is already linked.
+
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+| `name` | string |  | Absent: the contact name, phone or username. |
+
+## `create_conversation_pipedrive_deal`
+
+Create a Pipedrive deal for this conversation's person and link it. Creates the person first when none is linked.
+
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+| `title` | string |  | Absent: a title from the contact. |
+
+## `create_conversation_pipedrive_lead`
+
+Create a Pipedrive lead for this conversation's person and link it. Creates the person first when none is linked.
+
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+
+| Parameter | Type | Required | Notes |
+|---|---|---|---|
+| `id` | string | yes |  |
+| `title` | string |  | Absent: a title from the contact. |
 
 Docs: https://docs.whatsable.app/mcp#conversations-and-ai

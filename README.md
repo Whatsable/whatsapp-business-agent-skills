@@ -30,6 +30,31 @@ in that account on your behalf.
   included. https://docs.whatsable.app/mcp/plans
 - An AI agent that reads Agent Skills, or an app that takes a skill as an upload.
 
+## What the connection can do in your name
+
+Through the Whatsable MCP server an AI agent can, within the access the account owner grants:
+
+- **Send:** text, buttons, media and approved template messages to one person per call, schedule a message,
+  and launch a broadcast of an approved template from one of your own numbers to the contacts of one label saved
+  in your account, up to 10,000 people at once. A broadcast takes no phone numbers typed in by the agent; the
+  people on the label are the customers you already hold. You are responsible for having their agreement:
+  Whatsable does not check consent for a label.
+- **Delete or cancel:** delete or remove templates, labels, AI bots and their files, websites and actions,
+  chat forms, webhooks, contact labels, contact memories and conversation notes, and cancel scheduled messages and
+  broadcasts.
+- **Change settings:** create and edit templates, labels, contacts, AI bots and their knowledge, and
+  assign an AI bot to a number.
+- **Connect accounts:** create sign-in links that connect a WhatsApp number, an Instagram or Messenger
+  account or an app account. The person opens the link and approves it. A number or account above your plan's
+  channels is billed as an extra channel when it connects.
+- **Forward messages out:** with Full access, add a webhook that sends each new WhatsApp message, with its text and
+  the customer's number, to a URL outside Whatsable. The account's owners and admins get a notice naming the
+  connection, and can delete the webhook in Settings.
+- **Read:** conversations, messages, contacts and reports.
+
+It cannot change your payment method or plan, or manage your own team members or API keys. An agency account can also create client organizations and invite a client's admin by email. Read only access shows the reads and
+refuses every send, delete and change.
+
 ## Install
 
 | Where | How |
@@ -104,10 +129,10 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
 
 ## What is inside
 
-- 24 workflows and 13 concept notes from the MCP server's own guide.
-- 121 tools in 16 capability files, with their access and parameters.
-- 88 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 261 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 25 workflows and 14 concept notes from the MCP server's own guide.
+- 136 tools in 18 capability files, with their access and parameters.
+- 89 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
+- 268 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text
@@ -128,12 +153,12 @@ skills/whatsable/LICENSE
 skills/whatsable/SKILL.md
 skills/whatsable/assets/examples/ (9 files)
 skills/whatsable/references/ (4 files)
-skills/whatsable/references/capabilities/ (16 files)
-skills/whatsable/references/concepts/ (13 files)
+skills/whatsable/references/capabilities/ (18 files)
+skills/whatsable/references/concepts/ (14 files)
 skills/whatsable/references/errors/ (14 files)
 skills/whatsable/references/guides/ (19 files)
 skills/whatsable/references/playbooks/ (6 files)
-skills/whatsable/references/workflows/ (24 files)
+skills/whatsable/references/workflows/ (25 files)
 ```
 
 | Path | What it holds |

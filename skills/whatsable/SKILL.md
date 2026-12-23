@@ -86,7 +86,7 @@ If none does, guide the person through the Whatsable app:
    details in chat. Never ask for the API key in chat; use the app's secret form.
 
 Some tasks are partly yours: say what you do with the MCP and what the person does in the app. A
-broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pass them to `create_broadcast`.
+broadcast needs no CSV: label the contacts, then pass that label to `create_broadcast`.
 
 ## 5. Find the right workflow
 
@@ -116,10 +116,11 @@ broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pas
 | "Which customers have not written to us in 30 days?" | [Win back quiet customers](references/workflows/win-back-quiet-customers.md) |
 | "Create a template telling customers their order shipped, with its number." | [Create a template](references/workflows/create-a-template.md) |
 | "Make the bot more formal and tell it we are closed on Sundays." | [Edit an AI bot](references/workflows/edit-an-ai-bot.md) |
+| "Send our new WhatsApp messages to my CRM." | [Send new messages to my app](references/workflows/send-new-messages-to-my-app.md) |
 
 ## 6. Tools by area
 
-[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Away message](references/capabilities/away-message.md) · [Analytics](references/capabilities/analytics.md) · [Help](references/capabilities/help.md) · [Agency clients](references/capabilities/agency-clients.md)
+[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Away message](references/capabilities/away-message.md) · [Pipedrive](references/capabilities/pipedrive.md) · [Analytics](references/capabilities/analytics.md) · [Webhooks](references/capabilities/webhooks.md) · [Help](references/capabilities/help.md) · [Agency clients](references/capabilities/agency-clients.md)
 
 ## 7. Guides for what the person does in the app
 
@@ -132,7 +133,7 @@ broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pas
 - [Inbox](references/guides/inbox.md): quoting, thread search, edits, ad cards, exports, routing.
 - [Automatic replies](references/guides/automatic-replies.md): away message, keep window open, saved replies, follow-ups.
 - [Templates in the app](references/guides/templates.md): duplicating, preview, one-time passcodes.
-- [Labels in the app](references/guides/labels.md): a label limited to numbers, ad lead labels.
+- [Labels in the app](references/guides/labels.md): a label limited to some channels, ad lead labels.
 - [Broadcasts in the app](references/guides/broadcasts.md): uploading a CSV of recipients.
 - [AI agents in the app](references/guides/ai-agents.md): setup, website knowledge, files, reply settings, testing, ratings.
 - [Analytics in the app](references/guides/analytics.md): the per-message delivery log.
@@ -145,7 +146,7 @@ broadcast needs no CSV: find the contacts (`find_contacts` with a label) and pas
 
 ## 8. Concepts, plans, errors and help
 
-**Concepts:** [The 24-hour window](references/concepts/24-hour-window.md) · [Instagram and Messenger](references/concepts/instagram-and-messenger.md) · [How templates work](references/concepts/how-templates-work.md) · ["Not sent"](references/concepts/not-sent.md) · [Send only when it still makes sense](references/concepts/send-conditions.md) · [AI and follow-ups](references/concepts/ai-and-follow-ups.md) · [Several numbers](references/concepts/several-numbers.md) · [Access and scopes](references/concepts/scopes.md) · [Welcome tour](references/concepts/welcome-tour.md) · [What you can do on this plan](references/concepts/what-you-can-do.md) · [Connect more numbers](references/concepts/grow-the-account.md) · [More from Whatsable](references/concepts/more-from-whatsable.md) · [What the inbox has that you cannot do here](references/concepts/what-you-cannot-do-here.md)
+**Concepts:** [The 24-hour window](references/concepts/24-hour-window.md) · [Instagram and Messenger](references/concepts/instagram-and-messenger.md) · [How templates work](references/concepts/how-templates-work.md) · ["Not sent"](references/concepts/not-sent.md) · [Send only when it still makes sense](references/concepts/send-conditions.md) · [AI and follow-ups](references/concepts/ai-and-follow-ups.md) · [Several numbers](references/concepts/several-numbers.md) · [Access and scopes](references/concepts/scopes.md) · [Welcome tour](references/concepts/welcome-tour.md) · [What you can do on this plan](references/concepts/what-you-can-do.md) · [Connect more numbers](references/concepts/grow-the-account.md) · [More from Whatsable](references/concepts/more-from-whatsable.md) · [What the inbox has that you cannot do here](references/concepts/what-you-cannot-do-here.md) · [Webhooks](references/concepts/how-webhooks-work.md)
 
 **Access and plans:** [access](references/access-and-scopes.md) · [plans](references/plans-and-features.md)
 

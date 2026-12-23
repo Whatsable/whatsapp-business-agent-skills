@@ -13,6 +13,15 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **The agent can:** read the conversation with `read_conversation`; the quote itself is made in the app
 - **Full steps:** https://docs.whatsable.app/features/inbox-conversations.md, section "reply". For the person: https://docs.whatsable.app/features/inbox-conversations#reply
 
+## Suggested replies in the inbox
+
+- **What it is:** While no AI agent answers a chat, the inbox suggests a reply written the way the team answered before.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan.
+- **Who can do it:** Anyone who can reply in the conversation; owners and admins switch them off for everyone in AI agents.
+- **Where:** Inbox > open a chat that waits for a reply > Suggested reply
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/features/inbox-conversations.md, section "suggested-replies". For the person: https://docs.whatsable.app/features/inbox-conversations#suggested-replies
+
 ## Search inside one conversation
 
 - **What it is:** Search the whole history of one conversation, not only the loaded messages.

@@ -10,7 +10,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Webhooks
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** add, change, test and delete a webhook for WhatsApp messages with the webhook tools (Full access)
 - **Full steps:** https://docs.whatsable.app/features/webhooks.md, section "add-an-endpoint". For the person: https://docs.whatsable.app/features/webhooks#add-an-endpoint
 
 ## Per-conversation automations

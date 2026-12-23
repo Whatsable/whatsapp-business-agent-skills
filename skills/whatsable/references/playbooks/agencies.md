@@ -6,6 +6,15 @@ On the Agency plan, give each client its own organization, its own numbers and i
 
 An agency that runs WhatsApp for several clients gives each client its own organization. The clients do not see each other's chats. The agency's subscription pays for the set.
 
+## Start from sign-up
+
+On the first question after sign-up, choose **My clients**. The setup that follows is for your agency's own account. Its last screen has a card for the other job, your first client:
+
+- **On the Agency plan**, **Create my first client** opens the form that creates the client's account. Come back for the next client under **Settings → Clients**.
+- **On any other plan**, **See the Agency plan** opens billing, where you choose the plan. Only Agency creates client accounts.
+
+**Skip setup, open the app** leaves the setup at any point, on a computer or a phone. If you prefer to work from Claude or ChatGPT, **Start with my AI** connects your AI app first. On Agency, that app can also [create clients and their connect links](https://docs.whatsable.app/features/agency-api).
+
 ## Set it up
 
 **Use the Agency plan**

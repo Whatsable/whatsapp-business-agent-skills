@@ -61,7 +61,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 | `reply_message_mode` | "single" or "multiple" |  | `single`: one message per reply. `multiple`: as many as the bot chooses. |
 | `handoff_keywords` | array of string |  | Words that hand a chat to a person. |
 | `handoff_instructions` | value |  | When the bot hands the chat to a person. Not sent to the customer. |
-| `notify_on_handoff` | boolean |  | Stored only: no notification is sent yet. |
+| `notify_on_handoff` | boolean |  | Whether the team is notified when the bot hands a chat to a person. |
 | `flag_unverified_figures` | boolean |  | When false, a missing price, amount or date is not flagged. The message is still sent. |
 | `resume_policy` | "never" or "new_session" or "timer" |  | After a takeover: `never`, `new_session` (the customer writes after the window closed) or `timer`. |
 | `resume_after_seconds` | value |  | Required with `resume_policy: "timer"`. |
@@ -90,7 +90,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 | `reply_message_mode` | "single" or "multiple" |  | `single`: one message per reply. `multiple`: as many as the bot chooses. |
 | `handoff_keywords` | array of string |  | Words that hand a chat to a person. |
 | `handoff_instructions` | value |  | When the bot hands the chat to a person. Not sent to the customer. |
-| `notify_on_handoff` | boolean |  | Stored only: no notification is sent yet. |
+| `notify_on_handoff` | boolean |  | Whether the team is notified when the bot hands a chat to a person. |
 | `flag_unverified_figures` | boolean |  | When false, a missing price, amount or date is not flagged. The message is still sent. |
 | `resume_policy` | "never" or "new_session" or "timer" |  | After a takeover: `never`, `new_session` (the customer writes after the window closed) or `timer`. |
 | `resume_after_seconds` | value |  | Required with `resume_policy: "timer"`. |
