@@ -8,7 +8,7 @@ Messenger codes share numbers with WhatsApp codes but not their meaning: read a 
 |---|---|---|---|---|---|
 | `4` | Messenger rate limit | Messenger rate-limited this app or Page. | Wait a moment and retry. Do not send the same message repeatedly. | Meta | no |
 | `10` | No permission for this message | Meta refused the message with its permission error (code 10) and no subcode the catalog knows. With Standard Access, before App Review grants Advanced Access, Meta lets an app message only people who have a role on the app. | Check that the recipient has a role on the app, or wait for App Review to grant Advanced Access. Do not retry. | Meta | no |
-| `190` | Facebook Page connection lost | Facebook no longer accepts this Page's access token. | Reconnect the Facebook Page in Settings, Channels, then retry. | Meta | no |
+| `190` | Facebook Page connection lost | Facebook no longer accepts this Page's access token. | Reconnect the Facebook Page in Channels, then retry. | Meta | no |
 | `551` | Messenger user unavailable | The customer cannot receive messages from this Page right now. | Do not keep retrying. The customer may have blocked the Page or stopped receiving its messages. | Meta | no |
 | `613` | Messenger rate limit | Messenger rate-limited this app or Page. | Wait a moment and retry. Do not send the same message repeatedly. | Meta | no |
 | `1545041` | Messenger user unavailable | The customer cannot receive messages from this Page right now. | Do not keep retrying. The customer may have blocked the Page or stopped receiving its messages. | Meta | no |

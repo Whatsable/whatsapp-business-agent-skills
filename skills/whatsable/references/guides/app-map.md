@@ -9,6 +9,7 @@ Every menu entry and settings page, named as the English app names it. A person 
 | Connect your AI | https://console.whatsable.app/connect | Everyone | the MCP server | Sidebar |
 | Get started | https://console.whatsable.app/get-started | Everyone |  | Sidebar |
 | Inbox | https://console.whatsable.app/inbox | Everyone | the inbox | Sidebar |
+| Channels | https://console.whatsable.app/settings/channels | Owners and admins |  | Sidebar |
 | Templates | https://console.whatsable.app/templates | Everyone | templates | Sidebar |
 | Broadcasts | https://console.whatsable.app/broadcasts | Everyone | broadcasts | Sidebar |
 | Analytics | https://console.whatsable.app/analytics | Everyone | analytics | Sidebar |
@@ -16,7 +17,6 @@ Every menu entry and settings page, named as the English app names it. A person 
 | AI agents | https://console.whatsable.app/ai-bots | Owners and admins | AI agents | Sidebar |
 | API keys | https://console.whatsable.app/settings/api-keys | Owners and admins | integrations or the MCP server | Sidebar |
 | Settings > Organization | https://console.whatsable.app/settings | Owners and admins |  | Settings |
-| Settings > Channels | https://console.whatsable.app/settings/channels | Owners and admins |  | Settings |
 | Settings > Labels | https://console.whatsable.app/settings/labels | Owners and admins |  | Settings |
 | Settings > Forms | https://console.whatsable.app/settings/forms | Owners and admins |  | Settings |
 | Settings > Billing | https://console.whatsable.app/settings/billing | Owners and admins |  | Settings |

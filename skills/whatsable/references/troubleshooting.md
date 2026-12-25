@@ -53,7 +53,7 @@ A send that succeeds means WhatsApp accepted the message, not that it was delive
 | **Free plan contact limit reached** | The send would reach a new person beyond the Free plan's limit. A reply to someone already messaged still sends. |
 | **Number over the plan** | The plan does not include this channel. It receives messages and sends nothing. Change the plan in **Billing**, or disconnect another channel. |
 | **Extra channel not billed** | This extra channel's charge has not gone through. It receives messages and sends nothing until the owner fixes the card in **Billing**. |
-| **Number not allowed for this key** | The connection does not include that number or channel. Revoke it in **Connected AI apps**, then connect again and choose it. |
+| **Number not allowed for this key** | The connection does not include that number or channel, or the change needs a connection on every number, such as the first limit on a label. Revoke it in **Connected AI apps**, then connect again and choose the channel, or **All channels**. |
 | **Input validation error** | The assistant sent a field the tool does not have, often a misspelled filter. Nothing ran. Ask it to try again; the error names the field. |
 | **Too many requests** | The connection hit a rate limit. The error says how many seconds to wait. Each connection has the same limits as an API key. |
 

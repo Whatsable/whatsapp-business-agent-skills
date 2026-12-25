@@ -119,7 +119,7 @@ Acts once per call.
 
 ## `update_label`
 
-Change a label's name, color, description, keywords or numbers. Fields left out are kept; `keywords` replaces the whole list, `number_ids` the numbers.
+Change a label's name, color, description, keywords or numbers. Fields left out are kept; `keywords` replaces the list.
 
 Changes or deletes data: it cannot be undone.
 
@@ -130,7 +130,7 @@ Changes or deletes data: it cannot be undone.
 | `color` | "label-1" or "label-2" or "label-3" or "label-4" or "label-5" or "label-6" |  |  |
 | `description` | value |  |  |
 | `keywords` | array of string |  |  |
-| `number_ids` | array of string |  | Replaces the numbers in the limit; its other channels stay. With no limit yet: only these numbers. Empty: every channel. |
+| `number_ids` | array of string |  | Replaces the limit's numbers; other channels stay. On an unlimited label: only these. Empty: every channel. Those two need a connection on all numbers. |
 
 ## `delete_label`
 

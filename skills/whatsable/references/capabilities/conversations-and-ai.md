@@ -48,13 +48,13 @@ Reads only.
 | `query` | string |  | Contact name, @username or phone digits, or text in the last message. Partial; for a name, every word must match. |
 | `label_id` | string |  |  |
 | `unread` | value |  | `true`: unread messages, or marked unread. `false`: neither. |
-| `window_open` | value |  | `true`: a session message can be sent now. |
+| `window_open` | value |  | `true`: a session message can be sent now. A website chat (`channel` web or all) has no window: it is under `false`; message it at any time. |
 | `awaiting_reply` | value |  | `true`: the customer wrote last. |
 | `figures_to_check` | value |  | `true`: an AI message has a figure nobody checked. |
 
 ## `get_conversation`
 
-One conversation: contact, last message preview, `awaiting_reply` (they wrote last), unread count, `window_open` (the 24-hour window, on any channel), and `ai` (its bot; active, off, paused by a person or handed off).
+One conversation: contact, last message preview, `awaiting_reply` (they wrote last), unread count, `window_open` (the reply window; false on a website chat, which has none: message it at any time), and `ai` (its bot; active, off, paused by a person or handed off).
 
 Reads only.
 

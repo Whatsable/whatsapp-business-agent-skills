@@ -9,7 +9,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** Connect a WhatsApp Business number through Meta's signup window; it needs a Meta Business Portfolio.
 - **Plan:** Every plan.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > Add channel > WhatsApp
+- **Where:** Channels > Connect WhatsApp or Add number on the WhatsApp card (with nothing connected yet: Add channel, then WhatsApp)
 - **The agent can:** create a link that connects the number with no login, with `create_number_connect_link` (Full access)
 - **Full steps:** https://docs.whatsable.app/get-started/connect-whatsapp.md, section "embedded-signup-step-by-step". For the person: https://docs.whatsable.app/get-started/connect-whatsapp#embedded-signup-step-by-step
 
@@ -18,7 +18,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** One number works in the WhatsApp Business phone app and in Whatsable at the same time, with messages in both.
 - **Plan:** Every plan. Chosen at the QR step of the signup. History import covers about 6 months of one-to-one chats and is offered once.
 - **Who can do it:** Owners and admins, during the WhatsApp connection.
-- **Where:** Settings > Channels > Add channel > WhatsApp
+- **Where:** Channels > Connect WhatsApp or Add number on the WhatsApp card (with nothing connected yet: Add channel, then WhatsApp)
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/features/whatsapp-business-app.md, section "connect-the-number". For the person: https://docs.whatsable.app/features/whatsapp-business-app#connect-the-number
 
@@ -27,7 +27,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** Connect Facebook Pages for Messenger through a Facebook login; each Page is one channel, and its chats land in the same inbox.
 - **Plan:** Plus, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The person needs a business portfolio that owns the Page and full control of it. Replies: anything under 24 hours, only a reply a person types from 24 hours to 7 days, nothing after.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > Add channel > Messenger
+- **Where:** Channels > Connect Messenger or Add Page on the Messenger card (with nothing connected yet: Add channel, then Messenger)
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started/connect-messenger.md, section "connect-your-pages". For the person: https://docs.whatsable.app/get-started/connect-messenger#connect-your-pages
 
@@ -36,7 +36,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** Connect an Instagram professional account (Business or Creator) through a Meta login; each account is one channel, and its DMs land in the same inbox.
 - **Plan:** Plus, Pro and Agency. Bulk Message connects WhatsApp only. The trial and the Free plan allow every channel. The account must be in a business portfolio the person can pick, and Connected Tools must be on in the Instagram app or no messages arrive. No Facebook Page is needed. Replies: anything under 24 hours (7 days after an ad), only a reply a person types from 24 hours to 7 days, nothing after.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > Add channel > Instagram
+- **Where:** Channels > Connect Instagram or Add account on the Instagram card (with nothing connected yet: Add channel, then Instagram)
 - **The agent can:** create a link that connects Instagram accounts with no login, with `create_channel_connect_link` (Full access), then check them with `list_channel_accounts`, which lists them only if the connection reaches every channel
 - **Full steps:** https://docs.whatsable.app/get-started/connect-instagram.md, section "connect-your-accounts". For the person: https://docs.whatsable.app/get-started/connect-instagram#connect-your-accounts
 
@@ -45,8 +45,8 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** A chat widget for a website; its conversations land in the same inbox and an AI agent can answer them.
 - **Plan:** Every plan. It does not use one of the plan's channels.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > Add channel > Website chat
-- **The agent can:** nothing here; the person does it in the app.
+- **Where:** Channels > Add website chat (with nothing connected yet: Add channel, then Website chat)
+- **The agent can:** create a widget with `create_web_widget` and change its settings with `update_web_widget`; the embed code, the avatar and removing it are in the app
 - **Full steps:** https://docs.whatsable.app/features/website-chat.md, section "add-a-widget-to-your-website". For the person: https://docs.whatsable.app/features/website-chat#add-a-widget-to-your-website
 
 ## Ask website visitors to rate a conversation
@@ -54,8 +54,8 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** The website chat asks a visitor to rate the conversation from 1 to 5 stars once it goes quiet; the ratings show in the inbox.
 - **Plan:** Every plan.
 - **Who can do it:** Owners and admins change the widget settings. Anyone who can open the conversation sees its ratings.
-- **Where:** Settings > Channels > the widget > Setup > Conversation rating
-- **The agent can:** read a conversation's ratings with `list_conversation_ratings`; turning ratings on is in the app only
+- **Where:** Channels > the widget > Ratings
+- **The agent can:** read a conversation's ratings with `list_conversation_ratings`; turn ratings on with `update_web_widget` (`rating_enabled`)
 - **Full steps:** https://docs.whatsable.app/features/conversation-ratings.md, section "turn-on-ratings". For the person: https://docs.whatsable.app/features/conversation-ratings#turn-on-ratings
 
 ## Show a form in the website chat
@@ -81,7 +81,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** Pause stops sending from a number and makes its chats read-only until Resume.
 - **Plan:** Every plan.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > the number's menu > Pause or Resume
+- **Where:** Channels > the number's menu > Pause or Resume
 - **The agent can:** read each number's status with `list_numbers`
 - **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "pause-unlink-or-delete-a-number". For the person: https://docs.whatsable.app/get-started/business-numbers#pause-unlink-or-delete-a-number
 
@@ -90,7 +90,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** What Meta last reported about a number: Available, Limited, Blocked or Not checked.
 - **Plan:** Every plan.
 - **Who can do it:** Owners and admins.
-- **Where:** Settings > Channels > the number's menu > Check what Meta reports
+- **Where:** Channels > the number's menu > Check what Meta reports
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "what-meta-reports". For the person: https://docs.whatsable.app/get-started/business-numbers#what-meta-reports
 
@@ -99,7 +99,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** How many channels the plan includes, the extra channels billed, and which channels cannot send.
 - **Plan:** Every plan.
 - **Who can do it:** Owners and admins open Channels.
-- **Where:** Settings > Channels
+- **Where:** Channels
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "how-many-channels-your-plan-includes". For the person: https://docs.whatsable.app/get-started/business-numbers#how-many-channels-your-plan-includes
 
@@ -108,7 +108,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** A number someone added in Meta's WhatsApp Manager shows Not activated: its messages are kept but hidden, it sends nothing and is not billed until the owner activates it.
 - **Plan:** Every plan. Above the plan's count, activating bills it as an extra channel; the page states the price first.
 - **Who can do it:** The owner.
-- **Where:** Settings > Channels > Activate
+- **Where:** Channels > Activate
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "numbers-added-in-meta". For the person: https://docs.whatsable.app/get-started/business-numbers#numbers-added-in-meta
 
@@ -117,6 +117,6 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **What it is:** Disconnect an Instagram account or a Messenger Page; its conversations stay and it no longer counts toward the plan.
 - **Plan:** Every plan. Also remove the Whatsable app in Meta, or the next Instagram or Facebook login connects it again. Not available through the API or MCP yet.
 - **Who can do it:** The owner.
-- **Where:** Settings > Channels > Disconnect on the account's row > Disconnect account
+- **Where:** Channels > Disconnect on the account's row > Disconnect account
 - **The agent can:** nothing here; the person does it in the app.
 - **Full steps:** https://docs.whatsable.app/get-started/business-numbers.md, section "disconnect-an-instagram-account-or-a-messenger-page". For the person: https://docs.whatsable.app/get-started/business-numbers#disconnect-an-instagram-account-or-a-messenger-page
