@@ -101,17 +101,19 @@ A connection or API key made with **Send and read** before it could turn the AI 
 
 No access level can change the team. Inviting someone, changing a role and removing someone stay on the **Team** page, for a person signed in to Whatsable.
 
-The assistant sees every tool, and the access decides which ones it may run. A call outside it is refused, changes nothing, and names the missing permission with a link where the owner grants it. So an assistant on **Send and read** asked to set up an AI agent says it needs more access, not that it cannot be done. Choose **Read only** to answer questions with no risk of a send, and **Full access** to let it set up templates, broadcasts, AI agents or webhooks.
+The assistant sees every tool its address serves, and the access decides which ones it may run. A call outside it is refused, changes nothing, and names the missing permission with a link where the owner grants it. So an assistant on **Send and read** asked to set up an AI agent says it needs more access, not that it cannot be done. Choose **Read only** to answer questions with no risk of a send, and **Full access** to let it set up templates, broadcasts, AI agents or webhooks.
 
 ### Webhooks need Full access
 
 A webhook sends every matching message, with its text and the customer's number, to an address outside Whatsable. So the webhook tools run only with **Full access**, or with an API key whose **Custom** access includes webhooks, and only on a plan that includes them: Pro, Agency or the free trial.
 
+An AI app can add a webhook only through the main address, `/mcp`. At `/mcp/whatsapp` it can list, change, test and delete one, and `/mcp/instagram` has no webhook tools. See [One channel at a time](https://docs.whatsable.app/mcp#one-channel-at-a-time).
+
 Read the address before you agree to it. Every owner and admin gets a notice when an AI app adds a webhook. **Revoking the connection does not delete the webhooks it added**: delete them in **Settings > Webhooks**. See [Add a webhook with your AI assistant](https://docs.whatsable.app/features/webhooks#add-a-webhook-with-your-ai-assistant).
 
 ### See your connected AI apps
 
-Open **API keys** in the sidebar. The **Connected AI apps** list shows every app connected to the organization: its access, its channels, who connected it, when, and when it was last used. **Connect your AI** in the sidebar lists the same apps with their access, and is where the owner changes it.
+Open **API keys** in the sidebar. The **Connected AI apps** list shows every app connected to the organization: its access, its channels, who connected it, when, and when it was last used. **Connect your AI** lists the same apps with their access, and is where the owner changes it. To open it, select **Integrations** in the sidebar, then **Manage** beside the number of connected AI apps. An account that signed up to connect an AI app also has **Connect your AI** in the sidebar.
 
 When you connect the same AI app to the same organization again, the new connection replaces your earlier one.
 
@@ -131,7 +133,7 @@ A connection is also revoked by itself when the person who approved it stops bei
 
 ### Change what an app can do
 
-The owner can change a connection's access level: open **Connect your AI** in the sidebar, choose **Change access** on the app's row, pick a level and **Save**. It applies at the app's next request. Admins cannot change access.
+The owner can change a connection's access level: open **Connect your AI** (**Integrations** in the sidebar, then **Manage** beside the number of connected AI apps), choose **Change access** on the app's row, pick a level and **Save**. It applies at the app's next request. Admins cannot change access.
 
 The channels cannot be changed this way. To change them, revoke the connection, then connect the app again and choose anew.
 

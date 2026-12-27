@@ -97,7 +97,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## The Connect your AI page
 
 - **What it is:** The page that adds Whatsable to an AI app and connects WhatsApp, for an organization that signed up to connect an AI app.
-- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. It shows for an organization that signed up to connect an AI app, and stays available on the Free plan.
+- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. The sidebar shows it for an organization that signed up to connect an AI app. Any other organization on a plan with AI apps opens it from Integrations. It stays available on the Free plan.
 - **Who can do it:** Owners and admins. A member cannot connect an AI app.
 - **Where:** Connect your AI
 - **The agent can:** nothing here; the person does it in the app.

@@ -139,7 +139,7 @@ broadcast needs no CSV: label the contacts, then pass that label to `create_broa
 - [Analytics in the app](references/guides/analytics.md): the per-message delivery log.
 - [Notifications](references/guides/notifications.md): the bell, notification settings, alerts on a device, the emails Whatsable sends.
 - [Webhooks](references/guides/webhooks.md): outgoing webhooks and per-conversation automations.
-- [Integrations](references/guides/integrations.md): Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
+- [Integrations](references/guides/integrations.md): the Integrations page, Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
 - [Developers](references/guides/developers.md): API v1, OpenAPI, webhook events, rate limits.
 - [The app, menu by menu](references/guides/app-map.md): every menu and settings page.
 - [Not in Whatsable](references/guides/not-available.md): closing a chat, Flows, calls; what to offer.

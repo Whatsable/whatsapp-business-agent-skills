@@ -4,6 +4,15 @@
 
 The person does these in the Whatsable app. Give the path and the steps; never say you did it. Fetch the "Full steps" address for the exact steps, or give the person the link.
 
+## Find an integration
+
+- **What it is:** One page with every integration, grouped and searchable: AI apps, app builders, automation, CRM and sales, and the apps an AI agent acts in.
+- **Plan:** Every plan. Each entry has its own plan; a lock marks what the plan leaves out.
+- **Who can do it:** Everyone sees the page; where an owner or admin has to connect, a member reads Ask an admin.
+- **Where:** Below Settings in the sidebar > Integrations
+- **The agent can:** nothing here; the person does it in the app.
+- **Full steps:** https://docs.whatsable.app/integration.md, section "the-integrations-page-in-whatsable". For the person: https://docs.whatsable.app/integration#the-integrations-page-in-whatsable
+
 ## Make
 
 - **What it is:** The Whatsable app in Make: which modules to use, how to connect your API key, how the pause, combined messages, conditional follow-ups and voice-note transcripts work in Make, recipes and troubleshooting.
