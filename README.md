@@ -132,7 +132,7 @@ When the person mentions Whatsable, their WhatsApp number or their inbox, the ag
 - 25 workflows and 14 concept notes from the MCP server's own guide.
 - 140 tools in 19 capability files, with their access and parameters.
 - 90 app tasks in 17 guide files: plan, role, path in the app and the docs steps.
-- 271 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
+- 275 error codes (WhatsApp, Instagram, Messenger and the Whatsable API), each with its fix.
 - 6 playbooks by business, and 9 example inputs checked against their tools.
 
 ```text

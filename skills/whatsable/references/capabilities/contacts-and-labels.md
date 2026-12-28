@@ -134,7 +134,7 @@ Changes or deletes data: it cannot be undone.
 
 ## `delete_label`
 
-Delete a label and remove it from every contact that carries it. It cannot be undone.
+Delete a label and remove it from every contact that carries it. Deleting a label an AI bot never answers (`audience.never_label_ids`) makes that bot start answering its people. It cannot be undone.
 
 Changes or deletes data: it cannot be undone.
 

@@ -51,6 +51,8 @@ Reads only.
 | `window_open` | value |  | `true`: a session message can be sent now. A website chat (`channel` web or all) has no window: it is under `false`; message it at any time. |
 | `awaiting_reply` | value |  | `true`: the customer wrote last. |
 | `figures_to_check` | value |  | `true`: an AI message has a figure nobody checked. |
+| `ai_replied_after` | string |  | The AI bot wrote at or after this instant. A period of at most 92 days. |
+| `ai_replied_before` | string |  | Ends that period; needs `ai_replied_after`. |
 
 ## `get_conversation`
 
@@ -110,7 +112,7 @@ Changes or deletes data: it cannot be undone.
 
 ## `set_conversation_ai`
 
-Turns the AI off or on in one conversation, or sets its bot (`bot_id`). `off` stops its replies and follow-ups there only. `active` resumes it after a person took over or the bot handed off.
+Turns the AI off or on in one conversation, or sets its bot (`bot_id`). `off` stops its replies and follow-ups there only. `active` resumes it after a person took over or the bot handed off. If the bot answers only a test group, `active` adds the customer to it.
 
 Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
 

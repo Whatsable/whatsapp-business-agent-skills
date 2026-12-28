@@ -68,6 +68,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 | `label_permissions` | object |  | Labels the bot may add or remove. |
 | `proactive` | object |  | Follow-ups when a customer goes quiet. |
 | `collect_contact_details` | object |  | The website chat widget's contact-capture ask. Relevant only on a bot answering that widget. |
+| `audience` | object |  | Who the bot answers. Omitted fields stay. |
 
 ## `update_ai_bot`
 
@@ -97,6 +98,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 | `label_permissions` | object |  | Labels the bot may add or remove. |
 | `proactive` | object |  | Follow-ups when a customer goes quiet. |
 | `collect_contact_details` | object |  | The website chat widget's contact-capture ask. Relevant only on a bot answering that widget. |
+| `audience` | object |  | Who the bot answers. Omitted fields stay. |
 | `knowledge_append` | string |  |  |
 | `instructions_append` | string |  |  |
 
