@@ -15,7 +15,7 @@ What each plan includes, from the plan rules the app and the API enforce. Prices
 | integrations | Connect WhatsApp to your other tools with API keys, webhooks, n8n, Make and Zapier. |  | yes | yes | yes |  |
 | analytics | See how many chats you get, how fast your team answers, and what your messages achieve. | yes | yes | yes | yes | yes |
 | team members | Invite teammates to answer chats with you, each with their own access. | yes | yes | yes | yes |  |
-| audio transcription | Read voice messages as text, written out for you automatically. |  | yes | yes | yes |  |
+| audio transcription | Read voice messages as text, written out for you automatically. | yes | yes | yes | yes |  |
 | the MCP server | Let Claude, ChatGPT or another AI app read and answer your WhatsApp messages. | yes | yes | yes | yes | yes |
 | scheduled messages | Schedule a message for later, and send it only if the customer has not replied. | yes | yes | yes | yes | yes |
 | AI agent actions | Let your AI agent run actions in your other tools, and choose a date to write to a customer again. |  | yes | yes | yes |  |
