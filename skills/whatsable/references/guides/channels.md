@@ -69,12 +69,21 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 
 ## See who a website visitor is
 
-- **What it is:** A website chat conversation shows who the visitor says they are (name, WhatsApp number, email), whether each value is verified, their WhatsApp opt-in, and the page they are on.
+- **What it is:** A website chat conversation shows who the visitor says they are (name, WhatsApp number, email), whether each value is verified, their WhatsApp opt-in, the page they are on, what they searched for on the website, and what the website told the chat about them, such as their plan.
 - **Plan:** Every plan.
 - **Who can do it:** Anyone who can open the conversation.
 - **Where:** Inbox > the website conversation > Website visitor
 - **The agent can:** read the visitor's details, their verification and their page with `get_web_visitor`
 - **Full steps:** https://docs.whatsable.app/features/website-chat.md, section "read-a-visitor-through-the-api-and-mcp". For the person: https://docs.whatsable.app/features/website-chat#read-a-visitor-through-the-api-and-mcp
+
+## Send visitor data to the website chat
+
+- **What it is:** A website sends facts about its visitor to the chat, such as their plan, with one line of code; the team sees them in the inbox, and the AI agent reads the ones the business allows.
+- **Plan:** Every plan. By default the AI agent reads only data the website's server signed.
+- **Who can do it:** Owners and admins change the widget settings. A developer adds the call to the website.
+- **Where:** Channels > the widget > Privacy and files
+- **The agent can:** choose what the agent reads with `update_web_widget` (`ai_visitor_data`, `ai_visitor_data_fields`, `private_visitor_data_fields`) and read the values with `get_web_visitor`
+- **Full steps:** https://docs.whatsable.app/features/website-chat.md, section "send-data-about-the-visitor". For the person: https://docs.whatsable.app/features/website-chat#send-data-about-the-visitor
 
 ## Pause or resume a number
 

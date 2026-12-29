@@ -219,7 +219,7 @@ Reads only.
 
 ## `get_web_visitor`
 
-Who the website chat visitor of a conversation says they are, what is verified, and the page they are on.
+Who the website chat visitor of a conversation says they are, what is verified, the page they are on, and what the website told the chat about them.
 
 Reads only.
 

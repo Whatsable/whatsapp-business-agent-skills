@@ -80,6 +80,10 @@ Changes or deletes data: it cannot be undone.
 | `whatsapp_follow_up_number_id` | value |  | The number (list_numbers) that follows up visitors who verified a phone and agreed. |
 | `whatsapp_button_number_id` | value |  | The number (list_numbers) its WhatsApp button opens; null hides it. |
 | `whatsapp_button_phone` | value |  | A number typed with + and country code; its messages do not reach the inbox. Replaces whatsapp_button_number_id. |
+| `ai_visitor_data` | "trusted" or "chosen" |  | What the AI reads of the data the website sends: `trusted`: signed fields; `chosen`: ai_visitor_data_fields, signed or not. |
+| `ai_visitor_data_fields` | array of string |  |  |
+| `private_visitor_data_fields` | array of string |  | Never given to the AI. |
+| `site_search_param` | value |  | The URL parameter of the website's search, besides q, s, search and query. |
 | `status` | "active" or "paused" |  |  |
 | `appearance` | object |  |  |
 
