@@ -120,7 +120,7 @@ broadcast needs no CSV: label the contacts, then pass that label to `create_broa
 
 ## 6. Tools by area
 
-[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Website chat widgets](references/capabilities/website-chat-widgets.md) · [Away message](references/capabilities/away-message.md) · [Pipedrive](references/capabilities/pipedrive.md) · [Analytics](references/capabilities/analytics.md) · [Webhooks](references/capabilities/webhooks.md) · [Help](references/capabilities/help.md) · [Agency clients](references/capabilities/agency-clients.md)
+[Account and numbers](references/capabilities/account-and-numbers.md) · [Messages](references/capabilities/messages.md) · [Conversations and AI](references/capabilities/conversations-and-ai.md) · [Templates](references/capabilities/templates.md) · [Contacts and labels](references/capabilities/contacts-and-labels.md) · [Scheduled messages](references/capabilities/scheduled-messages.md) · [Broadcasts](references/capabilities/broadcasts.md) · [AI bots](references/capabilities/ai-bots.md) · [AI bot actions and apps](references/capabilities/ai-bot-actions.md) · [AI bot files](references/capabilities/ai-bot-files.md) · [AI bot websites](references/capabilities/ai-bot-websites.md) · [Website chat forms](references/capabilities/chat-forms.md) · [Website chat widgets](references/capabilities/website-chat-widgets.md) · [Away message](references/capabilities/away-message.md) · [Pipedrive](references/capabilities/pipedrive.md) · [monday.com](references/capabilities/monday.md) · [Analytics](references/capabilities/analytics.md) · [Webhooks](references/capabilities/webhooks.md) · [Help](references/capabilities/help.md) · [Agency clients](references/capabilities/agency-clients.md)
 
 ## 7. Guides for what the person does in the app
 
@@ -132,14 +132,14 @@ broadcast needs no CSV: label the contacts, then pass that label to `create_broa
 - [Channels](references/guides/channels.md): connecting WhatsApp, Instagram, Messenger, website chat; pausing; health.
 - [Inbox](references/guides/inbox.md): quoting, thread search, edits, ad cards, exports, routing.
 - [Automatic replies](references/guides/automatic-replies.md): away message, keep window open, saved replies, follow-ups.
-- [Templates in the app](references/guides/templates.md): duplicating, preview, one-time passcodes.
+- [Templates in the app](references/guides/templates.md): duplicating, preview, passcodes.
 - [Labels in the app](references/guides/labels.md): a label limited to some channels, ad lead labels.
 - [Broadcasts in the app](references/guides/broadcasts.md): uploading a CSV of recipients.
 - [AI agents in the app](references/guides/ai-agents.md): setup, website knowledge, files, reply settings, testing, ratings.
 - [Analytics in the app](references/guides/analytics.md): the per-message delivery log.
 - [Notifications](references/guides/notifications.md): the bell, notification settings, alerts on a device, the emails Whatsable sends.
 - [Webhooks](references/guides/webhooks.md): outgoing webhooks and per-conversation automations.
-- [Integrations](references/guides/integrations.md): the Integrations page, Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
+- [Integrations](references/guides/integrations.md): Make, Zapier, n8n, Pipedrive, monday.com, Salesforce and ClickFunnels.
 - [Developers](references/guides/developers.md): API v1, OpenAPI, webhook events, rate limits.
 - [The app, menu by menu](references/guides/app-map.md): every menu and settings page.
 - [Not in Whatsable](references/guides/not-available.md): closing a chat, Flows, calls; what to offer.

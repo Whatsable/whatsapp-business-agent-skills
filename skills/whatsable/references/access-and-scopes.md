@@ -27,19 +27,21 @@ Every connection sees `get_account`, `get_setup_status` and `get_guide`.
 | `office_hours:write` | `update_office_hours`, `add_away_message_file` and `remove_away_message_file` |  |  | yes |
 | `pipedrive:read` | `get_pipedrive` | yes | yes | yes |
 | `pipedrive:write` | `update_pipedrive` |  |  | yes |
+| `monday:read` | `get_monday` and `get_monday_options` | yes | yes | yes |
+| `monday:write` | `update_monday` |  |  | yes |
 | Full access only (`*`) | `create_number_connect_link`, `create_channel_connect_link`, `list_clients`, `create_client`, `create_client_connect_link` and `get_agency_usage` |  |  | yes |
 
 ## Read only
 
-May run 53 of 140 tools. Refused: every tool in a row with no "yes" under Read only.
+May run 55 of 143 tools. Refused: every tool in a row with no "yes" under Read only.
 
 ## Send and read
 
-May run 81 of 140 tools. Refused: every tool in a row with no "yes" under Send and read.
+May run 83 of 143 tools. Refused: every tool in a row with no "yes" under Send and read.
 
 ## Full access
 
-May run 140 of 140 tools. May run every tool.
+May run 143 of 143 tools. May run every tool.
 
 ## Access and connections
 

@@ -46,7 +46,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** An owner or an admin connects it; each Pipedrive user authorizes once.
 - **Where:** Integrations > Pipedrive > Connect Pipedrive organization
-- **The agent can:** read, search, link, create or unlink the Pipedrive person, deal and lead of a conversation, and read whether Pipedrive is connected and turn filling empty contact names from Pipedrive on or off; connecting Pipedrive stays in the app
+- **The agent can:** read, search, link, create or unlink the Pipedrive person, deal and lead of a conversation, and read whether Pipedrive is connected turn filling empty contact names from Pipedrive on or off, and set per account what is written to Pipedrive and what a new chat creates; connecting Pipedrive stays in the app
 - **Full steps:** https://docs.whatsable.app/integration/pipedrive.md. For the person: https://docs.whatsable.app/integration/pipedrive
 
 ## monday.com
@@ -55,7 +55,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 - **Plan:** Pro, Agency and the 14-day trial.
 - **Who can do it:** An owner or an admin in Whatsable, with a monday.com admin or member.
 - **Where:** Integrations > Monday.com > Connect Monday.com
-- **The agent can:** nothing here; the person does it in the app.
+- **The agent can:** read and change which board each number and chat account syncs to, its columns, what is synced, the interval and the timezone; connecting monday.com stays in the app
 - **Full steps:** https://docs.whatsable.app/integration/monday.md. For the person: https://docs.whatsable.app/integration/monday
 
 ## Salesforce
