@@ -13,7 +13,7 @@ Read whether Pipedrive is connected, and turn filling empty contact names from P
 
 Whether Pipedrive is connected, the contact-name switch, each connected account's sync settings, and the pipelines.
 
-Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 No parameters.
 
@@ -21,7 +21,7 @@ No parameters.
 
 Change Pipedrive settings: contact names, and per account what is written and created. Read get_pipedrive first.
 
-Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

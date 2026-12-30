@@ -21,7 +21,7 @@ The websites an AI bot learns from: add, read again, exclude pages, edit what it
 
 The websites an AI agent learns from, with settings and status: `queued`, `processing`, `ready` or `failed`.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Let an AI agent learn from a website's public pages, read in the background in minutes.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Change a website's settings. Omitted fields stay; a new scope or page_limit reads it again now.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -62,7 +62,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Read a website again now. At most every 10 minutes and 3 times a day per agent.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -73,7 +73,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Remove a website, its pages and its document from an AI agent.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -84,7 +84,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 A website's pages: read or not, facts in the document, and whether each may be excluded.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -95,7 +95,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Exclude a website page from the document now, or include it again from the next reading.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 One website's document, whole, and any update waiting for review.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -119,7 +119,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Replace a website's live document with your text. Later readings then wait for review.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -132,7 +132,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Publish or discard a website update that waits for review.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

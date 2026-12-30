@@ -14,7 +14,7 @@ Read and change what each account syncs to monday.com.
 
 Whether monday.com is connected, and each account's board mapping and sync settings.
 
-Reads only. It needs Monday.com in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs Monday.com in the plan: Pro, Agency and the 7-day trial.
 
 No parameters.
 
@@ -22,7 +22,7 @@ No parameters.
 
 Workspaces, and with their ids the boards and columns, for update_monday.
 
-Reads only. It needs Monday.com in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs Monday.com in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Reads only. It needs Monday.com in the plan: Pro, Agency and the 14-day trial.
 
 Change monday.com settings: per account the board, columns and what is synced. Read get_monday first.
 
-Changes or deletes data: it cannot be undone. It needs Monday.com in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs Monday.com in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

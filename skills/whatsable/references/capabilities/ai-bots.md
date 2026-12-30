@@ -25,7 +25,7 @@ Read and change AI bots, create or copy one, test how one answers, turn the team
 
 The AI bots, newest first: name, status (a `draft` answers no one) and the numbers each answers by default. get_ai_bot reads one bot's settings and the `updated_at` update_ai_bot needs.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Read one AI bot's configuration; a long text shows its start and points to read_ai_bot_text. Its `updated_at` is the `version` update_ai_bot needs.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Creates an AI bot. It is a `draft` that answers no one unless `status` says otherwise. It answers on a number after assign_ai_bot_to_number.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -74,7 +74,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Changes an existing AI bot: its name, mission, tone, instructions, knowledge, status (`active` answers customers, `draft` no one) or any other setting. Omitted fields stay, also inside `label_permissions` and `proactive`. A text or list sent replaces the stored one whole: read a long text in full with read_ai_bot_text before rewriting it. `knowledge_append` and `instructions_append` add to the end without reading it, after a blank line, and not with the field itself. Pass get_ai_bot's `updated_at` as `version`. An `active` bot's change reaches customers on its next reply. A version conflict if the bot changed since.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -106,7 +106,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Copies an AI bot, its configuration and its files into a new `draft` on no number.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -116,7 +116,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Delete an AI bot and take it off every number and conversation. Only an `archived` bot can be deleted (update_ai_bot with `status: "archived"`). It cannot be undone.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -126,7 +126,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Sets the AI bot for a number's conversations. `bot_id: null` leaves no default bot. A conversation with a bot of its own keeps it; an `archived` bot cannot be assigned. For one conversation: set_conversation_ai.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Sets the AI bot for an account's conversations (`id` from list_channel_accounts); `bot_id: null` leaves none. On WhatsApp it is the number's bot.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Read a long text of an AI bot in full, page by page: send each page's `next_offset` as `offset` and the first page's `updated_at` as `version`, which update_ai_bot also takes.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -162,7 +162,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 See how a saved AI agent answers a chat you write. Nothing is sent. Each call is a paid model run.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -174,7 +174,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 The team's thumbs up or down on an AI agent's answers, newest first, with suggested changes. Also needs messages:read.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -189,7 +189,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 One rating of an AI agent's answer, with its suggested change. Also needs messages:read.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -199,7 +199,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Suggest edits to an AI agent from a thumbs-down's comment. Saves nothing. Each call is a paid model run. Also needs messages:read.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -211,7 +211,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Mark a suggested change applied or discarded. Changes no setting: save edits with update_ai_bot first. Also needs messages:read.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

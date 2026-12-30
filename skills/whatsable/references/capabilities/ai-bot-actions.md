@@ -24,7 +24,7 @@ The HTTP requests and app actions an AI bot runs in other systems, and the apps 
 
 The actions an AI bot may run in other systems (HTTP requests and app actions), and the inputs it fills in.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and
 
 Give an AI agent an HTTP request it can run, such as a webhook, with inputs it fills from the chat.
 
-Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Ag
 
 Change an HTTP action of an AI agent. A field left out keeps its value, the credential too.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Remove an HTTP action from an AI agent. An action no other agent holds is deleted.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 The app accounts (Google Calendar, HubSpot, Slack...) the organization connected for its AI agents.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 No parameters.
 
@@ -90,7 +90,7 @@ No parameters.
 
 Give an AI agent an action of a connected app. Each required input goes in fixed or agent_inputs.
 
-Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -108,7 +108,7 @@ Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Ag
 
 Change an app action of an AI agent. fixed and agent_inputs change together.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -125,7 +125,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Remove an app action from an AI agent. An action no other agent holds is deleted.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -136,7 +136,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 What an AI agent can do in each app (Google Calendar, Slack, HubSpot), and the question each app asks.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 No parameters.
 
@@ -144,7 +144,7 @@ No parameters.
 
 The app capabilities an AI agent has switched on, one setup per connected account. Disabled: its app was removed at trial end; reconnect it with create_app_connect_link.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -154,7 +154,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and
 
 Set an AI agent's capabilities for a connected account. Replaces its setup: one left out is off.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -169,7 +169,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Switch off every capability of a connected account for an AI agent. The account stays connected.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -180,7 +180,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 Link to connect an app account for AI agents. The user logs in to the app in a browser; then list_app_connections shows it and set_ai_bot_app_setup attaches it. An account above the plan's included count (get_setup_status) costs USD 4 a month, charged at connect.
 
-Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

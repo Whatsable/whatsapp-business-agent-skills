@@ -17,7 +17,7 @@ Send an approved template to the contacts of one label, now or later; follow eac
 
 Broadcasts on this connection's numbers, newest first, with status and counts. Filter by `number_id` or `status`.
 
-Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial
 
 One broadcast's progress: status, recipients, and how many were sent, read, failed or pending. list_broadcast_recipients shows each send.
 
-Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -40,7 +40,7 @@ Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial
 
 A broadcast's recipients, and how each send ended: `pending`, `sent`, `failed` or `skipped`.
 
-Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -52,7 +52,7 @@ Reads only. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial
 
 Send an approved template from one of the account's own numbers to every contact with a phone on one saved label (`audience`, up to 10,000 people at once), launched now, or at `scheduled_at`. It takes no phone numbers; a contact known only by a WhatsApp user id is left out. get_broadcast and list_broadcast_recipients follow it.
 
-Acts once per call. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Acts once per call. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-d
 
 Cancel a scheduled, running or paused broadcast: every recipient whose message has not gone out is never sent and reads as `skipped`. set_broadcast_status pauses one for now.
 
-Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -82,7 +82,7 @@ Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: P
 
 Pause a running broadcast or resume a paused one. A paused broadcast keeps its place; cancel_broadcast ends it.
 
-Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs broadcasts in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

@@ -114,7 +114,7 @@ Changes or deletes data: it cannot be undone.
 
 Turns the AI off or on in one conversation, or sets its bot (`bot_id`). `off` stops its replies and follow-ups there only. `active` resumes it after a person took over or the bot handed off. If the bot answers only a test group, `active` adds the customer to it.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -126,7 +126,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Switches one contact's AI follow-ups off or on. `off` stops them on every number; the bot still answers when the person writes. `on` allows them. One chat uses set_conversation_ai.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -137,7 +137,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Stop a reply the AI agent is about to retry after an error.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -157,7 +157,7 @@ Changes or deletes data: it cannot be undone.
 
 When and why the AI agent will act on a conversation again, if it scheduled that.
 
-Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -167,7 +167,7 @@ Reads only. It needs AI agents and AI agent actions in the plan: Pro, Agency and
 
 Cancel the date the AI agent scheduled to act on a conversation again.
 
-Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs AI agents and AI agent actions in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -177,7 +177,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents and AI agent ac
 
 The facts every AI agent remembers about a contact, with their ids.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -187,7 +187,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Add a fact every AI agent reads about a contact. Full at 30: delete one first.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -198,7 +198,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Delete a memory fact (id from list_contact_memory). It cannot be undone.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -231,7 +231,7 @@ Reads only.
 
 Search the connected Pipedrive company for a person, deal or lead to link. Empty lists when Pipedrive is not connected.
 
-Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -241,7 +241,7 @@ Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
 
 The Pipedrive person, deal and lead of one conversation, as the inbox contact panel shows them.
 
-Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Reads only. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -251,7 +251,7 @@ Reads only. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
 
 Store a Pipedrive person, deal or lead on this conversation. At least one id. A slot that already holds a stored record refuses a different id.
 
-Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -264,7 +264,7 @@ Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pr
 
 Clear one slot: person, deal or lead. The other slots stay. The Pipedrive record itself is not deleted.
 
-Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -275,7 +275,7 @@ Changes or deletes data: it cannot be undone. It needs Pipedrive in the plan: Pr
 
 Create a Pipedrive person from this contact and link it. Refused when a person is already linked.
 
-Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -286,7 +286,7 @@ Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day t
 
 Create a Pipedrive deal for this conversation's person and link it. Creates the person first when none is linked.
 
-Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -297,7 +297,7 @@ Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day t
 
 Create a Pipedrive lead for this conversation's person and link it. Creates the person first when none is linked.
 
-Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 14-day trial.
+Acts once per call. It needs Pipedrive in the plan: Pro, Agency and the 7-day trial.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

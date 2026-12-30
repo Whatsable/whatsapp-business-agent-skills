@@ -18,7 +18,7 @@ Add, change and remove the files an AI bot sends customers and the documents it 
 
 The files an AI bot may send to customers, each with the description it picks it by and whether it is `active`.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Add a file an AI bot may send to customers (image, video, audio or document): content_base64 up to 1 MB, or a public https `url`. At most 100 per bot; one file per call.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Change a sendable file's name, `description` or `active` switch. Omitted fields stay; the file itself cannot be replaced.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -60,7 +60,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Delete a file an AI bot may send, for good. `active: false` with update_ai_bot_file keeps it instead.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -71,7 +71,7 @@ Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Pl
 
 Documents an AI bot knows, each `processing`, `ready` or `failed`. The bot reads them; customers never get them.
 
-Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -83,7 +83,7 @@ Reads only. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial 
 
 Add a document the AI bot reads and answers from (PDF, Word, text, Markdown or CSV): content_base64 up to 1 MB, or a public https `url`. It is `processing` until list_knowledge_files shows `ready`.
 
-Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|
@@ -97,7 +97,7 @@ Acts once per call. It needs AI agents in the plan: Plus, Pro, Agency, the 14-da
 
 Delete a document from an AI bot's knowledge, for good. The bot stops answering from it.
 
-Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 14-day trial and the Free plan.
+Changes or deletes data: it cannot be undone. It needs AI agents in the plan: Plus, Pro, Agency, the 7-day trial and the Free plan.
 
 | Parameter | Type | Required | Notes |
 |---|---|---|---|

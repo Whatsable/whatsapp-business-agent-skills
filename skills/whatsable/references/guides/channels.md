@@ -61,7 +61,7 @@ The person does these in the Whatsable app. Give the path and the steps; never s
 ## Show a form in the website chat
 
 - **What it is:** A form the AI agent shows a website visitor in the chat, such as booking details or a quote request; the answers land in the inbox and can update the contact.
-- **Plan:** Plus, Pro, Agency, the 14-day trial and the Free plan. A form shows nowhere until it is turned on in the AI agent's Forms section, and only in the website chat.
+- **Plan:** Plus, Pro, Agency, the 7-day trial and the Free plan. A form shows nowhere until it is turned on in the AI agent's Forms section, and only in the website chat.
 - **Who can do it:** Owners and admins.
 - **Where:** Settings > Forms > Create form
 - **The agent can:** create the form with `create_chat_form` and let an agent show it with `add_ai_bot_chat_form`; read, change and delete forms with `list_chat_forms`, `get_chat_form`, `update_chat_form` and `delete_chat_form`
